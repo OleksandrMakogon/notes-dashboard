@@ -341,7 +341,7 @@ def build_why_verdict(
     if bear_cagr < 0:
         cons.append(f"Песимістичний сценарій {bear_cagr}% на рік")
     if red_flags:
-        cons.append(red_flags[0])
+        cons.extend(red_flags[:2])
     if price_word in ("Дорого, але росте", "Дорого без росту", "Пастка дешевизни"):
         cons.append(f"Оцінка: {price_word.lower()}")
     if base_cagr < 10.0:
