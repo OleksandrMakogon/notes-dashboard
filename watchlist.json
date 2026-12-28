@@ -6,7 +6,10 @@
     "NFLX",
     "GOOGL",
     "AVGO",
-    "SNDK"
+    "SNDK",
+    "CRM",
+    "UBER",
+    "NBIS"
   ],
   "profiles": {
     "NVDA": {
@@ -17,18 +20,9 @@
       "reviewed": true,
       "ai_risk": "ШІ підсилює бізнес",
       "growth_source": "органічний",
-      "indexes": [
-        "S&P 500",
-        "Nasdaq 100"
-      ],
-      "subsectors": [
-        "чипи",
-        "моделі ШІ"
-      ],
-      "client_concentration": {
-        "top1_pct": null,
-        "top2_pct": null
-      },
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["чипи", "моделі ШІ"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
       "lowered_guidance": false,
       "broken_thesis": false,
       "unclear_business": false,
@@ -51,17 +45,9 @@
       "reviewed": true,
       "ai_risk": "нейтрально",
       "growth_source": "органічний",
-      "indexes": [
-        "S&P 500",
-        "Nasdaq 100"
-      ],
-      "subsectors": [
-        "стримінг"
-      ],
-      "client_concentration": {
-        "top1_pct": null,
-        "top2_pct": null
-      },
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["стримінг"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
       "lowered_guidance": false,
       "broken_thesis": false,
       "unclear_business": false,
@@ -79,19 +65,9 @@
       "reviewed": true,
       "ai_risk": "ШІ загрожує бізнесу",
       "growth_source": "органічний",
-      "indexes": [
-        "S&P 500",
-        "Nasdaq 100"
-      ],
-      "subsectors": [
-        "пошук",
-        "клауд",
-        "реклама"
-      ],
-      "client_concentration": {
-        "top1_pct": null,
-        "top2_pct": null
-      },
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["пошук", "клауд", "реклама"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
       "lowered_guidance": false,
       "broken_thesis": false,
       "unclear_business": false,
@@ -114,19 +90,9 @@
       "reviewed": true,
       "ai_risk": "нейтрально",
       "growth_source": "змішаний",
-      "indexes": [
-        "S&P 500",
-        "Nasdaq 100"
-      ],
-      "subsectors": [
-        "чипи",
-        "мережеве обладнання",
-        "корпоративний софт"
-      ],
-      "client_concentration": {
-        "top1_pct": null,
-        "top2_pct": null
-      },
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["чипи", "мережеве обладнання", "корпоративний софт"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
       "lowered_guidance": false,
       "broken_thesis": false,
       "unclear_business": false,
@@ -144,13 +110,8 @@
       "ai_risk": "ШІ підсилює бізнес",
       "growth_source": "органічний",
       "indexes": [],
-      "subsectors": [
-        "пам'ять"
-      ],
-      "client_concentration": {
-        "top1_pct": null,
-        "top2_pct": null
-      },
+      "subsectors": ["пам'ять"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
       "lowered_guidance": false,
       "broken_thesis": false,
       "unclear_business": false,
@@ -158,6 +119,74 @@
       "known_risks": [
         "Біржове ціноутворення на NAND-пам'ять та сильна залежність від циклів попиту",
         "Високі капітальні витрати на модернізацію фабрик"
+      ]
+    },
+    "CRM": {
+      "basket": "Підписочні сервіси з операційним важелем",
+      "business_type": "корпоративний софт",
+      "moat": "висока вартість переходу",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "змішаний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["корпоративний софт", "хмарний софт"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "manual_critical_flags": [
+        "34% звітного чистого прибутку становить разова переоцінка інвестицій, без неї прибутки падають (-8)"
+      ],
+      "manual_serious_flags": [
+        "Висока частка виплат акціями (SBC) у структурі грошового потоку (-4)",
+        "Боргове навантаження та залежність росту від великих поглинань (-4)"
+      ],
+      "known_risks": [
+        "Клієнти можуть не прийняти нові ціни на ШІ-агентів Agentforce, на яких компанія будує ріст",
+        "Уповільнення органічного росту основного CRM-бізнесу"
+      ]
+    },
+    "UBER": {
+      "basket": "Платформи та екосистеми",
+      "business_type": "платформа, транзакції",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500"],
+      "subsectors": ["платформи", "доставка"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Роботаксі Waymo й Tesla можуть забрати частину поїздок у власні застосунки",
+        "Низька чиста маржа та чутливість до регулювання статусу водіїв"
+      ]
+    },
+    "NBIS": {
+      "basket": "ШІ-інфраструктура",
+      "business_type": "клауд і контракти",
+      "moat": "немає",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": ["клауд", "інфраструктура ШІ"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Висока капіталомісткість (Capex на кластери GPU) та потреба в залученні капіталу",
+        "Жорстка конкуренція з гіперскейлерами (AWS, Azure, GCP) та CoreWeave",
+        "Коротка історія роботи в оновленій корпоративній структурі після реорганізації"
       ]
     }
   }
