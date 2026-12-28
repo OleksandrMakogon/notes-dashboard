@@ -162,11 +162,14 @@ def calc_quality_breakdown(raw: dict, profile: dict, eps_g: float | None) -> dic
 
     fcf = raw.get("fcf")
     sbc = raw.get("sbc")
-    if fcf is not None and fcf > 0 and sbc is not None:
-        sbc_ratio = sbc / fcf
-        sbc_pts = 8.6 if sbc_ratio <= 0.05 else (7.1 if sbc_ratio <= 0.15 else (4.3 if sbc_ratio <= 0.30 else 1.4))
-        if sbc_ratio > 0.15:
-            risks.append(f"Виплати акціями (SBC): {round(sbc_ratio * 100)}% від FCF (враховано в капіталі)")
+    if fcf is not None and sbc is not None:
+        if fcf > 0:
+            sbc_ratio = sbc / fcf
+            sbc_pts = 8.6 if sbc_ratio <= 0.05 else (7.1 if sbc_ratio <= 0.15 else (4.3 if sbc_ratio <= 0.30 else 1.4))
+            if sbc_ratio > 0.15:
+                risks.append(f"Виплати акціями (SBC): {round(sbc_ratio * 100)}% від FCF (враховано в капіталі)")
+        else:
+            sbc_pts = 4.3
     else:
         sbc_pts = 5.0
         missing.append("SBC до FCF")
