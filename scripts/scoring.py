@@ -21,9 +21,12 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     eps_g_y1 = raw.get("eps_growth")
     eps_g_y2 = raw.get("eps_growth_y2")
     if eps_g_y1 is not None and eps_g_y2 is not None and (1.0 + eps_g_y1) > 0 and (1.0 + eps_g_y2) > 0:
-        eps_g = math.sqrt((1.0 + eps_g_y1) * (1.0 + eps_g_y2)) - 1.0
+        if eps_g_y1 < -0.15 and eps_g_y2 >= 0.15:
+            eps_g = eps_g_y2
+        else:
+            eps_g = math.sqrt((1.0 + eps_g_y1) * (1.0 + eps_g_y2)) - 1.0
     else:
-        eps_g = eps_g_y1
+        eps_g = eps_g_y1 if eps_g_y1 is not None else eps_g_y2
 
     # gate 1: quality and flags
     q_data = calc_quality_breakdown(raw, profile, eps_g)
