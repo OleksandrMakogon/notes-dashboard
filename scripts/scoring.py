@@ -50,14 +50,16 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
         else:
             break
 
-    if fcf is not None and fcf < 0 and not capex_covered:
-        critical_flags.append("Вільний грошовий потік від'ємний і capex перевищує OCF (-8)")
-        penalty += 8.0
-    elif neg_q_streak >= 4:
-        critical_flags.append(f"Вільний грошовий потік від'ємний {neg_q_streak} квартали поспіль (-8)")
-        penalty += 8.0
-    elif neg_q_streak >= 2 and fcf is not None and fcf > 0:
-        known_risks.append(f"Сезонність: FCF від'ємний {neg_q_streak} кв. поспіль при додатному річному FCF")
+    is_financial = raw.get("sector") == "Financial Services"
+    if not is_financial:
+        if fcf is not None and fcf < 0 and not capex_covered:
+            critical_flags.append("Вільний грошовий потік від'ємний і capex перевищує OCF (-8)")
+            penalty += 8.0
+        elif neg_q_streak >= 4:
+            critical_flags.append(f"Вільний грошовий потік від'ємний {neg_q_streak} квартали поспіль (-8)")
+            penalty += 8.0
+        elif neg_q_streak >= 2 and fcf is not None and fcf > 0:
+            known_risks.append(f"Сезонність: FCF від'ємний {neg_q_streak} кв. поспіль при додатному річному FCF")
 
     e_beats = raw.get("earnings_beats")
     e_total = raw.get("earnings_total") or 0
@@ -232,6 +234,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
         bear_exit_pe = min(cur_mult_safe * 0.85, max(16.0, scaled_min))
     else:
         bear_exit_pe = min(cur_mult_safe * 0.55, 16.0)
+    bear_exit_pe = min(bear_exit_pe, base_exit_pe * 0.90)
 
     bear_rates = list((0.0, 0.0, 0.0, 0.0, 0.0)) if is_cycle_peak else [r * 0.45 for r in base_rates]
     base_scen = calc_5y_cagr_schedule(raw["price"], cur_mult_safe, base_exit_pe, base_rates)
