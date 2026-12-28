@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28 14:41 UTC",
+  "updated_at": "2026-12-28 14:55 UTC",
   "provider": "fmp",
-  "benchmark_pe": 22.31,
+  "benchmark_pe": 22.33,
   "cards": [
     {
       "ticker": "NVDA",
@@ -16,10 +16,10 @@
         "чипи",
         "моделі ШІ"
       ],
-      "price": 138.63,
+      "price": 139.34,
       "target_buy_price": null,
-      "change_1w_pct": -1.83,
-      "change_1m_pct": -7.0,
+      "change_1w_pct": -1.33,
+      "change_1m_pct": -6.52,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": "песимістичний сценарій дає -3.2% на рік, тому BUY, а не STRONG BUY",
@@ -67,12 +67,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 8.33,
+        "multiplier": 8.37,
         "price_word": "Дешево",
         "lenses_total": 6,
         "eps_growth_2y_pct": 86.8,
         "peg": 0.1,
-        "adj_fcf_yield_pct": 3.62,
+        "adj_fcf_yield_pct": 3.61,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": 1,
@@ -88,7 +88,7 @@
           "cagr_pct": -3.2,
           "years_to_2x": null,
           "exit_pe": 7.1,
-          "target_price_5y": 117.84,
+          "target_price_5y": 118.44,
           "rates_pct": [
             0.0,
             0.0,
@@ -100,8 +100,8 @@
         "base": {
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
-          "exit_pe": 8.3,
-          "target_price_5y": 379.39,
+          "exit_pe": 8.4,
+          "target_price_5y": 381.33,
           "rates_pct": [
             35.0,
             22.5,
@@ -111,10 +111,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 48.9,
+          "cagr_pct": 48.8,
           "years_to_2x": 1.7,
           "exit_pe": 22.3,
-          "target_price_5y": 1015.93,
+          "target_price_5y": 1017.43,
           "rates_pct": [
             35.0,
             22.5,
@@ -127,9 +127,9 @@
         "raw_y1_pct": 102.4
       },
       "headlines": [
-        "Wall Street Expects CoreWeave Stock to Jump 58% by the End of 2027. Can It Really Deliver?",
-        "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
-        "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030"
+        "If Democrats Cut the Pentagon's Budget in 2027, These Are the 2 Defense Stocks I Think Hold Up Best",
+        "Inflation Could Fall To Near 2%. Buy Long Bonds?",
+        "Wall Street Expects CoreWeave Stock to Jump 58% by the End of 2027. Can It Really Deliver?"
       ]
     },
     {
@@ -144,10 +144,10 @@
       "subsectors": [
         "стримінг"
       ],
-      "price": 64.46,
+      "price": 64.31,
       "target_buy_price": null,
-      "change_1w_pct": 4.77,
-      "change_1m_pct": 8.5,
+      "change_1w_pct": 4.52,
+      "change_1m_pct": 8.25,
       "verdict": "STRONG BUY",
       "numbers_verdict": "STRONG BUY",
       "verdict_note": null,
@@ -190,12 +190,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 17.15,
+        "multiplier": 17.11,
         "price_word": "Дешево",
         "lenses_total": 6,
         "eps_growth_2y_pct": 21.9,
         "peg": 0.78,
-        "adj_fcf_yield_pct": 4.16,
+        "adj_fcf_yield_pct": 4.17,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": 1,
@@ -210,8 +210,8 @@
         "bear": {
           "cagr_pct": 5.4,
           "years_to_2x": 13.1,
-          "exit_pe": 14.6,
-          "target_price_5y": 83.92,
+          "exit_pe": 14.5,
+          "target_price_5y": 83.73,
           "rates_pct": [
             9.8,
             9.3,
@@ -224,7 +224,7 @@
           "cagr_pct": 19.8,
           "years_to_2x": 3.8,
           "exit_pe": 17.1,
-          "target_price_5y": 158.9,
+          "target_price_5y": 158.53,
           "rates_pct": [
             21.9,
             20.8,
@@ -234,10 +234,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 26.2,
+          "cagr_pct": 26.3,
           "years_to_2x": 3.0,
           "exit_pe": 22.3,
-          "target_price_5y": 206.68,
+          "target_price_5y": 206.92,
           "rates_pct": [
             21.9,
             20.8,
@@ -269,10 +269,10 @@
         "клауд",
         "реклама"
       ],
-      "price": 287.81,
+      "price": 288.62,
       "target_buy_price": null,
-      "change_1w_pct": 1.88,
-      "change_1m_pct": 5.47,
+      "change_1w_pct": 2.17,
+      "change_1m_pct": 5.76,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -322,7 +322,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 18.61,
+        "multiplier": 18.66,
         "price_word": "Справедлива",
         "lenses_total": 2,
         "eps_growth_2y_pct": 17.5,
@@ -342,8 +342,8 @@
         "bear": {
           "cagr_pct": 3.7,
           "years_to_2x": 19.2,
-          "exit_pe": 15.8,
-          "target_price_5y": 344.9,
+          "exit_pe": 15.9,
+          "target_price_5y": 345.87,
           "rates_pct": [
             7.9,
             7.5,
@@ -355,8 +355,8 @@
         "base": {
           "cagr_pct": 15.8,
           "years_to_2x": 4.7,
-          "exit_pe": 18.6,
-          "target_price_5y": 599.28,
+          "exit_pe": 18.7,
+          "target_price_5y": 600.96,
           "rates_pct": [
             17.5,
             16.6,
@@ -366,10 +366,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 20.1,
+          "cagr_pct": 20.0,
           "years_to_2x": 3.8,
           "exit_pe": 22.3,
-          "target_price_5y": 718.3,
+          "target_price_5y": 719.22,
           "rates_pct": [
             17.5,
             16.6,
@@ -385,6 +385,258 @@
         "Google follows Anthropic in blocking AI from breaking 'widely used cryptography'",
         "For Apple Stock, Memory Costs Matter More Than Demand",
         "In 2027, we'll become bot bosses"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "basket": "виробництво",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "чипи",
+        "мережеве обладнання",
+        "корпоративний софт"
+      ],
+      "price": 397.01,
+      "target_buy_price": null,
+      "change_1w_pct": 1.71,
+      "change_1m_pct": 32.2,
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (78.4/100). Прогноз росту виручки +68.1%. Прогноз росту EPS +62.1%. Оцінка: справедлива ціна. Базовий CAGR 22.3%/рік.",
+        "con": "Можливий пік циклу: ріст EPS за 12 міс. +216%. Песимістичний сценарій -3.2% на рік.",
+        "what_changes": "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 90,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 1,
+        "sales": 17
+      },
+      "quality": {
+        "score": 78.4,
+        "scale_grade": "B",
+        "grade": "B",
+        "ceilings": [],
+        "missing_fields": [
+          "ROIC"
+        ],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 9.0,
+          "Моат (15)": 12.0,
+          "Маржа (10)": 8.0,
+          "Баланс (10)": 7.0,
+          "Капітал/SBC (10)": 8.6,
+          "Дисципліна (5)": 4.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "П'ять найбільших клієнтів дають близько половини виручки",
+          "Гіперскейлери можуть розробляти власні чипи самостійно",
+          "Можливий пік циклу: ріст EPS за 12 міс. +216%"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 12.89,
+        "price_word": "Справедлива",
+        "lenses_total": 3,
+        "eps_growth_2y_pct": 62.1,
+        "peg": 0.21,
+        "adj_fcf_yield_pct": 2.07,
+        "lenses": {
+          "Проти S&P 500": 1,
+          "Проти історії": -1,
+          "PEG": 1,
+          "FCF Yield після SBC": 0,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": "Можливий пік циклу: ріст EPS за 12 міс. +216%"
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -3.2,
+          "years_to_2x": null,
+          "exit_pe": 11.0,
+          "target_price_5y": 337.46,
+          "rates_pct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "base": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 12.9,
+          "target_price_5y": 1086.5,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 26.1,
+          "years_to_2x": 3.0,
+          "exit_pe": 15.0,
+          "target_price_5y": 1266.03,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 68.5
+      },
+      "headlines": [
+        "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
+        "Why Ciena Stock's Fall Hasn't Made It Safer",
+        "Is Broadcom Stock Still A Buy Right Now?"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "sector": "Technology",
+      "basket": "пам'ять, спекуляція",
+      "indexes": [],
+      "subsectors": [],
+      "price": 85.34,
+      "target_buy_price": null,
+      "change_1w_pct": -7.56,
+      "change_1m_pct": 15.94,
+      "verdict": "СПЕКУЛЯЦІЯ",
+      "numbers_verdict": "BUY",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Прогноз росту виручки +142.5%. Прогноз росту EPS +99.7%. Оцінка: дешево ціна. Базовий CAGR 22.3%/рік.",
+        "con": "Вихід зі збитку в прибуток за 12 міс..",
+        "what_changes": "Покращення фундаментальної якості бізнесу або перегляд інвестиційної тези.",
+        "limit": "0% – 1% (трекінгова) портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "0% – 1% (трекінгова)",
+      "completeness_pct": 90,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 15
+      },
+      "quality": {
+        "score": 75.3,
+        "scale_grade": "B",
+        "grade": "C",
+        "ceilings": [
+          "Стеля C: прибуткова менше 2 років"
+        ],
+        "missing_fields": [
+          "ROIC"
+        ],
+        "breakdown": {
+          "Прибутковість (15)": 5.2,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 3.0,
+          "Моат (15)": 14.0,
+          "Маржа (10)": 10.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 8.1,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Біржове ціноутворення на NAND-пам'ять та сильна залежність від циклів попиту",
+          "Високі капітальні витрати на модернізацію фабрик",
+          "Розмиття акцій за рік: +1.4% (враховано в капіталі)",
+          "Вихід зі збитку в прибуток за 12 міс."
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 2.42,
+        "price_word": "Дешево",
+        "lenses_total": 4,
+        "eps_growth_2y_pct": 99.7,
+        "peg": 0.02,
+        "adj_fcf_yield_pct": 17.88,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": 2,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": "Вихід зі збитку в прибуток за 12 міс."
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 6.6,
+          "years_to_2x": 10.9,
+          "exit_pe": 2.1,
+          "target_price_5y": 117.22,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 2.4,
+          "target_price_5y": 233.55,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 29.9,
+          "years_to_2x": 2.7,
+          "exit_pe": 3.3,
+          "target_price_5y": 315.58,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": true,
+        "raw_y1_pct": 219.1
+      },
+      "headlines": [
+        "Memory stocks slide as Pentagon removes China’s CXMT from Section 1260H list",
+        "How Moderna stock soared 750% to become the S&P 500's top performer",
+        "Sandisk Is Down 39% Since October, and BNP Says Flash Has Further to Fall"
       ]
     }
   ]
