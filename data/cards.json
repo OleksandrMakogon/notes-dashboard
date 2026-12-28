@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28 15:34 UTC",
+  "updated_at": "2026-12-28 20:32 UTC",
   "provider": "fmp",
-  "benchmark_pe": 22.36,
+  "benchmark_pe": 22.41,
   "cards": [
     {
       "ticker": "NVDA",
@@ -16,10 +16,10 @@
         "чипи",
         "моделі ШІ"
       ],
-      "price": 139.77,
+      "price": 141.99,
       "target_buy_price": null,
-      "change_1w_pct": -1.03,
-      "change_1m_pct": -6.24,
+      "change_1w_pct": 0.54,
+      "change_1m_pct": -4.75,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": "песимістичний сценарій дає -3.2% на рік, тому BUY, а не STRONG BUY",
@@ -67,12 +67,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 8.4,
+        "multiplier": 8.53,
         "price_word": "Дешево",
         "lenses_total": 6,
         "eps_growth_2y_pct": 86.8,
         "peg": 0.1,
-        "adj_fcf_yield_pct": 3.6,
+        "adj_fcf_yield_pct": 3.54,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": 1,
@@ -87,8 +87,8 @@
         "bear": {
           "cagr_pct": -3.2,
           "years_to_2x": null,
-          "exit_pe": 7.1,
-          "target_price_5y": 118.8,
+          "exit_pe": 7.3,
+          "target_price_5y": 120.69,
           "rates_pct": [
             0.0,
             0.0,
@@ -100,8 +100,8 @@
         "base": {
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
-          "exit_pe": 8.4,
-          "target_price_5y": 382.51,
+          "exit_pe": 8.5,
+          "target_price_5y": 388.58,
           "rates_pct": [
             35.0,
             22.5,
@@ -111,10 +111,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 48.8,
-          "years_to_2x": 1.7,
+          "cagr_pct": 48.4,
+          "years_to_2x": 1.8,
           "exit_pe": 22.4,
-          "target_price_5y": 1018.28,
+          "target_price_5y": 1020.92,
           "rates_pct": [
             35.0,
             22.5,
@@ -127,9 +127,9 @@
         "raw_y1_pct": 102.4
       },
       "headlines": [
-        "Chip stocks fall as Trump lets AI chip export limits on China become law",
-        "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
-        "Disney cuts health coverage for some employee spouses starting in 2027"
+        "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes",
+        "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
+        "Chip stocks are booming, but are they predictable?"
       ]
     },
     {
@@ -144,10 +144,10 @@
       "subsectors": [
         "стримінг"
       ],
-      "price": 64.77,
+      "price": 64.69,
       "target_buy_price": null,
-      "change_1w_pct": 5.27,
-      "change_1m_pct": 9.02,
+      "change_1w_pct": 5.14,
+      "change_1m_pct": 8.89,
       "verdict": "STRONG BUY",
       "numbers_verdict": "STRONG BUY",
       "verdict_note": null,
@@ -190,7 +190,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 17.23,
+        "multiplier": 17.21,
         "price_word": "Дешево",
         "lenses_total": 6,
         "eps_growth_2y_pct": 21.9,
@@ -211,7 +211,7 @@
           "cagr_pct": 5.4,
           "years_to_2x": 13.1,
           "exit_pe": 14.6,
-          "target_price_5y": 84.32,
+          "target_price_5y": 84.22,
           "rates_pct": [
             9.8,
             9.3,
@@ -224,7 +224,7 @@
           "cagr_pct": 19.8,
           "years_to_2x": 3.8,
           "exit_pe": 17.2,
-          "target_price_5y": 159.67,
+          "target_price_5y": 159.47,
           "rates_pct": [
             21.9,
             20.8,
@@ -234,10 +234,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 26.2,
+          "cagr_pct": 26.3,
           "years_to_2x": 3.0,
           "exit_pe": 22.4,
-          "target_price_5y": 207.22,
+          "target_price_5y": 207.66,
           "rates_pct": [
             21.9,
             20.8,
@@ -250,9 +250,9 @@
         "raw_y1_pct": 41.7
       },
       "headlines": [
-        "Selling Old Apple Can Cost More Than It Protects",
-        "Netflix fair value and upside: what the models show",
-        "Netflix customers want answers after NFL Christmas mess"
+        "Netflix vs. Paramount Skydance: Why 'content is still king' for streaming stocks",
+        "Is Netflix Stock Cheap Enough To Buy Yet?",
+        "Michael Burry sees 2 red flags behind your Netflix bill"
       ]
     },
     {
@@ -269,10 +269,10 @@
         "клауд",
         "реклама"
       ],
-      "price": 288.4,
+      "price": 290.61,
       "target_buy_price": null,
-      "change_1w_pct": 2.09,
-      "change_1m_pct": 5.68,
+      "change_1w_pct": 2.87,
+      "change_1m_pct": 6.49,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -322,11 +322,11 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 18.65,
+        "multiplier": 18.79,
         "price_word": "Справедлива",
         "lenses_total": 2,
         "eps_growth_2y_pct": 17.5,
-        "peg": 1.07,
+        "peg": 1.08,
         "adj_fcf_yield_pct": -0.15,
         "lenses": {
           "Проти S&P 500": 1,
@@ -342,8 +342,8 @@
         "bear": {
           "cagr_pct": 3.7,
           "years_to_2x": 19.2,
-          "exit_pe": 15.9,
-          "target_price_5y": 345.61,
+          "exit_pe": 16.0,
+          "target_price_5y": 348.25,
           "rates_pct": [
             7.9,
             7.5,
@@ -355,8 +355,8 @@
         "base": {
           "cagr_pct": 15.8,
           "years_to_2x": 4.7,
-          "exit_pe": 18.6,
-          "target_price_5y": 600.51,
+          "exit_pe": 18.8,
+          "target_price_5y": 605.11,
           "rates_pct": [
             17.5,
             16.6,
@@ -366,10 +366,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 20.1,
+          "cagr_pct": 20.0,
           "years_to_2x": 3.8,
           "exit_pe": 22.4,
-          "target_price_5y": 720.02,
+          "target_price_5y": 721.71,
           "rates_pct": [
             17.5,
             16.6,
@@ -382,9 +382,9 @@
         "raw_y1_pct": 80.7
       },
       "headlines": [
-        "Stock Of The Year: Apple",
-        "‘A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,’ Says Michael Burry. Broadcom Has Soared 32% in a Month",
-        "Uber Fell 25.6% in 2026 While Operating Profit Rose 30%. Are Robotaxis Already Priced In?"
+        "Reddit’s US Users Fell 2% While Revenue per User Jumped 53%. So Should the Stock Be Down 51%?",
+        "Mike George Returns to QVC Group, What’s His Mission?",
+        "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite"
       ]
     },
     {
@@ -401,10 +401,10 @@
         "мережеве обладнання",
         "корпоративний софт"
       ],
-      "price": 396.61,
+      "price": 403.05,
       "target_buy_price": null,
-      "change_1w_pct": 1.61,
-      "change_1m_pct": 32.07,
+      "change_1w_pct": 3.26,
+      "change_1m_pct": 34.21,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -448,12 +448,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 12.87,
+        "multiplier": 13.08,
         "price_word": "Справедлива",
         "lenses_total": 3,
         "eps_growth_2y_pct": 62.1,
         "peg": 0.21,
-        "adj_fcf_yield_pct": 2.08,
+        "adj_fcf_yield_pct": 2.04,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": -1,
@@ -468,8 +468,8 @@
         "bear": {
           "cagr_pct": -3.2,
           "years_to_2x": null,
-          "exit_pe": 10.9,
-          "target_price_5y": 337.12,
+          "exit_pe": 11.1,
+          "target_price_5y": 342.59,
           "rates_pct": [
             0.0,
             0.0,
@@ -481,8 +481,8 @@
         "base": {
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
-          "exit_pe": 12.9,
-          "target_price_5y": 1085.4,
+          "exit_pe": 13.1,
+          "target_price_5y": 1103.03,
           "rates_pct": [
             35.0,
             22.5,
@@ -492,10 +492,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 26.1,
+          "cagr_pct": 25.7,
           "years_to_2x": 3.0,
           "exit_pe": 15.0,
-          "target_price_5y": 1266.72,
+          "target_price_5y": 1266.62,
           "rates_pct": [
             35.0,
             22.5,
@@ -509,8 +509,8 @@
       },
       "headlines": [
         "Chip stocks fall as Trump lets AI chip export limits on China become law",
-        "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
-        "Should You Sell Texas Instruments Stock Now?"
+        "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
+        "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012"
       ]
     },
     {
@@ -520,10 +520,10 @@
       "basket": "пам'ять, спекуляція",
       "indexes": [],
       "subsectors": [],
-      "price": 87.78,
+      "price": 87.31,
       "target_buy_price": null,
-      "change_1w_pct": -4.92,
-      "change_1m_pct": 19.25,
+      "change_1w_pct": -5.43,
+      "change_1m_pct": 18.6,
       "verdict": "СПЕКУЛЯЦІЯ",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -570,12 +570,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 2.49,
+        "multiplier": 2.47,
         "price_word": "Дешево",
         "lenses_total": 4,
         "eps_growth_2y_pct": 99.7,
         "peg": 0.02,
-        "adj_fcf_yield_pct": 17.38,
+        "adj_fcf_yield_pct": 17.47,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": -1,
@@ -591,7 +591,7 @@
           "cagr_pct": 6.6,
           "years_to_2x": 10.9,
           "exit_pe": 2.1,
-          "target_price_5y": 120.57,
+          "target_price_5y": 119.93,
           "rates_pct": [
             15.8,
             10.1,
@@ -604,7 +604,7 @@
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
           "exit_pe": 2.5,
-          "target_price_5y": 240.23,
+          "target_price_5y": 238.94,
           "rates_pct": [
             35.0,
             22.5,
@@ -614,10 +614,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 30.3,
-          "years_to_2x": 2.6,
-          "exit_pe": 3.4,
-          "target_price_5y": 329.95,
+          "cagr_pct": 29.4,
+          "years_to_2x": 2.7,
+          "exit_pe": 3.3,
+          "target_price_5y": 316.33,
           "rates_pct": [
             35.0,
             22.5,
@@ -630,9 +630,9 @@
         "raw_y1_pct": 219.1
       },
       "headlines": [
-        "Memory stocks slide as Pentagon removes China’s CXMT from Section 1260H list",
-        "How Moderna stock soared 750% to become the S&P 500's top performer",
-        "Sandisk Is Down 39% Since October, and BNP Says Flash Has Further to Fall"
+        "Chip stocks are booming, but are they predictable?",
+        "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+        "Micron Is Down 37% From Its June High. Morgan Stanley Still Sees $1,000"
       ]
     },
     {
@@ -647,10 +647,10 @@
       "subsectors": [
         "корпоративний софт"
       ],
-      "price": 155.38,
+      "price": 155.7,
       "target_buy_price": null,
-      "change_1w_pct": -1.45,
-      "change_1m_pct": -20.99,
+      "change_1w_pct": -1.24,
+      "change_1m_pct": -20.83,
       "verdict": "AVOID",
       "numbers_verdict": "AVOID",
       "verdict_note": null,
@@ -698,12 +698,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 9.65,
+        "multiplier": 9.67,
         "price_word": "Справедлива",
         "lenses_total": 3,
         "eps_growth_2y_pct": 13.4,
         "peg": 0.72,
-        "adj_fcf_yield_pct": 12.25,
+        "adj_fcf_yield_pct": 12.23,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": 1,
@@ -719,7 +719,7 @@
           "cagr_pct": 1.6,
           "years_to_2x": 44.1,
           "exit_pe": 8.2,
-          "target_price_5y": 168.08,
+          "target_price_5y": 168.43,
           "rates_pct": [
             6.0,
             5.4,
@@ -732,7 +732,7 @@
           "cagr_pct": 11.0,
           "years_to_2x": 6.7,
           "exit_pe": 9.7,
-          "target_price_5y": 261.5,
+          "target_price_5y": 262.04,
           "rates_pct": [
             13.4,
             12.1,
@@ -742,7 +742,7 @@
           ]
         },
         "bull": {
-          "cagr_pct": 28.1,
+          "cagr_pct": 28.0,
           "years_to_2x": 2.8,
           "exit_pe": 19.8,
           "target_price_5y": 536.0,
@@ -774,10 +774,10 @@
       "subsectors": [
         "доставка"
       ],
-      "price": 60.81,
+      "price": 60.91,
       "target_buy_price": null,
-      "change_1w_pct": 1.65,
-      "change_1m_pct": -8.34,
+      "change_1w_pct": 1.81,
+      "change_1m_pct": -8.2,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -823,12 +823,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 13.81,
+        "multiplier": 13.83,
         "price_word": "Дешево",
         "lenses_total": 4,
         "eps_growth_2y_pct": 71.0,
         "peg": 0.19,
-        "adj_fcf_yield_pct": 6.92,
+        "adj_fcf_yield_pct": 6.91,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": -1,
@@ -843,8 +843,8 @@
         "bear": {
           "cagr_pct": 6.6,
           "years_to_2x": 10.9,
-          "exit_pe": 11.7,
-          "target_price_5y": 83.53,
+          "exit_pe": 11.8,
+          "target_price_5y": 83.67,
           "rates_pct": [
             15.8,
             10.1,
@@ -857,7 +857,7 @@
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
           "exit_pe": 13.8,
-          "target_price_5y": 166.42,
+          "target_price_5y": 166.69,
           "rates_pct": [
             35.0,
             22.5,
@@ -870,7 +870,7 @@
           "cagr_pct": 34.7,
           "years_to_2x": 2.3,
           "exit_pe": 22.4,
-          "target_price_5y": 269.47,
+          "target_price_5y": 270.12,
           "rates_pct": [
             35.0,
             22.5,
@@ -883,9 +883,9 @@
         "raw_y1_pct": -45.9
       },
       "headlines": [
-        "What Does Uber Technologies (UBER) India Rollout Mean For Long Distance Travel?",
-        "Uber Fell 25.6% in 2026 While Operating Profit Rose 30%. Are Robotaxis Already Priced In?",
-        "Uber Stock's Biggest Risk Is Drivers, Not Riders"
+        "Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast",
+        "‘Believe the Exponential,’ Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla. The Stock Just Fell 3% Anyway",
+        "Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock"
       ]
     },
     {
@@ -897,10 +897,10 @@
       "subsectors": [
         "клауд"
       ],
-      "price": 91.86,
+      "price": 93.18,
       "target_buy_price": null,
-      "change_1w_pct": -13.47,
-      "change_1m_pct": 8.09,
+      "change_1w_pct": -12.23,
+      "change_1m_pct": 9.64,
       "verdict": "AVOID",
       "numbers_verdict": "AVOID",
       "verdict_note": null,
@@ -950,12 +950,12 @@
       "valuation": {
         "basis": "P/OCF",
         "basis_note": "Обрано P/OCF",
-        "multiplier": 5.31,
+        "multiplier": 5.39,
         "price_word": "Пастка дешевизни",
         "lenses_total": -3,
         "eps_growth_2y_pct": -6713.0,
         "peg": null,
-        "adj_fcf_yield_pct": -46.16,
+        "adj_fcf_yield_pct": -45.51,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": 0,
@@ -970,8 +970,8 @@
         "bear": {
           "cagr_pct": -19.3,
           "years_to_2x": null,
-          "exit_pe": 2.9,
-          "target_price_5y": 31.53,
+          "exit_pe": 3.0,
+          "target_price_5y": 31.98,
           "rates_pct": [
             -9.0,
             -9.0,
@@ -983,8 +983,8 @@
         "base": {
           "cagr_pct": -20.0,
           "years_to_2x": null,
-          "exit_pe": 5.3,
-          "target_price_5y": 30.1,
+          "exit_pe": 5.4,
+          "target_price_5y": 30.53,
           "rates_pct": [
             -20.0,
             -20.0,
@@ -996,8 +996,8 @@
         "bull": {
           "cagr_pct": -20.0,
           "years_to_2x": null,
-          "exit_pe": 5.3,
-          "target_price_5y": 30.1,
+          "exit_pe": 5.4,
+          "target_price_5y": 30.53,
           "rates_pct": [
             -20.0,
             -20.0,
@@ -1010,9 +1010,9 @@
         "raw_y1_pct": 0.0
       },
       "headlines": [
-        "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
-        "IREN Builds on Managed AI Services: Can It Scale Further?",
-        "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute"
+        "“Money Is the New Bottleneck”: SemiAnalysis Sees an AI Cloud Shakeout in 2027",
+        "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
+        "Innodata vs. Nebius: Choosing Which Artificial Intelligence Stock to Buy for 2027"
       ]
     },
     {
@@ -1025,35 +1025,33 @@
         "Nasdaq 100"
       ],
       "subsectors": [],
-      "price": 182.56,
+      "price": 182.16,
       "target_buy_price": null,
-      "change_1w_pct": -0.98,
-      "change_1m_pct": 6.05,
+      "change_1w_pct": -1.2,
+      "change_1m_pct": 5.81,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
       "why_verdict": {
-        "pro": "Сильний бізнес: рівень B (78.7/100). Прогноз росту виручки +17.8%. Прогноз росту EPS +25.9%. Оцінка: справедлива ціна. Базовий CAGR 17.1%/рік.",
-        "con": "Песимістичний сценарій -2.8% на рік.",
+        "pro": "Сильний бізнес: рівень B (75.6/100). Прогноз росту виручки +17.8%. Прогноз росту EPS +25.9%. Оцінка: справедлива ціна. Базовий CAGR 17.1%/рік.",
+        "con": "Песимістичний сценарій -2.8% на рік. Високі виплати акціями (SBC > 30% від вільного грошового потоку) (-4).",
         "what_changes": "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить.",
         "limit": "5% – 10% портфеля."
       },
       "gate0_note": null,
       "position_advice": "5% – 10%",
-      "completeness_pct": 90,
+      "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
         "buys": 0,
         "sales": 13
       },
       "quality": {
-        "score": 78.7,
+        "score": 75.6,
         "scale_grade": "B",
         "grade": "B",
         "ceilings": [],
-        "missing_fields": [
-          "ROIC"
-        ],
+        "missing_fields": [],
         "breakdown": {
           "Прибутковість (15)": 9.8,
           "Ріст (20)": 16.8,
@@ -1061,10 +1059,12 @@
           "Моат (15)": 12.0,
           "Маржа (10)": 4.0,
           "Баланс (10)": 10.0,
-          "Капітал/SBC (10)": 9.1,
+          "Капітал/SBC (10)": 10.0,
           "Дисципліна (5)": 5.0
         },
-        "red_flags": [],
+        "red_flags": [
+          "Високі виплати акціями (SBC > 30% від вільного грошового потоку) (-4)"
+        ],
         "known_risks": [
           "Місцеві закони у великих містах можуть заборонити або обмежити короткострокову здачу житла",
           "Висока частка виплат акціями (SBC перевищує поріг 30% від вільного грошового потоку)",
@@ -1074,12 +1074,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 28.8,
+        "multiplier": 28.73,
         "price_word": "Справедлива",
         "lenses_total": 2,
         "eps_growth_2y_pct": 25.9,
         "peg": 1.11,
-        "adj_fcf_yield_pct": 4.6,
+        "adj_fcf_yield_pct": 4.61,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": -1,
@@ -1095,7 +1095,7 @@
           "cagr_pct": -2.8,
           "years_to_2x": null,
           "exit_pe": 16.0,
-          "target_price_5y": 158.07,
+          "target_price_5y": 158.11,
           "rates_pct": [
             11.6,
             10.1,
@@ -1108,7 +1108,7 @@
           "cagr_pct": 17.1,
           "years_to_2x": 4.4,
           "exit_pe": 24.8,
-          "target_price_5y": 401.57,
+          "target_price_5y": 401.67,
           "rates_pct": [
             25.9,
             22.5,
@@ -1120,8 +1120,8 @@
         "bull": {
           "cagr_pct": 20.6,
           "years_to_2x": 3.7,
-          "exit_pe": 28.8,
-          "target_price_5y": 465.78,
+          "exit_pe": 28.7,
+          "target_price_5y": 464.76,
           "rates_pct": [
             25.9,
             22.5,
@@ -1149,35 +1149,33 @@
         "Nasdaq 100"
       ],
       "subsectors": [],
-      "price": 152.08,
+      "price": 151.66,
       "target_buy_price": null,
-      "change_1w_pct": -0.74,
-      "change_1m_pct": 2.01,
+      "change_1w_pct": -1.01,
+      "change_1m_pct": 1.73,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
       "why_verdict": {
-        "pro": "Сильний бізнес: рівень B (73.9/100). Прогноз росту EPS +15.8%. Оцінка: справедлива ціна.",
+        "pro": "Сильний бізнес: рівень B (74.8/100). Прогноз росту EPS +15.8%. Оцінка: справедлива ціна.",
         "con": "Сервіси на базі ШІ та Google Travel можуть перехоплювати частину пошукового трафіку мандрівників.",
         "what_changes": "Зниження ціни до зони «Дешево» за збереження росту може дати STRONG BUY.",
         "limit": "5% – 10% портфеля."
       },
       "gate0_note": null,
       "position_advice": "5% – 10%",
-      "completeness_pct": 90,
+      "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
         "buys": 0,
         "sales": 16
       },
       "quality": {
-        "score": 73.9,
+        "score": 74.8,
         "scale_grade": "B",
         "grade": "B",
         "ceilings": [],
-        "missing_fields": [
-          "ROIC"
-        ],
+        "missing_fields": [],
         "breakdown": {
           "Прибутковість (15)": 9.8,
           "Ріст (20)": 13.0,
@@ -1185,7 +1183,7 @@
           "Моат (15)": 12.0,
           "Маржа (10)": 6.0,
           "Баланс (10)": 7.0,
-          "Капітал/SBC (10)": 9.1,
+          "Капітал/SBC (10)": 10.0,
           "Дисципліна (5)": 5.0
         },
         "red_flags": [],
@@ -1198,12 +1196,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 12.43,
+        "multiplier": 12.4,
         "price_word": "Справедлива",
         "lenses_total": 3,
         "eps_growth_2y_pct": 15.8,
         "peg": 0.79,
-        "adj_fcf_yield_pct": 8.17,
+        "adj_fcf_yield_pct": 8.19,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": -1,
@@ -1218,8 +1216,8 @@
         "bear": {
           "cagr_pct": 3.0,
           "years_to_2x": 23.3,
-          "exit_pe": 10.6,
-          "target_price_5y": 176.47,
+          "exit_pe": 10.5,
+          "target_price_5y": 175.98,
           "rates_pct": [
             7.8,
             7.1,
@@ -1232,7 +1230,7 @@
           "cagr_pct": 14.3,
           "years_to_2x": 5.2,
           "exit_pe": 12.4,
-          "target_price_5y": 296.22,
+          "target_price_5y": 295.41,
           "rates_pct": [
             17.4,
             15.7,
@@ -1242,10 +1240,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 19.8,
+          "cagr_pct": 19.9,
           "years_to_2x": 3.8,
           "exit_pe": 15.8,
-          "target_price_5y": 376.06,
+          "target_price_5y": 375.93,
           "rates_pct": [
             17.4,
             15.7,
@@ -1258,9 +1256,9 @@
         "raw_y1_pct": 14.2
       },
       "headlines": [
+        "Booking Holdings Stock Has Been Flat - But Value Investors Love It - Here's Why",
         "Apple Will Be “Eventually Swallowed by the Digital Singularity,” per Naval Ravikant. Can Its Premium Survive?",
-        "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
-        "Alibaba Group vs. Booking Holdings: Which Company Is Seeing the Better Revenue Trend?"
+        "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds"
       ]
     }
   ]
