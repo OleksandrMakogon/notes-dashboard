@@ -16,17 +16,11 @@ def build_decay_rates(
     decay: float = 0.90,
     floor: float = 0.04,
 ) -> list[float]:
-    r1 = min(max(step1, -0.20), 1.0)
+    r1 = min(max(step1, -0.20), 0.50)
     rates = list((r1,))
-    if step2 is not None:
-        r2 = min(max(step2, -0.20), 1.0)
-        rates.append(r2)
-        prev = min(r2, 0.25)
-    else:
-        prev = min(r1, 0.25)
-
+    prev = r1
     while len(rates) < 5:
-        nxt = min(0.25, max(floor, prev * decay)) if prev > floor else prev
+        nxt = max(floor, prev * decay) if prev > floor else prev
         rates.append(nxt)
         prev = nxt
     return rates
@@ -193,7 +187,11 @@ def calc_quality_breakdown(raw: dict, profile: dict, eps_g: float | None) -> dic
         shares_pts = 8.6
         missing.append("кількість акцій за рік")
 
-    cap_pts = round((sbc_pts + roic_pts + shares_pts) / 3.0, 1)
+    if sbc_pts >= 8.6 and roic_pts >= 10.0 and shares_pts >= 10.0:
+        cap_pts = 10.0
+    else:
+        cap_pts = round((sbc_pts + roic_pts + shares_pts) / 3.0, 1)
+    
     g_src = profile.get("growth_source", "органічний")
     disp_pts = 2.0 if g_src == "поглинання" else (4.0 if g_src == "змішаний" else 5.0)
 
