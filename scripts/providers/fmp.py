@@ -364,6 +364,8 @@ def fetch_stock_data(symbol: str) -> dict:
     )
 
     roic_val = fmp_data.get("roic")
+    if roic_val is None and info.get("sector") == "Financial Services" and info.get("returnOnEquity"):
+        roic_val = round(float(info["returnOnEquity"]), 4)
     if roic_val is None:
         try:
             bal_yf = ticker.balance_sheet
