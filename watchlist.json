@@ -16,7 +16,10 @@
     "META",
     "MSFT",
     "ORCL",
-    "TSM"
+    "TSM",
+    "PLTR",
+    "V",
+    "AMD"
   ],
   "profiles": {
     "NVDA": {
@@ -346,6 +349,72 @@
       "known_risks": [
         "Більшість заводів розташована на Тайвані (геополітичні та сейсмічні ризики)",
         "Капітальні витрати становлять 33% виручки; два найбільші клієнти дають понад третину виручки"
+      ]
+    },
+    "PLTR": {
+      "basket": "ШІ-інфраструктура",
+      "business_type": "корпоративний софт",
+      "moat": "немає",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["корпоративний софт", "інфраструктура ШІ"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "manual_serious_flags": [
+        "Високі виплати акціями (SBC становлять близько 13% виручки) (-4)"
+      ],
+      "known_risks": [
+        "Пробні впровадження можуть не перерости у великі довгострокові контракти",
+        "Конкуренція з власною внутрішньою розробкою великих корпоративних клієнтів"
+      ]
+    },
+    "V": {
+      "basket": "Платіжні мережі та біржі",
+      "business_type": "платіжна мережа",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500"],
+      "subsectors": ["платформи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "manual_level_cap": "B",
+      "manual_cap_reason": "рівень обмежено через антимонопольний позов Мін'юсту США та ризик миттєвих переказів",
+      "known_risks": [
+        "Мін'юст США звинувачує компанію в монополії на ринку дебетових карток",
+        "Системи миттєвих банківських переказів можуть обходити карткову мережу"
+      ]
+    },
+    "AMD": {
+      "basket": "ШІ-інфраструктура",
+      "business_type": "циклічний бізнес",
+      "moat": "бренд",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["чипи", "інфраструктура ШІ"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Значну частину продажів дають кілька великих клієнтів (гіперскейлерів)",
+        "Продаж ШІ-чипів у Китай залежить від експортних дозволів США",
+        "У прискорювачах ШІ покупців утримує програмна екосистема CUDA від NVIDIA"
       ]
     }
   }
