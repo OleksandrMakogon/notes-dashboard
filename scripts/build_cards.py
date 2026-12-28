@@ -6,10 +6,7 @@ from datetime import datetime, timezone
 from providers import fmp, yahoo
 from scoring import score_company
 
-PROVIDERS = {
-    "yahoo": yahoo,
-    "fmp": fmp,
-}
+PROVIDERS = {"yahoo": yahoo, "fmp": fmp}
 
 
 def main():
@@ -19,12 +16,14 @@ def main():
     provider_name = config.get("provider", "yahoo")
     provider = PROVIDERS[provider_name]
     market_pe = provider.get_market_pe(config.get("benchmark", "SPY"))
+    moat_map = config.get("moat_scores", {})
 
     cards = []
     for symbol in config["tickers"]:
         try:
             raw = provider.fetch_stock_data(symbol)
-            cards.append(score_company(raw, market_pe))
+            moat = moat_map.get(symbol, 8)
+            cards.append(score_company(raw, market_pe, moat_score=moat))
             time.sleep(2)
         except Exception as e:
             print(f"Помилка обробки {symbol}: {e}")
