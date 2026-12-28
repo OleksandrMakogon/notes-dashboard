@@ -245,6 +245,8 @@ def _extract_yf_extras(ticker: yf.Ticker, info: dict) -> dict:
             q_ni = [float(x) for x in qinc.loc["Net Income"].dropna().tolist()]
             if len(q_ni) >= 8 and abs(sum(q_ni[4:8])) > 0:
                 ttm_eps_g = (sum(q_ni[:4]) - sum(q_ni[4:8])) / abs(sum(q_ni[4:8]))
+            elif len(q_ni) >= 5 and abs(q_ni[4]) > 0:
+                ttm_eps_g = (q_ni[0] - q_ni[4]) / abs(q_ni[4])
     except Exception:
         pass
 
