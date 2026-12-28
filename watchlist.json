@@ -3,5 +3,8 @@
   "benchmark": "SPY",
   "tickers": [
     "NVDA"
-  ]
+  ],
+  "moat_scores": {
+    "NVDA": 14
+  }
 }
