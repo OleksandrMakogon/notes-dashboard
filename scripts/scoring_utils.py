@@ -304,3 +304,71 @@ def evaluate_lenses(
                 price_flags.append("Дорого без росту")
 
     return price_word, lenses, total, price_flags
+
+def build_why_verdict(
+    final_verdict: str,
+    grade: str,
+    quality_score: float,
+    price_word: str,
+    rev_g: float | None,
+    eps_g: float | None,
+    base_cagr: float,
+    bear_cagr: float,
+    red_flags: list[str],
+    ceilings: list[str],
+    cycle_warning: str | None,
+    known_risks: list[str],
+    target_buy_price: float | None,
+    pos_advice: str,
+    gate0_note: str | None,
+) -> dict:
+    pros = list()
+    if grade in ("A", "B"):
+        pros.append(f"Сильний бізнес: рівень {grade} ({quality_score}/100)")
+    if rev_g is not None and rev_g >= 0.10:
+        pros.append(f"Прогноз росту виручки +{round(rev_g * 100, 1)}%")
+    if eps_g is not None and eps_g >= 0.14:
+        pros.append(f"Прогноз росту EPS +{round(eps_g * 100, 1)}%")
+    if price_word in ("Дешево", "Справедлива"):
+        pros.append(f"Оцінка: {price_word.lower()} ціна")
+    if base_cagr >= 15.0:
+        pros.append(f"Базовий CAGR {base_cagr}%/рік")
+
+    cons = list()
+    if cycle_warning:
+        cons.append(cycle_warning)
+    if bear_cagr < 0:
+        cons.append(f"Песимістичний сценарій {bear_cagr}% на рік")
+    if red_flags:
+        cons.append(red_flags[0])
+    if price_word in ("Дорого, але росте", "Дорого без росту", "Пастка дешевизни"):
+        cons.append(f"Оцінка: {price_word.lower()}")
+    if base_cagr < 10.0:
+        cons.append(f"Низький базовий CAGR ({base_cagr}%/рік)")
+    if not cons and known_risks:
+        cons.append(known_risks[0])
+
+    if final_verdict == "STRONG BUY":
+        change_txt = "Уповільнення прогнозів росту (виручка <10% або EPS <14%), поява критичного прапорця чи ріст ціни."
+    elif final_verdict == "BUY":
+        if ceilings or bear_cagr < 0:
+            change_txt = "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить."
+        else:
+            change_txt = "Зниження ціни до зони «Дешево» за збереження росту може дати STRONG BUY."
+    elif final_verdict == "BUY WAIT":
+        if target_buy_price:
+            change_txt = f"Зниження ціни до ${target_buy_price} (для потрібного CAGR) або усунення прапорців ризику."
+        else:
+            change_txt = "Усунення критичних прапорців якості або відновлення прогнозів компанії."
+    elif final_verdict == "НЕ МІЙ СЕКТОР":
+        change_txt = f"Кошик зі стоп-листа ({gate0_note or 'потрібен ручний виняток для зміни вердикту'})."
+    else:
+        change_txt = "Покращення фундаментальної якості бізнесу або перегляд інвестиційної тези."
+
+    return {
+        "pro": ". ".join(pros) + "." if pros else "Базові показники в межах норми.",
+        "con": ". ".join(cons) + "." if cons else "Критичних зауважень за цифрами не виявлено.",
+        "what_changes": change_txt,
+        "limit": f"{pos_advice} портфеля.",
+    }
+
