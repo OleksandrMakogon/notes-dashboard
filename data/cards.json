@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 04:37 UTC",
-  "provider": "yahoo",
+  "updated_at": "2026-12-28 12:12 UTC",
+  "provider": "fmp",
   "benchmark_pe": 22.46,
   "cards": [
     {
@@ -26,7 +26,7 @@
       "position_advice": "5% – 10%",
       "completeness_pct": 90,
       "quality": {
-        "score": 87.4,
+        "score": 87.9,
         "scale_grade": "A",
         "grade": "B",
         "ceilings": [
@@ -42,13 +42,14 @@
           "Моат (15)": 15.0,
           "Маржа (10)": 10.0,
           "Баланс (10)": 10.0,
-          "Капітал/SBC (10)": 8.6,
+          "Капітал/SBC (10)": 9.1,
           "Дисципліна (5)": 5.0
         },
         "red_flags": [],
         "known_risks": [
           "Висока концентрація виручки серед 3–4 найбільших гіперскейлерів",
-          "Експортні обмеження США на постачання чипів до Китаю"
+          "Експортні обмеження США на постачання чипів до Китаю",
+          "Можливий пік циклу: ріст EPS за 12 міс. +105%"
         ]
       },
       "valuation": {
@@ -58,21 +59,21 @@
         "price_word": "Дешево",
         "lenses_total": 5,
         "peg": 0.16,
-        "adj_fcf_yield_pct": 2.65,
+        "adj_fcf_yield_pct": 2.27,
         "lenses": {
           "Проти S&P 500": 1,
-          "Проти історії": 0,
-          "PEG": 2,
+          "Проти історії": 1,
+          "PEG": 1,
           "FCF Yield після SBC": 0,
           "Ріст проти ринку": 1
         },
         "price_flags": [],
-        "cycle_warning": null
+        "cycle_warning": "Можливий пік циклу: ріст EPS за 12 міс. +105%"
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": 8.8,
-          "years_to_2x": 8.2,
+          "cagr_pct": 8.4,
+          "years_to_2x": 8.6,
           "exit_pe": 4.7
         },
         "base": {
@@ -81,17 +82,17 @@
           "exit_pe": 8.5
         },
         "bull": {
-          "cagr_pct": 30.1,
-          "years_to_2x": 2.6,
-          "exit_pe": 8.5
+          "cagr_pct": 38.9,
+          "years_to_2x": 2.1,
+          "exit_pe": 11.8
         },
         "y1_capped_100": true,
-        "raw_y1_pct": 107.7
+        "raw_y1_pct": 102.4
       },
       "headlines": [
-        "Singapore charges Megaspeed over alleged handling of criminal proceeds",
-        "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
-        "Asian stocks sink as Trump to allow US chip bill to become law"
+        "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
+        "Chip shares fall as strict new U.S. chip export curbs loom",
+        "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts"
       ]
     }
   ]
