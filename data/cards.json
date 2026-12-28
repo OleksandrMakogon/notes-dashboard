@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:27 UTC",
+  "updated_at": "2026-12-28 12:34 UTC",
   "provider": "fmp",
   "benchmark_pe": 22.46,
   "cards": [
@@ -23,33 +23,28 @@
       "verdict": "STRONG BUY",
       "numbers_verdict": "STRONG BUY",
       "gate0_note": null,
-      "position_advice": "5% – 10%",
-      "completeness_pct": 90,
+      "position_advice": "5% – 15% (до 15% при STRONG BUY)",
+      "completeness_pct": 100,
       "quality": {
-        "score": 87.9,
+        "score": 93.0,
         "scale_grade": "A",
-        "grade": "B",
-        "ceilings": [
-          "Стеля B: прибуткова менше 5 років"
-        ],
-        "missing_fields": [
-          "ROIC"
-        ],
+        "grade": "A",
+        "ceilings": [],
+        "missing_fields": [],
         "breakdown": {
-          "Прибутковість (15)": 9.8,
+          "Прибутковість (15)": 15.0,
           "Ріст (20)": 20.0,
           "Прогнозованість (15)": 9.0,
           "Моат (15)": 15.0,
           "Маржа (10)": 10.0,
           "Баланс (10)": 10.0,
-          "Капітал/SBC (10)": 9.1,
+          "Капітал/SBC (10)": 9.0,
           "Дисципліна (5)": 5.0
         },
         "red_flags": [],
         "known_risks": [
           "Висока концентрація виручки серед 3–4 найбільших гіперскейлерів",
-          "Експортні обмеження США на постачання чипів до Китаю",
-          "Можливий пік циклу: ріст EPS за 12 міс. +105%"
+          "Експортні обмеження США на постачання чипів до Китаю"
         ]
       },
       "valuation": {
@@ -57,18 +52,18 @@
         "basis_note": "",
         "multiplier": 8.52,
         "price_word": "Дешево",
-        "lenses_total": 5,
+        "lenses_total": 7,
         "peg": 0.16,
-        "adj_fcf_yield_pct": 2.27,
+        "adj_fcf_yield_pct": 2.65,
         "lenses": {
           "Проти S&P 500": 1,
-          "Проти історії": 1,
-          "PEG": 1,
+          "Проти історії": 2,
+          "PEG": 2,
           "FCF Yield після SBC": 0,
           "Ріст проти ринку": 1
         },
         "price_flags": [],
-        "cycle_warning": "Можливий пік циклу: ріст EPS за 12 міс. +105%"
+        "cycle_warning": null
       },
       "scenarios": {
         "bear": {
@@ -82,17 +77,17 @@
           "exit_pe": 8.5
         },
         "bull": {
-          "cagr_pct": 38.9,
-          "years_to_2x": 2.1,
-          "exit_pe": 11.8
+          "cagr_pct": 92.5,
+          "years_to_2x": 1.1,
+          "exit_pe": 60.3
         },
         "y1_capped_100": true,
         "raw_y1_pct": 102.4
       },
       "headlines": [
+        "Mizuho’s Jordan Klein shares his top tech stock picks and avoids for 2027",
         "Stocks hit after strikes on Cuba, US chip export ban",
-        "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
-        "Is Sandisk Too Late to Buy After Its 195% Run in 2026?"
+        "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027."
       ]
     }
   ]
