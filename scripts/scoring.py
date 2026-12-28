@@ -301,7 +301,11 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     target_buy_price = None
     if final_verdict == "BUY WAIT" or (final_verdict == "НЕ МІЙ СЕКТОР" and num_verdict == "BUY WAIT"):
         proj_5y = raw["price"] * ((1.0 + base_cagr / 100.0) ** 5)
-        target_buy_price = round(proj_5y / ((1.0 + buy_cagr_bar / 100.0) ** 5), 2)
+        cagr_entry = proj_5y / ((1.0 + buy_cagr_bar / 100.0) ** 5)
+        if mult and mult > 19.0 and cagr_entry >= raw["price"]:
+            target_buy_price = round(raw["price"] * (19.0 / mult), 2)
+        else:
+            target_buy_price = round(min(cagr_entry, raw["price"] * 0.95), 2)
 
     raw_y1 = eps_g_y1 if eps_g_y1 is not None else 0.0
     valid_subsectors = [s for s in (profile.get("subsectors") or ()) if s in VALID_SUBSECTORS]
