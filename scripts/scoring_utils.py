@@ -356,7 +356,10 @@ def build_why_verdict(
     if final_verdict == "STRONG BUY":
         change_txt = "Уповільнення прогнозів росту (виручка <10% або EPS <14%), поява критичного прапорця чи ріст ціни."
     elif final_verdict == "BUY":
-        if ceilings or bear_cagr < 0:
+        if grade not in ("A", "B"):
+            gap = round(70.0 - quality_score, 1)
+            change_txt = f"До рівня B бракує {gap} бала якості (потрібно від 70.0 для STRONG BUY). Нижча ціна вердикт уже не покращить."
+        elif ceilings or bear_cagr < 0:
             change_txt = "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить."
         else:
             change_txt = "Зниження ціни до зони «Дешево» за збереження росту може дати STRONG BUY."
