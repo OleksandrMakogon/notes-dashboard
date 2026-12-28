@@ -227,40 +227,30 @@ def _extract_yf_extras(ticker: yf.Ticker, info: dict) -> dict:
         pass
 
     quarterly_fcf = []
+    ttm_fcf = None
     try:
         qcf = ticker.quarterly_cashflow
         if qcf is not None and not qcf.empty and "Free Cash Flow" in qcf.index:
-            quarterly_fcf = [float(x) for x in qcf.loc["Free Cash Flow"].dropna().tolist()[:4]]
+            vals = [float(x) for x in qcf.loc["Free Cash Flow"].dropna().tolist()]
+            quarterly_fcf = vals[:4]
+            if len(vals) >= 4:
+                ttm_fcf = sum(vals[:4])
     except Exception:
         pass
 
-    earnings_beats = None
-    earnings_total = 0
+    ttm_eps_g = None
     try:
-        eh = ticker.earnings_history
-        if eh is not None and not eh.empty and "epsActual" in eh.columns and "epsEstimate" in eh.columns:
-            recent = eh.dropna(subset=["epsActual", "epsEstimate"]).tail(4)
-            earnings_total = len(recent)
-            if earnings_total > 0:
-                earnings_beats = int((recent["epsActual"] >= recent["epsEstimate"]).sum())
-    except Exception:
-        pass
-
-    insider_buys = 0
-    insider_sales = 0
-    try:
-        it = ticker.insider_transactions
-        if it is not None and not it.empty and "Text" in it.columns:
-            for txt in it["Text"].dropna().astype(str).tolist()[:30]:
-                low = txt.lower()
-                if "purchase" in low or "buy" in low:
-                    insider_buys += 1
-                elif "sale" in low or "sold" in low:
-                    insider_sales += 1
+        qinc = ticker.quarterly_income_stmt
+        if qinc is not None and not qinc.empty and "Net Income" in qinc.index:
+            q_ni = [float(x) for x in qinc.loc["Net Income"].dropna().tolist()]
+            if len(q_ni) >= 8 and abs(sum(q_ni[4:8])) > 0:
+                ttm_eps_g = (sum(q_ni[:4]) - sum(q_ni[4:8])) / abs(sum(q_ni[4:8]))
     except Exception:
         pass
 
     return {
+        "ttm_fcf": ttm_fcf,
+        "ttm_eps_g": ttm_eps_g,
         "rev_growth": rev_g,
         "eps_growth": eps_y1,
         "eps_growth_y2": eps_y2,
@@ -269,7 +259,6 @@ def _extract_yf_extras(ticker: yf.Ticker, info: dict) -> dict:
         "earnings_total": earnings_total,
         "insider_summary": {"buys": insider_buys, "sales": insider_sales},
     }
-
 
 def get_market_pe(benchmark: str = "SPY") -> float:
     try:
@@ -366,14 +355,14 @@ def fetch_stock_data(symbol: str) -> dict:
         "eps_growth": extras["eps_growth"],
         "eps_growth_y2": extras["eps_growth_y2"],
         "eps_step_1": extras["eps_growth_y2"],
-        "ttm_eps_growth": fmp_data.get("ttm_eps_growth") or info.get("earningsQuarterlyGrowth"),
+        "ttm_eps_growth": extras["ttm_eps_g"] if extras["ttm_eps_g"] is not None else (fmp_data.get("ttm_eps_growth") or info.get("earningsQuarterlyGrowth")),
+        "fcf": extras["ttm_fcf"] if extras["ttm_fcf"] is not None else (fmp_data.get("fcf") if fmp_data.get("fcf") is not None else info.get("freeCashflow")),
         "net_margin": fmp_data.get("net_margin") if fmp_data.get("net_margin") is not None else info.get("profitMargins"),
         "op_margin": fmp_data.get("op_margin") if fmp_data.get("op_margin") is not None else info.get("operatingMargins"),
         "eff_tax_rate": fmp_data.get("eff_tax_rate"),
         "roic": fmp_data.get("roic"),
         "ocf": fmp_data.get("ocf") if fmp_data.get("ocf") is not None else info.get("operatingCashflow"),
         "capex": fmp_data.get("capex") or 0.0,
-        "fcf": fmp_data.get("fcf") if fmp_data.get("fcf") is not None else info.get("freeCashflow"),
         "quarterly_fcf": extras["quarterly_fcf"],
         "sbc": fmp_data.get("sbc") or 0.0,
         "external_financing": fmp_data.get("external_financing") or 0.0,
