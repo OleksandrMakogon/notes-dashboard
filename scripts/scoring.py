@@ -180,7 +180,8 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     cur_mult_safe = mult or 25.0
 
     s1 = raw.get("eps_step_1") if raw.get("eps_step_1") is not None else (eps_g_y2 if eps_g_y2 is not None else (eps_g or 0.10))
-    base_rates = build_decay_rates(s1, raw.get("eps_step_2"), decay=0.90, floor=0.04)
+    post_ntm_step = (eps_g_y2 * 0.5) if eps_g_y2 is not None else ((eps_g * 0.5) if eps_g is not None else 0.10)
+    base_rates = build_decay_rates(post_ntm_step, decay=0.90, floor=0.04)
 
     base_exit_pe = min(cur_mult_safe, pe_avg)
     bull_exit_pe = max(cur_mult_safe, min(pe_avg, max(market_pe, 17.5)))
