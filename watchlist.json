@@ -2,7 +2,8 @@
   "provider": "fmp",
   "benchmark": "SPY",
   "tickers": [
-    "NVDA"
+    "NVDA",
+    "NFLX"
   ],
   "profiles": {
     "NVDA": {
@@ -37,6 +38,34 @@
       "known_risks": [
         "Висока концентрація виручки серед 3–4 найбільших гіперскейлерів",
         "Експортні обмеження США на постачання чипів до Китаю"
+      ]
+    },
+    "NFLX": {
+      "basket": "Підписочні сервіси з операційним важелем",
+      "business_type": "підписка",
+      "moat": "бренд",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "стримінг"
+      ],
+      "client_concentration": {
+        "top1_pct": null,
+        "top2_pct": null
+      },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Високі постійні витрати на виробництво контенту для утримання аудиторії",
+        "Інтенсивна конкуренція за увагу глядачів (YouTube, Disney+, Amazon Prime)"
       ]
     }
   }
