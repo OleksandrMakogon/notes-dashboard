@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:44 UTC",
+  "updated_at": "2026-12-28 12:54 UTC",
   "provider": "fmp",
   "benchmark_pe": 22.46,
   "cards": [
@@ -74,51 +74,51 @@
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": 51.9,
-          "years_to_2x": 1.7,
-          "exit_pe": 21.2,
-          "target_price_5y": 1146.53,
+          "cagr_pct": 9.5,
+          "years_to_2x": 7.6,
+          "exit_pe": 7.2,
+          "target_price_5y": 223.14,
           "rates_pct": [
             32.6,
-            29.3,
-            26.4,
-            23.7,
-            21.4
+            10.1,
+            9.1,
+            8.2,
+            7.4
           ]
         },
         "base": {
-          "cagr_pct": 59.0,
-          "years_to_2x": 1.5,
+          "cagr_pct": 28.4,
+          "years_to_2x": 2.8,
           "exit_pe": 8.5,
-          "target_price_5y": 1443.39,
+          "target_price_5y": 495.65,
           "rates_pct": [
             72.4,
-            65.2,
-            58.6,
-            52.8,
-            47.5
+            22.5,
+            20.2,
+            18.2,
+            16.4
           ]
         },
         "bull": {
-          "cagr_pct": 93.1,
-          "years_to_2x": 1.1,
+          "cagr_pct": 55.9,
+          "years_to_2x": 1.6,
           "exit_pe": 22.5,
-          "target_price_5y": 3804.24,
+          "target_price_5y": 1306.34,
           "rates_pct": [
             72.4,
-            65.2,
-            58.6,
-            52.8,
-            47.5
+            22.5,
+            20.2,
+            18.2,
+            16.4
           ]
         },
         "y1_capped_100": true,
         "raw_y1_pct": 102.4
       },
       "headlines": [
+        "Berkshire Hathaway Is Closing Out the Year Near an All-Time High. Here’s What Could Power the Stock in 2027.",
         "Mizuho’s Klein shares his top tech stock picks and avoids for 2027",
-        "Stocks hit after strikes on Cuba, US chip export ban",
-        "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027."
+        "Stocks hit after strikes on Cuba, US chip export ban"
       ]
     }
   ]
