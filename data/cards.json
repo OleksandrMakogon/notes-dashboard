@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28 20:46 UTC",
+  "updated_at": "2026-12-28 21:18 UTC",
   "provider": "fmp",
-  "benchmark_pe": 22.39,
+  "benchmark_pe": 22.41,
   "cards": [
     {
       "ticker": "NVDA",
@@ -16,10 +16,10 @@
         "чипи",
         "моделі ШІ"
       ],
-      "price": 141.6,
+      "price": 141.85,
       "target_buy_price": null,
-      "change_1w_pct": 0.27,
-      "change_1m_pct": -5.0,
+      "change_1w_pct": 0.45,
+      "change_1m_pct": -4.84,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": "песимістичний сценарій дає -3.2% на рік, тому BUY, а не STRONG BUY",
@@ -67,12 +67,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 8.51,
+        "multiplier": 8.52,
         "price_word": "Дешево",
         "lenses_total": 6,
         "eps_growth_2y_pct": 86.8,
         "peg": 0.1,
-        "adj_fcf_yield_pct": 3.55,
+        "adj_fcf_yield_pct": 3.54,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": 1,
@@ -88,7 +88,7 @@
           "cagr_pct": -3.2,
           "years_to_2x": null,
           "exit_pe": 7.2,
-          "target_price_5y": 120.36,
+          "target_price_5y": 120.57,
           "rates_pct": [
             0.0,
             0.0,
@@ -101,7 +101,7 @@
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
           "exit_pe": 8.5,
-          "target_price_5y": 387.52,
+          "target_price_5y": 388.2,
           "rates_pct": [
             35.0,
             22.5,
@@ -114,7 +114,7 @@
           "cagr_pct": 48.4,
           "years_to_2x": 1.8,
           "exit_pe": 22.4,
-          "target_price_5y": 1019.66,
+          "target_price_5y": 1020.95,
           "rates_pct": [
             35.0,
             22.5,
@@ -127,9 +127,9 @@
         "raw_y1_pct": 102.4
       },
       "headlines": [
+        "Semiconductor stocks just had their wildest year since the dot-com bust",
         "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes",
-        "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-        "Chip stocks are booming, but are they predictable?"
+        "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount"
       ]
     },
     {
@@ -144,10 +144,10 @@
       "subsectors": [
         "стримінг"
       ],
-      "price": 64.57,
+      "price": 64.6,
       "target_buy_price": null,
-      "change_1w_pct": 4.93,
-      "change_1m_pct": 8.68,
+      "change_1w_pct": 4.99,
+      "change_1m_pct": 8.74,
       "verdict": "STRONG BUY",
       "numbers_verdict": "STRONG BUY",
       "verdict_note": null,
@@ -190,7 +190,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 17.18,
+        "multiplier": 17.19,
         "price_word": "Дешево",
         "lenses_total": 6,
         "eps_growth_2y_pct": 21.9,
@@ -211,7 +211,7 @@
           "cagr_pct": 5.4,
           "years_to_2x": 13.1,
           "exit_pe": 14.6,
-          "target_price_5y": 84.06,
+          "target_price_5y": 84.1,
           "rates_pct": [
             9.8,
             9.3,
@@ -224,7 +224,7 @@
           "cagr_pct": 19.8,
           "years_to_2x": 3.8,
           "exit_pe": 17.2,
-          "target_price_5y": 159.18,
+          "target_price_5y": 159.25,
           "rates_pct": [
             21.9,
             20.8,
@@ -237,7 +237,7 @@
           "cagr_pct": 26.3,
           "years_to_2x": 3.0,
           "exit_pe": 22.4,
-          "target_price_5y": 207.47,
+          "target_price_5y": 207.58,
           "rates_pct": [
             21.9,
             20.8,
@@ -269,10 +269,10 @@
         "клауд",
         "реклама"
       ],
-      "price": 290.5,
+      "price": 290.16,
       "target_buy_price": null,
-      "change_1w_pct": 2.84,
-      "change_1m_pct": 6.45,
+      "change_1w_pct": 2.72,
+      "change_1m_pct": 6.33,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -322,11 +322,11 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 18.78,
+        "multiplier": 18.76,
         "price_word": "Справедлива",
         "lenses_total": 2,
         "eps_growth_2y_pct": 17.5,
-        "peg": 1.08,
+        "peg": 1.07,
         "adj_fcf_yield_pct": -0.15,
         "lenses": {
           "Проти S&P 500": 1,
@@ -342,8 +342,8 @@
         "bear": {
           "cagr_pct": 3.7,
           "years_to_2x": 19.2,
-          "exit_pe": 16.0,
-          "target_price_5y": 348.12,
+          "exit_pe": 15.9,
+          "target_price_5y": 347.71,
           "rates_pct": [
             7.9,
             7.5,
@@ -356,7 +356,7 @@
           "cagr_pct": 15.8,
           "years_to_2x": 4.7,
           "exit_pe": 18.8,
-          "target_price_5y": 604.88,
+          "target_price_5y": 604.17,
           "rates_pct": [
             17.5,
             16.6,
@@ -366,10 +366,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 19.9,
+          "cagr_pct": 20.0,
           "years_to_2x": 3.8,
           "exit_pe": 22.4,
-          "target_price_5y": 721.22,
+          "target_price_5y": 721.63,
           "rates_pct": [
             17.5,
             16.6,
@@ -382,9 +382,9 @@
         "raw_y1_pct": 80.7
       },
       "headlines": [
-        "Google's Gemini Crackdown Reveals a Bigger Threat",
-        "Reddit’s US Users Fell 2% While Revenue per User Jumped 53%. So Should the Stock Be Down 51%?",
-        "Mike George Returns to QVC Group, What’s His Mission?"
+        "Sector Update: Tech Stocks Fall Late Afternoon",
+        "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+        "Billionaire Paul Singer Had $886 Million Riding on 2 Stocks That Help Americans Find and Buy the Perfect Gift"
       ]
     },
     {
@@ -401,10 +401,10 @@
         "мережеве обладнання",
         "корпоративний софт"
       ],
-      "price": 402.4,
+      "price": 404.12,
       "target_buy_price": null,
-      "change_1w_pct": 3.09,
-      "change_1m_pct": 34.0,
+      "change_1w_pct": 3.53,
+      "change_1m_pct": 34.57,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -448,12 +448,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 13.06,
+        "multiplier": 13.12,
         "price_word": "Справедлива",
         "lenses_total": 3,
         "eps_growth_2y_pct": 62.1,
         "peg": 0.21,
-        "adj_fcf_yield_pct": 2.05,
+        "adj_fcf_yield_pct": 2.04,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": -1,
@@ -468,8 +468,8 @@
         "bear": {
           "cagr_pct": -3.2,
           "years_to_2x": null,
-          "exit_pe": 11.1,
-          "target_price_5y": 342.04,
+          "exit_pe": 11.2,
+          "target_price_5y": 343.5,
           "rates_pct": [
             0.0,
             0.0,
@@ -482,7 +482,7 @@
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
           "exit_pe": 13.1,
-          "target_price_5y": 1101.25,
+          "target_price_5y": 1105.95,
           "rates_pct": [
             35.0,
             22.5,
@@ -492,10 +492,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 25.8,
-          "years_to_2x": 3.0,
-          "exit_pe": 15.0,
-          "target_price_5y": 1266.52,
+          "cagr_pct": 25.4,
+          "years_to_2x": 3.1,
+          "exit_pe": 14.9,
+          "target_price_5y": 1252.63,
           "rates_pct": [
             35.0,
             22.5,
@@ -520,10 +520,10 @@
       "basket": "пам'ять, спекуляція",
       "indexes": [],
       "subsectors": [],
-      "price": 86.88,
+      "price": 87.7,
       "target_buy_price": null,
-      "change_1w_pct": -5.89,
-      "change_1m_pct": 18.03,
+      "change_1w_pct": -5.0,
+      "change_1m_pct": 19.14,
       "verdict": "СПЕКУЛЯЦІЯ",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -570,12 +570,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 2.46,
+        "multiplier": 2.48,
         "price_word": "Дешево",
         "lenses_total": 4,
         "eps_growth_2y_pct": 99.7,
         "peg": 0.02,
-        "adj_fcf_yield_pct": 17.56,
+        "adj_fcf_yield_pct": 17.39,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": -1,
@@ -591,7 +591,7 @@
           "cagr_pct": 6.6,
           "years_to_2x": 10.9,
           "exit_pe": 2.1,
-          "target_price_5y": 119.34,
+          "target_price_5y": 120.46,
           "rates_pct": [
             15.8,
             10.1,
@@ -604,7 +604,7 @@
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
           "exit_pe": 2.5,
-          "target_price_5y": 237.76,
+          "target_price_5y": 240.01,
           "rates_pct": [
             35.0,
             22.5,
@@ -614,10 +614,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 30.6,
+          "cagr_pct": 30.4,
           "years_to_2x": 2.6,
           "exit_pe": 3.4,
-          "target_price_5y": 330.55,
+          "target_price_5y": 330.98,
           "rates_pct": [
             35.0,
             22.5,
@@ -631,8 +631,8 @@
       },
       "headlines": [
         "Chip stocks are booming, but are they predictable?",
-        "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
-        "Micron Is Down 37% From Its June High. Morgan Stanley Still Sees $1,000"
+        "Semiconductor stocks just had their wildest year since the dot-com bust",
+        "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why"
       ]
     },
     {
@@ -647,10 +647,10 @@
       "subsectors": [
         "корпоративний софт"
       ],
-      "price": 155.56,
+      "price": 156.03,
       "target_buy_price": null,
-      "change_1w_pct": -1.33,
-      "change_1m_pct": -20.9,
+      "change_1w_pct": -1.03,
+      "change_1m_pct": -20.66,
       "verdict": "AVOID",
       "numbers_verdict": "AVOID",
       "verdict_note": null,
@@ -698,12 +698,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 9.66,
+        "multiplier": 9.69,
         "price_word": "Справедлива",
         "lenses_total": 3,
         "eps_growth_2y_pct": 13.4,
         "peg": 0.72,
-        "adj_fcf_yield_pct": 12.24,
+        "adj_fcf_yield_pct": 12.2,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": 1,
@@ -719,7 +719,7 @@
           "cagr_pct": 1.6,
           "years_to_2x": 44.1,
           "exit_pe": 8.2,
-          "target_price_5y": 168.28,
+          "target_price_5y": 168.79,
           "rates_pct": [
             6.0,
             5.4,
@@ -732,7 +732,7 @@
           "cagr_pct": 11.0,
           "years_to_2x": 6.7,
           "exit_pe": 9.7,
-          "target_price_5y": 261.8,
+          "target_price_5y": 262.59,
           "rates_pct": [
             13.4,
             12.1,
@@ -742,10 +742,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 28.1,
+          "cagr_pct": 27.7,
           "years_to_2x": 2.8,
-          "exit_pe": 19.8,
-          "target_price_5y": 536.07,
+          "exit_pe": 19.6,
+          "target_price_5y": 530.33,
           "rates_pct": [
             13.4,
             12.1,
@@ -774,10 +774,10 @@
       "subsectors": [
         "доставка"
       ],
-      "price": 60.89,
+      "price": 60.86,
       "target_buy_price": null,
-      "change_1w_pct": 1.77,
-      "change_1m_pct": -8.23,
+      "change_1w_pct": 1.72,
+      "change_1m_pct": -8.27,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -823,12 +823,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 13.83,
+        "multiplier": 13.82,
         "price_word": "Дешево",
         "lenses_total": 4,
         "eps_growth_2y_pct": 71.0,
         "peg": 0.19,
-        "adj_fcf_yield_pct": 6.91,
+        "adj_fcf_yield_pct": 6.92,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": -1,
@@ -843,8 +843,8 @@
         "bear": {
           "cagr_pct": 6.6,
           "years_to_2x": 10.9,
-          "exit_pe": 11.8,
-          "target_price_5y": 83.64,
+          "exit_pe": 11.7,
+          "target_price_5y": 83.6,
           "rates_pct": [
             15.8,
             10.1,
@@ -857,7 +857,7 @@
           "cagr_pct": 22.3,
           "years_to_2x": 3.4,
           "exit_pe": 13.8,
-          "target_price_5y": 166.64,
+          "target_price_5y": 166.56,
           "rates_pct": [
             35.0,
             22.5,
@@ -870,7 +870,7 @@
           "cagr_pct": 34.7,
           "years_to_2x": 2.3,
           "exit_pe": 22.4,
-          "target_price_5y": 269.8,
+          "target_price_5y": 270.05,
           "rates_pct": [
             35.0,
             22.5,
@@ -897,10 +897,10 @@
       "subsectors": [
         "клауд"
       ],
-      "price": 92.83,
+      "price": 93.86,
       "target_buy_price": null,
-      "change_1w_pct": -12.56,
-      "change_1m_pct": 9.22,
+      "change_1w_pct": -11.59,
+      "change_1m_pct": 10.44,
       "verdict": "AVOID",
       "numbers_verdict": "AVOID",
       "verdict_note": null,
@@ -912,20 +912,19 @@
       },
       "gate0_note": null,
       "position_advice": "0%",
-      "completeness_pct": 80,
+      "completeness_pct": 90,
       "ntm_pe_days": 0,
       "insider_summary": {
         "buys": 4,
         "sales": 14
       },
       "quality": {
-        "score": 39.1,
+        "score": 38.8,
         "scale_grade": "D",
         "grade": "D",
         "ceilings": [],
         "missing_fields": [
-          "ROIC",
-          "SBC до FCF"
+          "ROIC"
         ],
         "breakdown": {
           "Прибутковість (15)": 5.2,
@@ -934,7 +933,7 @@
           "Моат (15)": 6.0,
           "Маржа (10)": 0.0,
           "Баланс (10)": 1.0,
-          "Капітал/SBC (10)": 7.9,
+          "Капітал/SBC (10)": 7.6,
           "Дисципліна (5)": 5.0
         },
         "red_flags": [
@@ -950,12 +949,12 @@
       "valuation": {
         "basis": "P/OCF",
         "basis_note": "Обрано P/OCF",
-        "multiplier": 5.37,
+        "multiplier": 5.43,
         "price_word": "Пастка дешевизни",
         "lenses_total": -3,
         "eps_growth_2y_pct": -6713.0,
         "peg": null,
-        "adj_fcf_yield_pct": -45.68,
+        "adj_fcf_yield_pct": -45.18,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": 0,
@@ -971,7 +970,7 @@
           "cagr_pct": -19.3,
           "years_to_2x": null,
           "exit_pe": 3.0,
-          "target_price_5y": 31.86,
+          "target_price_5y": 32.21,
           "rates_pct": [
             -9.0,
             -9.0,
@@ -984,7 +983,7 @@
           "cagr_pct": -20.0,
           "years_to_2x": null,
           "exit_pe": 5.4,
-          "target_price_5y": 30.42,
+          "target_price_5y": 30.76,
           "rates_pct": [
             -20.0,
             -20.0,
@@ -997,7 +996,7 @@
           "cagr_pct": -20.0,
           "years_to_2x": null,
           "exit_pe": 5.4,
-          "target_price_5y": 30.42,
+          "target_price_5y": 30.76,
           "rates_pct": [
             -20.0,
             -20.0,
@@ -1016,130 +1015,6 @@
       ]
     },
     {
-      "ticker": "ABNB",
-      "name": "Airbnb, Inc.",
-      "sector": "Consumer Cyclical",
-      "basket": "Платформи та екосистеми",
-      "indexes": [
-        "S&P 500",
-        "Nasdaq 100"
-      ],
-      "subsectors": [],
-      "price": 182.32,
-      "target_buy_price": null,
-      "change_1w_pct": -1.11,
-      "change_1m_pct": 5.91,
-      "verdict": "BUY",
-      "numbers_verdict": "BUY",
-      "verdict_note": null,
-      "why_verdict": {
-        "pro": "Сильний бізнес: рівень B (75.6/100). Прогноз росту виручки +17.8%. Прогноз росту EPS +25.9%. Оцінка: справедлива ціна. Базовий CAGR 17.1%/рік.",
-        "con": "Песимістичний сценарій -2.8% на рік. Високі виплати акціями (SBC > 30% від вільного грошового потоку) (-4).",
-        "what_changes": "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить.",
-        "limit": "5% – 10% портфеля."
-      },
-      "gate0_note": null,
-      "position_advice": "5% – 10%",
-      "completeness_pct": 100,
-      "ntm_pe_days": 1,
-      "insider_summary": {
-        "buys": 0,
-        "sales": 13
-      },
-      "quality": {
-        "score": 75.6,
-        "scale_grade": "B",
-        "grade": "B",
-        "ceilings": [],
-        "missing_fields": [],
-        "breakdown": {
-          "Прибутковість (15)": 9.8,
-          "Ріст (20)": 16.8,
-          "Прогнозованість (15)": 12.0,
-          "Моат (15)": 12.0,
-          "Маржа (10)": 4.0,
-          "Баланс (10)": 10.0,
-          "Капітал/SBC (10)": 10.0,
-          "Дисципліна (5)": 5.0
-        },
-        "red_flags": [
-          "Високі виплати акціями (SBC > 30% від вільного грошового потоку) (-4)"
-        ],
-        "known_risks": [
-          "Місцеві закони у великих містах можуть заборонити або обмежити короткострокову здачу житла",
-          "Висока частка виплат акціями (SBC перевищує поріг 30% від вільного грошового потоку)",
-          "Сильна конкуренція з боку Booking.com, Expedia та готельних агрегаторів"
-        ]
-      },
-      "valuation": {
-        "basis": "NTM P/E",
-        "basis_note": "",
-        "multiplier": 28.76,
-        "price_word": "Справедлива",
-        "lenses_total": 2,
-        "eps_growth_2y_pct": 25.9,
-        "peg": 1.11,
-        "adj_fcf_yield_pct": 4.61,
-        "lenses": {
-          "Проти S&P 500": 0,
-          "Проти історії": -1,
-          "PEG": 0,
-          "FCF Yield після SBC": 2,
-          "Ріст проти ринку": 1
-        },
-        "price_flags": [],
-        "cycle_warning": null
-      },
-      "scenarios": {
-        "bear": {
-          "cagr_pct": -2.8,
-          "years_to_2x": null,
-          "exit_pe": 16.0,
-          "target_price_5y": 158.09,
-          "rates_pct": [
-            11.6,
-            10.1,
-            9.1,
-            8.2,
-            7.4
-          ]
-        },
-        "base": {
-          "cagr_pct": 17.1,
-          "years_to_2x": 4.4,
-          "exit_pe": 24.8,
-          "target_price_5y": 401.6,
-          "rates_pct": [
-            25.9,
-            22.5,
-            20.2,
-            18.2,
-            16.4
-          ]
-        },
-        "bull": {
-          "cagr_pct": 20.6,
-          "years_to_2x": 3.7,
-          "exit_pe": 28.8,
-          "target_price_5y": 465.17,
-          "rates_pct": [
-            25.9,
-            22.5,
-            20.2,
-            18.2,
-            16.4
-          ]
-        },
-        "y1_capped_100": false,
-        "raw_y1_pct": 38.4
-      },
-      "headlines": [
-        "AppLovin And Shopify Lead Our Ranking Of Founders",
-        "Airbnb (ABNB) Could Become More Than a Booking Platform. Here’s Why Wall Street Sees Upside",
-        "Opinion: Booking’s Selloff Is “Mostly Over AI Fears Which Are Unfounded.” Time to Buy?"
-      ]
-    },
-    {
       "ticker": "BKNG",
       "name": "Booking Holdings Inc. Common St",
       "sector": "Consumer Cyclical",
@@ -1149,10 +1024,10 @@
         "Nasdaq 100"
       ],
       "subsectors": [],
-      "price": 151.66,
+      "price": 151.58,
       "target_buy_price": null,
-      "change_1w_pct": -1.02,
-      "change_1m_pct": 1.73,
+      "change_1w_pct": -1.07,
+      "change_1m_pct": 1.67,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -1196,11 +1071,11 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 12.4,
+        "multiplier": 12.39,
         "price_word": "Справедлива",
         "lenses_total": 3,
         "eps_growth_2y_pct": 15.8,
-        "peg": 0.79,
+        "peg": 0.78,
         "adj_fcf_yield_pct": 8.19,
         "lenses": {
           "Проти S&P 500": 1,
@@ -1217,7 +1092,7 @@
           "cagr_pct": 3.0,
           "years_to_2x": 23.3,
           "exit_pe": 10.5,
-          "target_price_5y": 175.98,
+          "target_price_5y": 175.89,
           "rates_pct": [
             7.8,
             7.1,
@@ -1230,7 +1105,7 @@
           "cagr_pct": 14.3,
           "years_to_2x": 5.2,
           "exit_pe": 12.4,
-          "target_price_5y": 295.41,
+          "target_price_5y": 295.25,
           "rates_pct": [
             17.4,
             15.7,
@@ -1240,10 +1115,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 19.9,
+          "cagr_pct": 19.8,
           "years_to_2x": 3.8,
-          "exit_pe": 15.8,
-          "target_price_5y": 375.93,
+          "exit_pe": 15.7,
+          "target_price_5y": 373.41,
           "rates_pct": [
             17.4,
             15.7,
@@ -1274,35 +1149,33 @@
         "клауд",
         "ритейл"
       ],
-      "price": 274.01,
-      "target_buy_price": 338.99,
-      "change_1w_pct": 3.64,
-      "change_1m_pct": 12.1,
+      "price": 274.04,
+      "target_buy_price": 207.69,
+      "change_1w_pct": 3.65,
+      "change_1m_pct": 12.11,
       "verdict": "BUY WAIT",
       "numbers_verdict": "BUY WAIT",
       "verdict_note": null,
       "why_verdict": {
         "pro": "Прогноз росту виручки +15.7%. Прогноз росту EPS +22.1%. Базовий CAGR 20.0%/рік.",
         "con": "40% чистого прибутку становить разова переоцінка інвестицій, не від основної діяльності (-4). Вільний грошовий потік пішов у мінус (-$42 млрд) через масштабні витрати на дата-центри (-4). Оцінка: дорого, але росте.",
-        "what_changes": "Зниження ціни до $338.99 (для потрібного CAGR) або усунення прапорців ризику.",
+        "what_changes": "Зниження ціни до $207.69 (для потрібного CAGR) або усунення прапорців ризику.",
         "limit": "1% – 5% портфеля."
       },
       "gate0_note": null,
       "position_advice": "1% – 5%",
-      "completeness_pct": 90,
+      "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
         "buys": 0,
         "sales": 16
       },
       "quality": {
-        "score": 63.0,
+        "score": 62.8,
         "scale_grade": "C",
         "grade": "C",
         "ceilings": [],
-        "missing_fields": [
-          "SBC до FCF"
-        ],
+        "missing_fields": [],
         "breakdown": {
           "Прибутковість (15)": 9.8,
           "Ріст (20)": 15.8,
@@ -1310,7 +1183,7 @@
           "Моат (15)": 12.0,
           "Маржа (10)": 0.0,
           "Баланс (10)": 7.0,
-          "Капітал/SBC (10)": 7.4,
+          "Капітал/SBC (10)": 7.2,
           "Дисципліна (5)": 5.0
         },
         "red_flags": [
@@ -1346,7 +1219,7 @@
           "cagr_pct": 5.5,
           "years_to_2x": 12.9,
           "exit_pe": 21.3,
-          "target_price_5y": 358.55,
+          "target_price_5y": 358.59,
           "rates_pct": [
             10.0,
             9.5,
@@ -1359,7 +1232,7 @@
           "cagr_pct": 20.0,
           "years_to_2x": 3.8,
           "exit_pe": 25.1,
-          "target_price_5y": 682.44,
+          "target_price_5y": 682.52,
           "rates_pct": [
             22.1,
             21.0,
@@ -1372,7 +1245,7 @@
           "cagr_pct": 20.0,
           "years_to_2x": 3.8,
           "exit_pe": 25.1,
-          "target_price_5y": 682.44,
+          "target_price_5y": 682.52,
           "rates_pct": [
             22.1,
             21.0,
@@ -1386,8 +1259,8 @@
       },
       "headlines": [
         "Amazon AI health assistant flaw could have exposed patient data, FT reports",
-        "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
-        "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”"
+        "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+        "Billionaire Paul Singer Had $886 Million Riding on 2 Stocks That Help Americans Find and Buy the Perfect Gift"
       ]
     },
     {
@@ -1402,17 +1275,17 @@
       "subsectors": [
         "реклама"
       ],
-      "price": 728.42,
-      "target_buy_price": 673.17,
-      "change_1w_pct": 2.24,
-      "change_1m_pct": 19.53,
+      "price": 729.11,
+      "target_buy_price": 673.81,
+      "change_1w_pct": 2.34,
+      "change_1m_pct": 19.64,
       "verdict": "BUY WAIT",
       "numbers_verdict": "BUY WAIT",
       "verdict_note": null,
       "why_verdict": {
         "pro": "Сильний бізнес: рівень B (75.7/100). Прогноз росту виручки +27.8%. Прогноз росту EPS +19.7%.",
         "con": "Капітальні витрати на ШІ досягли 43% виручки та тиснуть на маржу (-4). Оцінка: дорого, але росте.",
-        "what_changes": "Зниження ціни до $673.17 (для потрібного CAGR) або усунення прапорців ризику.",
+        "what_changes": "Зниження ціни до $673.81 (для потрібного CAGR) або усунення прапорців ризику.",
         "limit": "5% – 10% портфеля."
       },
       "gate0_note": null,
@@ -1452,7 +1325,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 20.49,
+        "multiplier": 20.51,
         "price_word": "Дорого, але росте",
         "lenses_total": -1,
         "eps_growth_2y_pct": 19.7,
@@ -1473,7 +1346,7 @@
           "cagr_pct": 0.8,
           "years_to_2x": null,
           "exit_pe": 16.0,
-          "target_price_5y": 759.47,
+          "target_price_5y": 759.45,
           "rates_pct": [
             7.3,
             6.5,
@@ -1486,7 +1359,7 @@
           "cagr_pct": 13.2,
           "years_to_2x": 5.6,
           "exit_pe": 20.5,
-          "target_price_5y": 1355.08,
+          "target_price_5y": 1356.36,
           "rates_pct": [
             16.2,
             14.5,
@@ -1499,7 +1372,7 @@
           "cagr_pct": 15.2,
           "years_to_2x": 4.9,
           "exit_pe": 22.4,
-          "target_price_5y": 1480.87,
+          "target_price_5y": 1481.83,
           "rates_pct": [
             16.2,
             14.5,
@@ -1513,8 +1386,8 @@
       },
       "headlines": [
         "In 2027, we'll become bot bosses",
-        "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
-        "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”"
+        "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+        "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It."
       ]
     },
     {
@@ -1530,10 +1403,10 @@
         "клауд",
         "корпоративний софт"
       ],
-      "price": 464.25,
+      "price": 463.73,
       "target_buy_price": null,
-      "change_1w_pct": 2.68,
-      "change_1m_pct": -5.24,
+      "change_1w_pct": 2.56,
+      "change_1m_pct": -5.35,
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": null,
@@ -1576,7 +1449,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 19.16,
+        "multiplier": 19.14,
         "price_word": "Справедлива",
         "lenses_total": 2,
         "eps_growth_2y_pct": 18.5,
@@ -1597,7 +1470,7 @@
           "cagr_pct": 5.0,
           "years_to_2x": 14.1,
           "exit_pe": 16.3,
-          "target_price_5y": 593.37,
+          "target_price_5y": 592.71,
           "rates_pct": [
             9.4,
             8.9,
@@ -1609,8 +1482,8 @@
         "base": {
           "cagr_pct": 18.9,
           "years_to_2x": 4.0,
-          "exit_pe": 19.2,
-          "target_price_5y": 1102.57,
+          "exit_pe": 19.1,
+          "target_price_5y": 1101.33,
           "rates_pct": [
             20.9,
             19.8,
@@ -1623,7 +1496,7 @@
           "cagr_pct": 22.7,
           "years_to_2x": 3.4,
           "exit_pe": 22.4,
-          "target_price_5y": 1288.55,
+          "target_price_5y": 1289.33,
           "rates_pct": [
             20.9,
             19.8,
@@ -1638,7 +1511,7 @@
       "headlines": [
         "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
         "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
-        "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears"
+        "Apple Stock (AAPL): A Premium Business Worth a Premium Price"
       ]
     },
     {
@@ -1653,10 +1526,10 @@
         "клауд",
         "корпоративний софт"
       ],
-      "price": 117.31,
+      "price": 117.53,
       "target_buy_price": null,
-      "change_1w_pct": -2.61,
-      "change_1m_pct": 12.93,
+      "change_1w_pct": -2.43,
+      "change_1m_pct": 13.14,
       "verdict": "AVOID",
       "numbers_verdict": "AVOID",
       "verdict_note": null,
@@ -1668,20 +1541,18 @@
       },
       "gate0_note": null,
       "position_advice": "0%",
-      "completeness_pct": 90,
+      "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
         "buys": 1,
         "sales": 8
       },
       "quality": {
-        "score": 47.0,
+        "score": 46.8,
         "scale_grade": "D",
         "grade": "D",
         "ceilings": [],
-        "missing_fields": [
-          "SBC до FCF"
-        ],
+        "missing_fields": [],
         "breakdown": {
           "Прибутковість (15)": 9.8,
           "Ріст (20)": 19.0,
@@ -1689,7 +1560,7 @@
           "Моат (15)": 10.0,
           "Маржа (10)": 6.0,
           "Баланс (10)": 1.0,
-          "Капітал/SBC (10)": 6.2,
+          "Капітал/SBC (10)": 6.0,
           "Дисципліна (5)": 5.0
         },
         "red_flags": [
@@ -1707,12 +1578,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 10.79,
+        "multiplier": 10.81,
         "price_word": "Дорого, але росте",
         "lenses_total": -2,
         "eps_growth_2y_pct": 19.4,
         "peg": 0.56,
-        "adj_fcf_yield_pct": -7.8,
+        "adj_fcf_yield_pct": -7.78,
         "lenses": {
           "Проти S&P 500": 0,
           "Проти історії": -1,
@@ -1728,7 +1599,7 @@
           "cagr_pct": 7.3,
           "years_to_2x": 9.8,
           "exit_pe": 9.2,
-          "target_price_5y": 166.81,
+          "target_price_5y": 167.12,
           "rates_pct": [
             14.6,
             10.7,
@@ -1741,7 +1612,7 @@
           "cagr_pct": 24.1,
           "years_to_2x": 3.2,
           "exit_pe": 10.8,
-          "target_price_5y": 344.6,
+          "target_price_5y": 345.25,
           "rates_pct": [
             32.5,
             23.8,
@@ -1751,10 +1622,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 40.7,
-          "years_to_2x": 2.0,
-          "exit_pe": 20.2,
-          "target_price_5y": 645.77,
+          "cagr_pct": 40.0,
+          "years_to_2x": 2.1,
+          "exit_pe": 19.8,
+          "target_price_5y": 631.41,
           "rates_pct": [
             32.5,
             23.8,
@@ -1767,9 +1638,9 @@
         "raw_y1_pct": 7.5
       },
       "headlines": [
-        "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
-        "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
-        "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?"
+        "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+        "Oracle Says It Replaced Contracts a Chip Rule Removed From Its $638 Billion Backlog",
+        "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target"
       ]
     },
     {
@@ -1781,10 +1652,10 @@
       "subsectors": [
         "чипи"
       ],
-      "price": 346.45,
+      "price": 348.03,
       "target_buy_price": null,
-      "change_1w_pct": -2.42,
-      "change_1m_pct": 1.52,
+      "change_1w_pct": -1.98,
+      "change_1m_pct": 1.98,
       "verdict": "STRONG BUY",
       "numbers_verdict": "STRONG BUY",
       "verdict_note": null,
@@ -1829,12 +1700,12 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 14.79,
+        "multiplier": 14.86,
         "price_word": "Дешево",
         "lenses_total": 6,
         "eps_growth_2y_pct": 48.3,
         "peg": 0.31,
-        "adj_fcf_yield_pct": 81.05,
+        "adj_fcf_yield_pct": 80.68,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": -1,
@@ -1850,7 +1721,7 @@
           "cagr_pct": 6.5,
           "years_to_2x": 11.1,
           "exit_pe": 12.6,
-          "target_price_5y": 473.7,
+          "target_price_5y": 475.86,
           "rates_pct": [
             15.2,
             10.1,
@@ -1862,8 +1733,8 @@
         "base": {
           "cagr_pct": 22.1,
           "years_to_2x": 3.5,
-          "exit_pe": 14.8,
-          "target_price_5y": 939.84,
+          "exit_pe": 14.9,
+          "target_price_5y": 944.13,
           "rates_pct": [
             33.8,
             22.5,
@@ -1873,10 +1744,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 32.7,
+          "cagr_pct": 32.5,
           "years_to_2x": 2.5,
           "exit_pe": 22.4,
-          "target_price_5y": 1422.92,
+          "target_price_5y": 1423.64,
           "rates_pct": [
             33.8,
             22.5,
@@ -1890,8 +1761,386 @@
       },
       "headlines": [
         "Chip stocks fall as Trump lets AI chip export limits on China become law",
-        "Cathie Wood Just Bought Another $9 Million of This Red-Hot Chip Stock",
-        "3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 6%"
+        "TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint",
+        "Cathie Wood Just Bought Another $9 Million of This Red-Hot Chip Stock"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "basket": "ШІ-інфраструктура",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "корпоративний софт"
+      ],
+      "price": 206.82,
+      "target_buy_price": 48.78,
+      "change_1w_pct": 1.25,
+      "change_1m_pct": 26.43,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (71.5/100). Прогноз росту виручки +91.1%. Прогноз росту EPS +85.0%. Базовий CAGR 22.3%/рік.",
+        "con": "Високі виплати акціями (SBC становлять близько 13% виручки) (-4). Оцінка: дорого, але росте.",
+        "what_changes": "Зниження ціни до $48.78 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 1,
+        "sales": 20
+      },
+      "quality": {
+        "score": 71.5,
+        "scale_grade": "B",
+        "grade": "B",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 12.0,
+          "Моат (15)": 6.0,
+          "Маржа (10)": 6.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 6.7,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [
+          "Високі виплати акціями (SBC становлять близько 13% виручки) (-4)"
+        ],
+        "known_risks": [
+          "Пробні впровадження можуть не перерости у великі довгострокові контракти",
+          "Конкуренція з власною внутрішньою розробкою великих корпоративних клієнтів",
+          "Виплати акціями (SBC): 17% від FCF (враховано в капіталі)",
+          "Розмиття акцій за рік: +4.7% (враховано в капіталі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 80.56,
+        "price_word": "Дорого, але росте",
+        "lenses_total": 0,
+        "eps_growth_2y_pct": 85.0,
+        "peg": 0.95,
+        "adj_fcf_yield_pct": 0.68,
+        "lenses": {
+          "Проти S&P 500": -2,
+          "Проти історії": 1,
+          "PEG": 1,
+          "FCF Yield після SBC": -1,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [
+          "Ціна акції далека від розумної (мультиплікатор >= 60)"
+        ],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 6.6,
+          "years_to_2x": 10.9,
+          "exit_pe": 68.5,
+          "target_price_5y": 284.09,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 80.6,
+          "target_price_5y": 566.0,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 80.6,
+          "target_price_5y": 566.0,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": true,
+        "raw_y1_pct": 127.6
+      },
+      "headlines": [
+        "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+        "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
+        "BBAI Secures 25+ New Contracts: Is Federal AI Demand Accelerating?"
+      ]
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financial Services",
+      "basket": "Платіжні мережі та біржі",
+      "indexes": [
+        "S&P 500"
+      ],
+      "subsectors": [],
+      "price": 447.08,
+      "target_buy_price": 404.12,
+      "change_1w_pct": 4.41,
+      "change_1m_pct": 5.35,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (86.0/100). Прогноз росту виручки +11.3%.",
+        "con": "Песимістичний сценарій -1.4% на рік. Оцінка: дорого без росту.",
+        "what_changes": "Зниження ціни до $404.12 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 11
+      },
+      "quality": {
+        "score": 86.0,
+        "scale_grade": "A",
+        "grade": "B",
+        "ceilings": [
+          "Стеля B: ріст нижче планки для A (виручка >= 10%, EPS >= 14%)"
+        ],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 12.0,
+          "Прогнозованість (15)": 15.0,
+          "Моат (15)": 12.0,
+          "Маржа (10)": 10.0,
+          "Баланс (10)": 7.0,
+          "Капітал/SBC (10)": 10.0,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Мін'юст США звинувачує компанію в монополії на ринку дебетових карток",
+          "Системи миттєвих банківських переказів можуть обходити карткову мережу"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 26.07,
+        "price_word": "Дорого без росту",
+        "lenses_total": -3,
+        "eps_growth_2y_pct": 13.7,
+        "peg": 1.9,
+        "adj_fcf_yield_pct": 2.54,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": -1,
+          "FCF Yield після SBC": 0,
+          "Ріст проти ринку": -1
+        },
+        "price_flags": [
+          "Дорого без росту"
+        ],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -1.4,
+          "years_to_2x": null,
+          "exit_pe": 18.4,
+          "target_price_5y": 416.82,
+          "rates_pct": [
+            6.3,
+            6.0,
+            5.7,
+            5.4,
+            5.1
+          ]
+        },
+        "base": {
+          "cagr_pct": 12.7,
+          "years_to_2x": 5.8,
+          "exit_pe": 26.1,
+          "target_price_5y": 811.89,
+          "rates_pct": [
+            14.0,
+            13.3,
+            12.6,
+            12.0,
+            11.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 12.7,
+          "years_to_2x": 5.8,
+          "exit_pe": 26.1,
+          "target_price_5y": 811.89,
+          "rates_pct": [
+            14.0,
+            13.3,
+            12.6,
+            12.0,
+            11.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 13.4
+      },
+      "headlines": [
+        "Visa (V) Targets Telehealth Payments With A New Risk And Authentication Suite",
+        "Half Of $2 Million In Mastercard Is Too Much",
+        "Is Visa Stock Safe For Money You Need Soon?"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "basket": "ШІ-інфраструктура",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "чипи"
+      ],
+      "price": 484.13,
+      "target_buy_price": 335.47,
+      "change_1w_pct": -5.6,
+      "change_1m_pct": 19.24,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (70.0/100). Прогноз росту виручки +50.8%. Прогноз росту EPS +105.7%. Базовий CAGR 22.3%/рік.",
+        "con": "Песимістичний сценарій -1.2% на рік. Оцінка: дорого, але росте.",
+        "what_changes": "Зниження ціни до $335.47 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 15
+      },
+      "quality": {
+        "score": 70.0,
+        "scale_grade": "B",
+        "grade": "B",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 3.0,
+          "Моат (15)": 10.0,
+          "Маржа (10)": 0.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 7.0,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Значну частину продажів дають кілька великих клієнтів (гіперскейлерів)",
+          "Продаж ШІ-чипів у Китай залежить від експортних дозволів США",
+          "У прискорювачах ШІ покупців утримує програмна екосистема CUDA від NVIDIA",
+          "Виплати акціями (SBC): 23% від FCF (враховано в капіталі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 27.42,
+        "price_word": "Дорого, але росте",
+        "lenses_total": 0,
+        "eps_growth_2y_pct": 105.7,
+        "peg": 0.26,
+        "adj_fcf_yield_pct": 0.68,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": 2,
+          "FCF Yield після SBC": -2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -1.2,
+          "years_to_2x": null,
+          "exit_pe": 16.0,
+          "target_price_5y": 456.52,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 27.4,
+          "target_price_5y": 1324.92,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 27.4,
+          "target_price_5y": 1324.92,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 94.1
+      },
+      "headlines": [
+        "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
+        "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+        "Sector Update: Tech Stocks Fall Monday Afternoon"
       ]
     }
   ]
