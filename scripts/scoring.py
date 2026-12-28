@@ -185,7 +185,8 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     base_exit_pe = min(cur_mult_safe, pe_avg)
     bull_exit_pe = max(cur_mult_safe, min(pe_avg, max(market_pe, 17.5)))
     if pe_min and pe_min > 0:
-        bear_exit_pe = pe_min * (cur_mult_safe / t_pe) if (basis == "NTM P/E" and t_pe and t_pe > 0) else min(cur_mult_safe * 0.65, pe_min)
+        scaled_min = pe_min * (cur_mult_safe / t_pe) if (basis == "NTM P/E" and t_pe and t_pe > 0) else pe_min
+        bear_exit_pe = min(cur_mult_safe * 0.85, scaled_min)
     else:
         bear_exit_pe = min(cur_mult_safe * 0.55, 16.0)
 
