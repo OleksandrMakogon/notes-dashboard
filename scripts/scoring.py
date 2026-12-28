@@ -323,7 +323,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     eps_safe = eps_g if eps_g is not None else 0.10
 
     base_scen, capped_100, raw_y1 = _calc_5y_cagr_decay(cur_mult_safe, min(cur_mult_safe, pe_avg), eps_safe)
-    bear_scen, _, _ = _calc_5y_cagr_decay(cur_mult_safe, min(cur_mult_safe * 0.75, pe_avg * 0.80), eps_safe * 0.70)
+    bear_scen, _, _ = _calc_5y_cagr_decay(cur_mult_safe, min(cur_mult_safe * 0.55, 16.0), eps_safe * 0.45)
     bull_scen, _, _ = _calc_5y_cagr_decay(cur_mult_safe, max(cur_mult_safe, pe_avg), eps_safe * 1.15)
     base_cagr = base_scen["cagr_pct"]
 
