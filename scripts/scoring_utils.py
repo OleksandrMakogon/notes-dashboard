@@ -162,7 +162,11 @@ def calc_quality_breakdown(raw: dict, profile: dict, eps_g: float | None) -> dic
 
     fcf = raw.get("fcf")
     sbc = raw.get("sbc")
-    if fcf is not None and sbc is not None:
+    is_fin = raw.get("sector") == "Financial Services"
+    if is_fin and nis and nis[0] > 0 and sbc is not None:
+        sbc_ratio = sbc / nis[0]
+        sbc_pts = 8.6 if sbc_ratio <= 0.10 else (7.1 if sbc_ratio <= 0.20 else (4.3 if sbc_ratio <= 0.35 else 1.4))
+    elif fcf is not None and sbc is not None:
         if fcf > 0:
             sbc_ratio = sbc / fcf
             sbc_pts = 8.6 if sbc_ratio <= 0.05 else (7.1 if sbc_ratio <= 0.15 else (4.3 if sbc_ratio <= 0.30 else 1.4))
@@ -272,9 +276,12 @@ def evaluate_lenses(
         if is_cycle_peak and l3 > 1:
             l3 = 1
 
-    l4 = 2 if adj_fcf_yield >= 4.0 else (1 if adj_fcf_yield >= 3.0 else (0 if adj_fcf_yield >= 2.0 else (-1 if adj_fcf_yield >= 1.0 else -2)))
-    if capex_covered and (raw.get("roic") or 0.0) >= 0.15 and l4 < -1:
-        l4 = -1
+    if raw.get("sector") == "Financial Services" and adj_fcf_yield < 0:
+        l4 = 0
+    else:
+        l4 = 2 if adj_fcf_yield >= 4.0 else (1 if adj_fcf_yield >= 3.0 else (0 if adj_fcf_yield >= 2.0 else (-1 if adj_fcf_yield >= 1.0 else -2)))
+        if capex_covered and (raw.get("roic") or 0.0) >= 0.15 and l4 < -1:
+            l4 = -1
 
     l5 = 0 if eps_g is None else (1 if eps_g >= 0.164 * 1.5 else (-1 if eps_g < 0.164 * 0.9 else 0))
 
