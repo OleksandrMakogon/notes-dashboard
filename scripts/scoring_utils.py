@@ -74,7 +74,7 @@ def calc_quality_breakdown(raw: dict, profile: dict, eps_g: float | None) -> dic
         missing.append("роки прибутковості")
     elif prof_streak == 0:
         prof_pts = 0.0
-    elif prof_streak >= 5:
+    elif prof_streak >= 4:
         prof_pts = 15.0
     elif prof_streak >= 2:
         prof_pts = 9.8
