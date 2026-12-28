@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 21:49 UTC",
+  "updated_at": "2026-12-28 22:08 UTC",
   "provider": "fmp",
   "benchmark_pe": 22.41,
   "cards": [
@@ -111,10 +111,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 48.4,
-          "years_to_2x": 1.8,
-          "exit_pe": 22.4,
-          "target_price_5y": 1020.87,
+          "cagr_pct": 24.7,
+          "years_to_2x": 3.1,
+          "exit_pe": 9.4,
+          "target_price_5y": 426.93,
           "rates_pct": [
             35.0,
             22.5,
@@ -155,10 +155,10 @@
         "pro": "Сильний бізнес: рівень A (85.2/100). Прогноз росту виручки +13.1%. Прогноз росту EPS +21.9%. Оцінка: дешево ціна. Базовий CAGR 19.8%/рік.",
         "con": "Високі постійні витрати на виробництво контенту для утримання аудиторії.",
         "what_changes": "Уповільнення прогнозів росту (виручка <10% або EPS <14%), поява критичного прапорця чи ріст ціни.",
-        "limit": "5% – 15% (до 15% при STRONG BUY) портфеля."
+        "limit": "5% – 15% портфеля."
       },
       "gate0_note": null,
-      "position_advice": "5% – 15% (до 15% при STRONG BUY)",
+      "position_advice": "5% – 15%",
       "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
@@ -234,10 +234,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 26.3,
-          "years_to_2x": 3.0,
-          "exit_pe": 22.4,
-          "target_price_5y": 207.57,
+          "cagr_pct": 23.2,
+          "years_to_2x": 3.3,
+          "exit_pe": 19.8,
+          "target_price_5y": 183.15,
           "rates_pct": [
             21.9,
             20.8,
@@ -366,10 +366,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 20.1,
-          "years_to_2x": 3.8,
-          "exit_pe": 22.5,
-          "target_price_5y": 725.0,
+          "cagr_pct": 19.1,
+          "years_to_2x": 4.0,
+          "exit_pe": 21.6,
+          "target_price_5y": 694.67,
           "rates_pct": [
             17.5,
             16.6,
@@ -382,9 +382,9 @@
         "raw_y1_pct": 80.7
       },
       "headlines": [
+        "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
         "Sector Update: Tech Stocks Fall Late Afternoon",
-        "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-        "Billionaire Paul Singer Had $886 Million Riding on 2 Stocks That Help Americans Find and Buy the Perfect Gift"
+        "Apple Stock (AAPL): A Premium Business Worth a Premium Price"
       ]
     },
     {
@@ -492,10 +492,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 36.1,
-          "years_to_2x": 2.2,
-          "exit_pe": 22.4,
-          "target_price_5y": 1888.67,
+          "cagr_pct": 24.7,
+          "years_to_2x": 3.1,
+          "exit_pe": 14.4,
+          "target_price_5y": 1216.38,
           "rates_pct": [
             35.0,
             22.5,
@@ -614,10 +614,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 89.9,
-          "years_to_2x": 1.1,
-          "exit_pe": 22.4,
-          "target_price_5y": 2168.34,
+          "cagr_pct": 24.7,
+          "years_to_2x": 3.1,
+          "exit_pe": 2.7,
+          "target_price_5y": 264.2,
           "rates_pct": [
             35.0,
             22.5,
@@ -742,10 +742,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 31.2,
-          "years_to_2x": 2.6,
-          "exit_pe": 22.4,
-          "target_price_5y": 607.17,
+          "cagr_pct": 14.1,
+          "years_to_2x": 5.3,
+          "exit_pe": 11.1,
+          "target_price_5y": 301.89,
           "rates_pct": [
             13.4,
             12.1,
@@ -867,10 +867,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 34.7,
-          "years_to_2x": 2.3,
-          "exit_pe": 22.4,
-          "target_price_5y": 270.02,
+          "cagr_pct": 25.8,
+          "years_to_2x": 3.0,
+          "exit_pe": 15.9,
+          "target_price_5y": 191.5,
           "rates_pct": [
             35.0,
             22.5,
@@ -993,10 +993,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 65.3,
-          "years_to_2x": 1.4,
-          "exit_pe": 22.4,
-          "target_price_5y": 1159.05,
+          "cagr_pct": 29.2,
+          "years_to_2x": 2.7,
+          "exit_pe": 6.5,
+          "target_price_5y": 337.29,
           "rates_pct": [
             35.0,
             23.8,
@@ -1115,10 +1115,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 28.6,
-          "years_to_2x": 2.8,
-          "exit_pe": 22.4,
-          "target_price_5y": 533.91,
+          "cagr_pct": 17.5,
+          "years_to_2x": 4.3,
+          "exit_pe": 14.2,
+          "target_price_5y": 339.57,
           "rates_pct": [
             17.4,
             15.7,
@@ -1242,10 +1242,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 24.5,
-          "years_to_2x": 3.2,
-          "exit_pe": 30.1,
-          "target_price_5y": 819.02,
+          "cagr_pct": 23.4,
+          "years_to_2x": 3.3,
+          "exit_pe": 28.8,
+          "target_price_5y": 784.88,
           "rates_pct": [
             22.1,
             21.0,
@@ -1259,8 +1259,8 @@
       },
       "headlines": [
         "Amazon AI health assistant flaw could have exposed patient data, FT reports",
-        "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-        "Billionaire Paul Singer Had $886 Million Riding on 2 Stocks That Help Americans Find and Buy the Perfect Gift"
+        "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+        "Apple Stock (AAPL): A Premium Business Worth a Premium Price"
       ]
     },
     {
@@ -1369,10 +1369,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 16.4,
-          "years_to_2x": 4.6,
-          "exit_pe": 23.6,
-          "target_price_5y": 1559.82,
+          "cagr_pct": 15.4,
+          "years_to_2x": 4.8,
+          "exit_pe": 22.5,
+          "target_price_5y": 1490.02,
           "rates_pct": [
             16.2,
             14.5,
@@ -1493,10 +1493,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 23.3,
-          "years_to_2x": 3.3,
-          "exit_pe": 22.9,
-          "target_price_5y": 1321.6,
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.5,
+          "exit_pe": 22.0,
+          "target_price_5y": 1266.24,
           "rates_pct": [
             20.9,
             19.8,
@@ -1511,7 +1511,7 @@
       "headlines": [
         "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
         "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
-        "Apple Stock (AAPL): A Premium Business Worth a Premium Price"
+        "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)"
       ]
     },
     {
@@ -1622,10 +1622,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 43.5,
-          "years_to_2x": 1.9,
-          "exit_pe": 22.4,
-          "target_price_5y": 715.36,
+          "cagr_pct": 27.6,
+          "years_to_2x": 2.8,
+          "exit_pe": 12.4,
+          "target_price_5y": 397.5,
           "rates_pct": [
             32.5,
             23.8,
@@ -1663,10 +1663,10 @@
         "pro": "Сильний бізнес: рівень A (86.9/100). Прогноз росту виручки +46.8%. Прогноз росту EPS +48.3%. Оцінка: дешево ціна. Базовий CAGR 22.1%/рік.",
         "con": "Висока концентрація виручки у 1–2 клієнтах (-4).",
         "what_changes": "Уповільнення прогнозів росту (виручка <10% або EPS <14%), поява критичного прапорця чи ріст ціни.",
-        "limit": "5% – 15% (до 15% при STRONG BUY) портфеля."
+        "limit": "5% – 15% портфеля."
       },
       "gate0_note": null,
-      "position_advice": "5% – 15% (до 15% при STRONG BUY)",
+      "position_advice": "5% – 15%",
       "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
@@ -1744,10 +1744,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 32.5,
-          "years_to_2x": 2.5,
-          "exit_pe": 22.4,
-          "target_price_5y": 1423.52,
+          "cagr_pct": 24.4,
+          "years_to_2x": 3.2,
+          "exit_pe": 16.4,
+          "target_price_5y": 1038.79,
           "rates_pct": [
             33.8,
             22.5,
@@ -1873,10 +1873,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 13.3,
-          "years_to_2x": 5.5,
-          "exit_pe": 55.0,
-          "target_price_5y": 386.23,
+          "cagr_pct": 11.2,
+          "years_to_2x": 6.5,
+          "exit_pe": 50.0,
+          "target_price_5y": 351.12,
           "rates_pct": [
             35.0,
             22.5,
@@ -1997,10 +1997,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 15.9,
-          "years_to_2x": 4.7,
-          "exit_pe": 30.0,
-          "target_price_5y": 933.67,
+          "cagr_pct": 14.2,
+          "years_to_2x": 5.2,
+          "exit_pe": 28.0,
+          "target_price_5y": 869.75,
           "rates_pct": [
             14.0,
             13.3,
@@ -2122,10 +2122,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 26.8,
-          "years_to_2x": 2.9,
-          "exit_pe": 32.9,
-          "target_price_5y": 1589.9,
+          "cagr_pct": 25.8,
+          "years_to_2x": 3.0,
+          "exit_pe": 31.6,
+          "target_price_5y": 1523.85,
           "rates_pct": [
             35.0,
             22.5,
