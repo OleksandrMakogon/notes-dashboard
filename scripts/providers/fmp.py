@@ -6,9 +6,10 @@ from datetime import datetime, timezone
 import requests
 import yfinance as yf
 
+FMP_HOST = "https://financialmodelingprep.com"
 BASE_URLS = [
-    "https://financialmodelingprep.com",
-    "https://financialmodelingprep.com",
+    FMP_HOST + "/stable",
+    FMP_HOST + "/api/v3",
 ]
 CACHE_PATH = "data/fmp_cache.json"
 PE_HIST_PATH = "data/pe_history.json"
