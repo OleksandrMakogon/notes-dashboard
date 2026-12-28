@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Матриця · Watchlist</title>
+  <title>Stock Screener · Watchlist</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #f1f5f9; margin: 0; padding: 20px; }
     .container { max-width: 1220px; margin: 0 auto; }
@@ -13,7 +13,8 @@
     input, select { background: #1e293b; border: 1px solid #334155; color: #f8fafc; padding: 8px 12px; border-radius: 8px; font-size: 0.88rem; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(510px, 1fr)); gap: 20px; }
     .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
-    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .verdict-box { text-align: right; min-width: 150px; }
     .ticker { font-size: 1.55rem; font-weight: 800; }
     .verdict { padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; display: inline-block; }
     .STRONG_BUY { background: #15803d; color: #fff; }
@@ -24,6 +25,7 @@
     .БРАКУЄ_ДАНИХ, .НЕ_МІЙ_СЕКТОР { background: #475569; color: #fff; }
     .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
     .tag { background: #0f172a; border: 1px solid #334155; color: #94a3b8; padding: 2px 7px; border-radius: 5px; font-size: 0.74rem; }
+    .why-grid { display: grid; grid-template-columns: 105px 1fr; gap: 6px 10px; font-size: 0.82rem; line-height: 1.4; }
     .section { background: #0f172a; border-radius: 10px; padding: 12px 14px; }
     .sec-title { font-size: 0.77rem; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .pill-grid { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -34,11 +36,11 @@
     .alert-red { background: rgba(220, 38, 38, 0.15); border: 1px solid #dc2626; color: #fca5a5; padding: 6px 10px; border-radius: 6px; font-size: 0.81rem; margin-top: 6px; }
     .alert-warn { background: rgba(217, 119, 6, 0.15); border: 1px solid #d97706; color: #fcd34d; padding: 6px 10px; border-radius: 6px; font-size: 0.81rem; margin-top: 6px; }
     .alert-info { background: rgba(56, 189, 248, 0.12); border: 1px solid #0284c7; color: #bae6fd; padding: 6px 10px; border-radius: 6px; font-size: 0.81rem; margin-top: 6px; }
-    .scen-grid { display: grid; grid-template-columns: 1.2fr 0.8fr 1fr 0.9fr 0.8fr; gap: 6px; font-size: 0.81rem; align-items: center; }
+    .scen-grid { display: grid; grid-template-columns: 1.1fr 0.8fr 1fr 0.9fr 0.8fr; gap: 6px; font-size: 0.81rem; align-items: center; }
     .sub-note { font-size: 0.76rem; color: #94a3b8; margin-top: 7px; line-height: 1.4; }
     ul.list { margin: 0; padding-left: 18px; font-size: 0.82rem; color: #cbd5e1; }
     ul.list li { margin-bottom: 4px; }
-    @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } .scen-grid { font-size: 0.75rem; } }
+    @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } .verdict-box { text-align: left; } .scen-grid { font-size: 0.75rem; } }
   </style>
 </head>
 <body>
@@ -46,15 +48,15 @@
     <div class="header">
       <div>
         <h2 style="margin:0;">Market Watchlist</h2>
-        <div style="color:#94a3b8;font-size:0.84rem;margin-top:4px;">Ворота 0 (Кошик) · Ворота 1 (Якість A–E) · Ворота 2 (5 лінз) · Арифметика х2</div>
+        <div style="color:#94a3b8;font-size:0.84rem;margin-top:4px;">Gate 0 (Basket) · Gate 1 (Quality A–E) · Gate 2 (5 Lenses) · 2x Math</div>
       </div>
-      <span id="updated" style="color:#94a3b8;font-size:0.84rem;">Завантаження...</span>
+      <span id="updated" style="color:#94a3b8;font-size:0.84rem;">Loading...</span>
     </div>
 
     <div class="controls">
-      <input id="search" type="text" placeholder="Пошук за тікером або назвою..." oninput="renderCards()" />
+      <input id="search" type="text" placeholder="Search by ticker or name..." oninput="renderCards()" />
       <select id="verdictFilter" onchange="renderCards()">
-        <option value="ALL">Усі вердикти</option>
+        <option value="ALL">All Verdicts</option>
         <option value="STRONG BUY">STRONG BUY</option>
         <option value="BUY">BUY</option>
         <option value="BUY WAIT">BUY WAIT</option>
@@ -63,13 +65,13 @@
         <option value="НЕ МІЙ СЕКТОР">НЕ МІЙ СЕКТОР</option>
       </select>
       <select id="basketFilter" onchange="renderCards()">
-        <option value="ALL">Усі кошики</option>
+        <option value="ALL">All Baskets</option>
       </select>
       <select id="sortBy" onchange="renderCards()">
-        <option value="DEFAULT">Сортування: за списком</option>
-        <option value="SCORE">За балом якості (спадання)</option>
-        <option value="CAGR">За базовим CAGR (спадання)</option>
-        <option value="PEG">За PEG (зростання)</option>
+        <option value="DEFAULT">Sort: Default</option>
+        <option value="SCORE">Quality Score (High to Low)</option>
+        <option value="CAGR">Base CAGR (High to Low)</option>
+        <option value="PEG">PEG Ratio (Low to High)</option>
       </select>
     </div>
 
@@ -82,13 +84,15 @@
       if (v === null || v === undefined) return "—";
       return `<span class="${v >= 0 ? 'pos' : 'neg'}">${v >= 0 ? '+' : ''}${v}%</span>`;
     }
+
     function fmtLens(v) {
       const cls = v > 0 ? 'pos' : (v < 0 ? 'neg' : 'neu');
       return `<span class="${cls}">${v > 0 ? '+' : ''}${v}</span>`;
     }
+
     function fmtRates(arr) {
       if (!arr || !arr.length) return "—";
-      return arr.map((r, i) => `Р${i + 1}: ${r >= 0 ? '+' : ''}${r}%`).join(" → ");
+      return arr.map((r, i) => `Y${i + 1}: ${r >= 0 ? '+' : ''}${r}%`).join(" → ");
     }
 
     function populateBaskets(cards) {
@@ -127,11 +131,22 @@
 
       filtered.forEach(c => {
         const vClass = c.verdict.replace(/ /g, "_");
-        const tagsHtml = [`<span class="tag">Кошик: ${c.basket}</span>`]
+        const tagsHtml = [`<span class="tag">Basket: ${c.basket}</span>`]
           .concat(
             (c.indexes || []).map(i => `<span class="tag">${i}</span>`),
             (c.subsectors || []).map(s => `<span class="tag">#${s}</span>`)
           ).join("");
+
+        const whyHtml = c.why_verdict ? `
+          <div class="section">
+            <div class="sec-title"><span>Why ${c.verdict}</span></div>
+            <div class="why-grid">
+              <div class="pos">Pro</div><div>${c.why_verdict.pro}</div>
+              <div class="neg">Con</div><div>${c.why_verdict.con}</div>
+              <div style="color:#fbbf24;font-weight:700;">What changes</div><div>${c.why_verdict.what_changes}</div>
+              <div style="color:#38bdf8;font-weight:700;">Limit</div><div>${c.why_verdict.limit}</div>
+            </div>
+          </div>` : "";
 
         const qPills = Object.entries(c.quality.breakdown || {})
           .map(([k, v]) => `<span class="pill">${k}: <b>${v}</b></span>`).join("");
@@ -150,21 +165,21 @@
           .map(([k, v]) => `<span class="pill">${k}: ${fmtLens(v)}</span>`).join("");
 
         const ins = c.insider_summary || { buys: 0, sales: 0 };
-        const insiderText = `Інсайдери (ост. 30 угод): ${ins.buys} купівель · ${ins.sales} продажів`;
+        const insiderText = `Insiders (last 30 trades): ${ins.buys} buys · ${ins.sales} sales`;
 
         const risksList = [insiderText]
           .concat(
             c.quality.known_risks || [],
-            (c.quality.missing_fields || []).map(m => `Прогалина даних: ${m}`)
+            (c.quality.missing_fields || []).map(m => `Missing data: ${m}`)
           );
         const risksHtml = `<ul class="list">${risksList.map(r => `<li>${r}</li>`).join("")}</ul>`;
 
         const newsHtml = (c.headlines && c.headlines.length)
           ? `<ul class="list">${c.headlines.map(h => `<li>${h}</li>`).join("")}</ul>`
-          : `<div class="sub-note">Свіжих новин не знайдено</div>`;
+          : `<div class="sub-note">No recent news found</div>`;
 
         const capNote = c.scenarios.y1_capped_100
-          ? `<div class="sub-note">* Ріст 1-го року обмежено до 100% (прогноз аналітиків: ${c.scenarios.raw_y1_pct}%)</div>`
+          ? `<div class="sub-note">* Year 1 growth capped at 100% (analyst est.: ${c.scenarios.raw_y1_pct}%)</div>`
           : "";
 
         const basePath = fmtRates(c.scenarios.base?.rates_pct);
@@ -176,24 +191,25 @@
               <div>
                 <div class="ticker">${c.ticker} <span style="font-size:1.1rem;font-weight:500;color:#cbd5e1;">$${c.price}</span></div>
                 <div style="color:#94a3b8;font-size:0.84rem;">${c.name} · ${c.sector}</div>
-                <div style="font-size:0.83rem;margin-top:4px;">1T: ${fmtPct(c.change_1w_pct)} &nbsp;|&nbsp; 1M: ${fmtPct(c.change_1m_pct)}</div>
+                <div style="font-size:0.83rem;margin-top:4px;">1W: ${fmtPct(c.change_1w_pct)} &nbsp;|&nbsp; 1M: ${fmtPct(c.change_1m_pct)}</div>
                 <div class="tags">${tagsHtml}</div>
               </div>
-              <div style="text-align:right;min-width:155px;">
+              <div class="verdict-box">
                 <span class="verdict ${vClass}">${c.verdict}</span>
-                ${c.target_buy_price ? `<div style="font-size:0.8rem;color:#fbbf24;margin-top:4px;">Ціль входу: <b>$${c.target_buy_price}</b></div>` : ""}
+                ${c.target_buy_price ? `<div style="font-size:0.8rem;color:#fbbf24;margin-top:4px;">Target entry: <b>$${c.target_buy_price}</b></div>` : ""}
                 ${c.gate0_note ? `<div style="font-size:0.78rem;color:#94a3b8;margin-top:3px;">${c.gate0_note}</div>` : ""}
-                <div style="font-size:0.78rem;color:#38bdf8;margin-top:4px;">Частка: <b>${c.position_advice}</b></div>
-                <div style="font-size:0.75rem;color:#94a3b8;">Повнота: ${c.completeness_pct}%</div>
+                <div style="font-size:0.78rem;color:#38bdf8;margin-top:4px;">Allocation: <b>${c.position_advice}</b></div>
+                <div style="font-size:0.75rem;color:#94a3b8;">Completeness: ${c.completeness_pct}%</div>
               </div>
             </div>
 
             ${c.verdict_note ? `<div class="alert-info" style="margin-top:0;">ℹ️ ${c.verdict_note}</div>` : ""}
+            ${whyHtml}
 
             <div class="section">
               <div class="sec-title">
-                <span>1. Якість бізнесу</span>
-                <span style="color:#f8fafc;">Рівень <b>${c.quality.grade}</b> (шкала ${c.quality.scale_grade} · ${c.quality.score}/100)</span>
+                <span>1. Business Quality</span>
+                <span style="color:#f8fafc;">Grade <b>${c.quality.grade}</b> (scale ${c.quality.scale_grade} · ${c.quality.score}/100)</span>
               </div>
               <div class="pill-grid">${qPills}</div>
               ${ceilingsHtml}
@@ -202,58 +218,58 @@
 
             <div class="section">
               <div class="sec-title">
-                <span>2. Оцінка ціни (лінзи: ${c.valuation.lenses_total > 0 ? '+' : ''}${c.valuation.lenses_total})</span>
+                <span>2. Valuation (lenses: ${c.valuation.lenses_total > 0 ? '+' : ''}${c.valuation.lenses_total})</span>
                 <span style="color:#f8fafc;">${c.valuation.price_word}</span>
               </div>
               <div style="font-size:0.82rem;color:#cbd5e1;margin-bottom:8px;">
-                Базис: <b>${c.valuation.basis ?? '—'} (${c.valuation.multiplier ?? '—'}x)</b> ·
-                Ріст EPS (2р): <b>${c.valuation.eps_growth_2y_pct !== null && c.valuation.eps_growth_2y_pct !== undefined ? '+' + c.valuation.eps_growth_2y_pct + '%' : '—'}</b> ·
+                Basis: <b>${c.valuation.basis ?? '—'} (${c.valuation.multiplier ?? '—'}x)</b> ·
+                EPS Growth (2y): <b>${c.valuation.eps_growth_2y_pct !== null && c.valuation.eps_growth_2y_pct !== undefined ? '+' + c.valuation.eps_growth_2y_pct + '%' : '—'}</b> ·
                 PEG: <b>${c.valuation.peg ?? '—'}</b> ·
                 FCF Yield: <b>${c.valuation.adj_fcf_yield_pct}%</b>
               </div>
               <div class="pill-grid">${lPills}</div>
-              <div class="sub-note">Історія прогнозного P/E накопичується: <b>${c.ntm_pe_days || 0}</b> днів знімків із 365 потрібних</div>
+              <div class="sub-note">Forward P/E history accumulating: <b>${c.ntm_pe_days || 0}</b> of 365 days recorded</div>
             </div>
 
             <div class="section">
-              <div class="sec-title"><span>3. Арифметика х2 (5 років із затуханням)</span></div>
+              <div class="sec-title"><span>3. 2x Math (5-Year Decay Model)</span></div>
               <div class="scen-grid">
-                <div style="color:#94a3b8;">Сценарій</div>
-                <div style="color:#94a3b8;">Вих. P/E</div>
-                <div style="color:#94a3b8;">Ціна 5р</div>
-                <div style="color:#94a3b8;">CAGR/рік</div>
-                <div style="color:#94a3b8;">До x2</div>
+                <div style="color:#94a3b8;">Scenario</div>
+                <div style="color:#94a3b8;">Exit P/E</div>
+                <div style="color:#94a3b8;">5Y Price</div>
+                <div style="color:#94a3b8;">CAGR/yr</div>
+                <div style="color:#94a3b8;">To 2x</div>
 
-                <div>Песимістичний</div>
+                <div>Bear</div>
                 <div>${c.scenarios.bear.exit_pe}x</div>
                 <div>${c.scenarios.bear.target_price_5y ? '$' + c.scenarios.bear.target_price_5y : '—'}</div>
                 <div>${fmtPct(c.scenarios.bear.cagr_pct)}</div>
-                <div>${c.scenarios.bear.years_to_2x ? c.scenarios.bear.years_to_2x + ' р.' : '—'}</div>
+                <div>${c.scenarios.bear.years_to_2x ? c.scenarios.bear.years_to_2x + ' y' : '—'}</div>
 
-                <div><b>Базовий</b></div>
+                <div><b>Base</b></div>
                 <div><b>${c.scenarios.base.exit_pe}x</b></div>
                 <div><b>${c.scenarios.base.target_price_5y ? '$' + c.scenarios.base.target_price_5y : '—'}</b></div>
                 <div><b>${fmtPct(c.scenarios.base.cagr_pct)}</b></div>
-                <div><b>${c.scenarios.base.years_to_2x ? c.scenarios.base.years_to_2x + ' р.' : '—'}</b></div>
+                <div><b>${c.scenarios.base.years_to_2x ? c.scenarios.base.years_to_2x + ' y' : '—'}</b></div>
 
-                <div>Оптимістичний</div>
+                <div>Bull</div>
                 <div>${c.scenarios.bull.exit_pe}x</div>
                 <div>${c.scenarios.bull.target_price_5y ? '$' + c.scenarios.bull.target_price_5y : '—'}</div>
                 <div>${fmtPct(c.scenarios.bull.cagr_pct)}</div>
-                <div>${c.scenarios.bull.years_to_2x ? c.scenarios.bull.years_to_2x + ' р.' : '—'}</div>
+                <div>${c.scenarios.bull.years_to_2x ? c.scenarios.bull.years_to_2x + ' y' : '—'}</div>
               </div>
-              <div class="sub-note"><b>Кроки росту EPS (базовий):</b> ${basePath}</div>
-              <div class="sub-note" style="margin-top:2px;"><b>Кроки росту EPS (песиміст.):</b> ${bearPath}</div>
+              <div class="sub-note"><b>EPS growth steps (base):</b> ${basePath}</div>
+              <div class="sub-note" style="margin-top:2px;"><b>EPS growth steps (bear):</b> ${bearPath}</div>
               ${capNote}
             </div>
 
             <div class="section">
-              <div class="sec-title"><span>Відомі ризики, інсайдери та дані</span></div>
+              <div class="sec-title"><span>Known Risks, Insiders & Data</span></div>
               ${risksHtml}
             </div>
 
             <div class="section">
-              <div class="sec-title"><span>Останні заголовки</span></div>
+              <div class="sec-title"><span>Latest Headlines</span></div>
               ${newsHtml}
             </div>
           </div>
@@ -264,7 +280,7 @@
     fetch("./data/cards.json")
       .then(r => r.json())
       .then(data => {
-        document.getElementById("updated").textContent = `Оновлено: ${data.updated_at} | S&P 500 P/E: ${data.benchmark_pe}`;
+        document.getElementById("updated").textContent = `Updated: ${data.updated_at} | S&P 500 P/E: ${data.benchmark_pe}`;
         allCards = data.cards || [];
         populateBaskets(allCards);
         renderCards();
