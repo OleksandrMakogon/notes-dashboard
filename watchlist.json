@@ -19,7 +19,10 @@
     "TSM",
     "PLTR",
     "V",
-    "AMD"
+    "AMD",
+    "NU",
+    "SOFI",
+    "CAT"
   ],
   "profiles": {
     "NVDA": {
@@ -415,6 +418,66 @@
         "Значну частину продажів дають кілька великих клієнтів (гіперскейлерів)",
         "Продаж ШІ-чипів у Китай залежить від експортних дозволів США",
         "У прискорювачах ШІ покупців утримує програмна екосистема CUDA від NVIDIA"
+      ]
+    },
+    "NU": {
+      "basket": "фінтех",
+      "business_type": "платформа, транзакції",
+      "moat": "висока вартість переходу",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": ["платформи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Валютні ризики та макроекономічна нестабільність у Бразилії й Мексиці",
+        "Зростання кредитних резервів та прострочень при погіршенні економіки Латинської Америки"
+      ]
+    },
+    "SOFI": {
+      "basket": "фінтех",
+      "business_type": "платформа, транзакції",
+      "moat": "бренд",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": ["платформи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Чутливість кредитного портфеля та маржі до ставок ФРС і рівня дефолтів позичальників",
+        "Жорстка конкуренція з боку традиційних банків США та фінтех-платформ"
+      ]
+    },
+    "CAT": {
+      "basket": "виробництво",
+      "business_type": "циклічний бізнес",
+      "moat": "висока вартість переходу",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500"],
+      "subsectors": [],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": true,
+      "known_risks": [
+        "Висока циклічність попиту на будівельну та гірничодобувну техніку",
+        "Залежність від глобальних інфраструктурних бюджетів і цін на сировину"
       ]
     }
   }
