@@ -272,7 +272,7 @@ def evaluate_lenses(
     if capex_covered and (raw.get("roic") or 0.0) >= 0.15 and l4 < -1:
         l4 = -1
 
-    l5 = 0 if eps_g is None else (1 if eps_g >= 0.13 * 1.5 else (-1 if eps_g < 0.13 * 0.9 else 0))
+    l5 = 0 if eps_g is None else (1 if eps_g >= 0.164 * 1.5 else (-1 if eps_g < 0.164 * 0.9 else 0))
 
     lenses = {
         "Проти S&P 500": l1,
