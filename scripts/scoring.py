@@ -124,6 +124,12 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
 
     if q_data["unclassified"]:
         apply_cap("C", "немає класифікації (ні типу бізнесу, ні моату)")
+        
+    has_sbc_kill_line = any("SBC > 30%" in f for f in serious_flags) or bool(profile.get("kill_line_wait"))
+    if has_sbc_kill_line and num_verdict == "BUY":
+        num_verdict = "BUY WAIT"
+        verdict_note = "перейдено ліміт SBC > 30% від FCF, тому BUY WAIT"
+        
     if not reviewed or moat_by_ai:
         apply_cap("B", "не переглянута вручну або моат від ШІ")
     if q_data["has_nis"]:
