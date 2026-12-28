@@ -172,27 +172,54 @@
 
             <div class="section">
               <div class="sec-title"><span>3. Арифметика х2 (5 років із затуханням)</span></div>
-              <table>
-                <thead><tr><th>Сценарій</th><th>Вихідний P/E</th><th>CAGR / рік</th><th>До x2</th></tr></thead>
-                <tbody>
-Будьте обачні, використовуючи код.
-Песимістичний${c.scenarios.bear.exit_pe}x${fmtPct(c.scenarios.bear.cagr_pct)}${c.scenarios.bear.years_to_2x ? c.scenarios.bear.years_to_2x + ' р.' : '—'}Базовий${c.scenarios.base.exit_pe}x${fmtPct(c.scenarios.base.cagr_pct)}${c.scenarios.base.years_to_2x ? c.scenarios.base.years_to_2x + ' р.' : '—'}Оптимістичний${c.scenarios.bull.exit_pe}x${fmtPct(c.scenarios.bull.cagr_pct)}${c.scenarios.bull.years_to_2x ? c.scenarios.bull.years_to_2x + ' р.' : '—'}${capNote}
-Відомі ризики та прогалини даних
-${risksHtml}
-Останні заголовки
-${newsHtml}
+              <div style="display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:6px;font-size:0.83rem;">
+                <div style="color:#94a3b8;">Сценарій</div>
+                <div style="color:#94a3b8;">Вихідний P/E</div>
+                <div style="color:#94a3b8;">CAGR / рік</div>
+                <div style="color:#94a3b8;">До x2</div>
 
+                <div>Песимістичний</div>
+                <div>${c.scenarios.bear.exit_pe}x</div>
+                <div>${fmtPct(c.scenarios.bear.cagr_pct)}</div>
+                <div>${c.scenarios.bear.years_to_2x ? c.scenarios.bear.years_to_2x + ' р.' : '—'}</div>
 
-`;
-});
-}
-fetch("./data/cards.json")
-.then(r => r.json())
-.then(data => {
-document.getElementById("updated").textContent = Оновлено: ${data.updated_at} | S&P 500 P/E: ${data.benchmark_pe};
-allCards = data.cards || [];
-renderCards();
-})
-.catch(() => {
-document.getElementById("updated").textContent = "Запустіть workflow у вкладці Actions для генерації даних";
-});
+                <div><b>Базовий</b></div>
+                <div><b>${c.scenarios.base.exit_pe}x</b></div>
+                <div><b>${fmtPct(c.scenarios.base.cagr_pct)}</b></div>
+                <div><b>${c.scenarios.base.years_to_2x ? c.scenarios.base.years_to_2x + ' р.' : '—'}</b></div>
+
+                <div>Оптимістичний</div>
+                <div>${c.scenarios.bull.exit_pe}x</div>
+                <div>${fmtPct(c.scenarios.bull.cagr_pct)}</div>
+                <div>${c.scenarios.bull.years_to_2x ? c.scenarios.bull.years_to_2x + ' р.' : '—'}</div>
+              </div>
+              ${capNote}
+            </div>
+
+            <div class="section">
+              <div class="sec-title"><span>Відомі ризики та прогалини даних</span></div>
+              ${risksHtml}
+            </div>
+
+            <div class="section">
+              <div class="sec-title"><span>Останні заголовки</span></div>
+              ${newsHtml}
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    fetch("./data/cards.json")
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById("updated").textContent = `Оновлено: ${data.updated_at} | S&P 500 P/E: ${data.benchmark_pe}`;
+        allCards = data.cards || [];
+        renderCards();
+      })
+      .catch(() => {
+        document.getElementById("updated").textContent = "Запустіть workflow у вкладці Actions для генерації даних";
+      });
+  </script>
+</body>
+</html>
