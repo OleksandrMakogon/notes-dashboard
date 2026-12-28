@@ -214,11 +214,18 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     base_rates = build_decay_rates(start_step, decay=decay_rate, floor=decay_floor)
 
     base_exit_pe = min(cur_mult_safe, pe_avg, 45.0)
-    if cur_mult_safe >= 45.0:
-        bull_exit_pe = min(cur_mult_safe, 55.0)
+    if basis not in ("NTM P/E", "P/E"):
+        bull_exit_pe = round(base_exit_pe * 1.20, 2)
+    elif cur_mult_safe >= 45.0:
+        bull_exit_pe = min(cur_mult_safe, 50.0)
+    elif basket in CYCLE_SENSITIVE_BASKETS:
+        bull_exit_pe = min(32.0, round(cur_mult_safe * 1.10, 2))
     else:
-        target_bull = min(pe_avg, cur_mult_safe * 1.20) if pe_avg > cur_mult_safe else (cur_mult_safe * 1.15)
-        bull_exit_pe = min(45.0, max(base_exit_pe * 1.15, market_pe, target_bull))
+        if pe_avg > cur_mult_safe:
+            target_bull = min(pe_avg, cur_mult_safe * 1.15)
+        else:
+            target_bull = cur_mult_safe * 1.05
+        bull_exit_pe = min(35.0, round(target_bull, 2))
         
     if pe_min and pe_min > 0:
         scaled_min = pe_min * (cur_mult_safe / t_pe) if (basis == "NTM P/E" and t_pe and t_pe > 0) else pe_min
@@ -309,7 +316,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     elif grade == "C":
         pos_advice = "1% – 5%"
     elif grade == "A" and final_verdict == "STRONG BUY":
-        pos_advice = "5% – 15% (до 15% при STRONG BUY)"
+        pos_advice = "5% – 15%"    
     else:
         pos_advice = "5% – 10%"
 
