@@ -368,12 +368,26 @@ def fetch_stock_data(symbol: str) -> dict:
         try:
             bal_yf = ticker.balance_sheet
             if inc_yf is not None and not inc_yf.empty and bal_yf is not None and not bal_yf.empty:
-                op_inc = float(inc_yf.loc["Operating Income"].dropna().iloc[0])
-                eq = float(bal_yf.loc["Stockholders Equity"].dropna().iloc[0])
-                td = float(info.get("totalDebt") or 0.0)
-                tc = float(info.get("totalCash") or 0.0)
-                if (eq + td - tc) > 0 and op_inc > 0:
-                    roic_val = round((op_inc * 0.79) / (eq + td - tc), 4)
+                op_inc = None
+                for r_name in ("Operating Income", "EBIT"):
+                    if r_name in inc_yf.index and not inc_yf.loc[r_name].dropna().empty:
+                        op_inc = float(inc_yf.loc[r_name].dropna().iloc[0])
+                        break
+
+                eq = None
+                for e_name in ("Stockholders Equity", "Total Equity Gross Minority Interest", "Common Stock Equity"):
+                    if e_name in bal_yf.index and not bal_yf.loc[e_name].dropna().empty:
+                        eq = float(bal_yf.loc[e_name].dropna().iloc[0])
+                        break
+
+                if op_inc is not None and eq is not None:
+                    td = float(info.get("totalDebt") or 0.0)
+                    tc = float(info.get("totalCash") or 0.0)
+                    inv_cap = eq + td - tc
+                    if inv_cap > 0 and op_inc > 0:
+                        roic_val = round((op_inc * 0.79) / inv_cap, 4)
+                    elif inv_cap <= 0 and op_inc > 0:
+                        roic_val = 0.35
         except Exception:
             pass
 
