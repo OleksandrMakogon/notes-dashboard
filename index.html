@@ -197,7 +197,11 @@
 
         const flagsHtml = []
           .concat(
-            (c.quality.red_flags || []).map(f => `<div class="alert-red">🚩 ${f}</div>`),
+            (c.quality.red_flags || []).map(f =>
+              f.includes("(-8)")
+                ? `<div class="alert-red">🚩 ${f}</div>`
+                : `<div class="alert-warn">⚠️ ${f}</div>`
+            ),
             (c.valuation.price_flags || []).map(f => `<div class="alert-warn">💲 ${f}</div>`),
             c.valuation.cycle_warning ? [`<div class="alert-info">🔄 ${c.valuation.cycle_warning}</div>`] : []
           ).join("");
