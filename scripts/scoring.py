@@ -182,13 +182,26 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
 
     s1 = raw.get("eps_step_1") if raw.get("eps_step_1") is not None else (eps_g_y2 if eps_g_y2 is not None else (eps_g or 0.10))
     post_ntm_step = (eps_g_y2 * 0.5) if eps_g_y2 is not None else ((eps_g * 0.5) if eps_g is not None else 0.10)
-    base_rates = build_decay_rates(post_ntm_step, decay=0.90, floor=0.04)
+    
+    
+    is_predictable = q_data["breakdown"]["Прогнозованість (15)"] >= 14.0
+    decay_rate = 0.95 if is_predictable else 0.90
+    decay_floor = 0.05 if is_predictable else 0.04
+
+    # Якщо крок 2-го року спотворений разовою статтею (більш ніж удвічі нижчий за середній 2-річний ріст),
+    # беремо стабільний середній геометричний крок eps_g
+    if eps_g_y2 is not None and eps_g is not None and eps_g_y2 >= eps_g * 0.6:
+        start_step = eps_g_y2
+    else:
+        start_step = eps_g if eps_g is not None else 0.10
+
+    base_rates = build_decay_rates(start_step, decay=decay_rate, floor=decay_floor)
 
     base_exit_pe = min(cur_mult_safe, pe_avg)
     bull_exit_pe = max(cur_mult_safe, min(pe_avg, max(market_pe, 17.5)))
     if pe_min and pe_min > 0:
         scaled_min = pe_min * (cur_mult_safe / t_pe) if (basis == "NTM P/E" and t_pe and t_pe > 0) else pe_min
-        bear_exit_pe = min(cur_mult_safe * 0.85, scaled_min)
+        bear_exit_pe = min(cur_mult_safe * 0.85, max(16.0, scaled_min))
     else:
         bear_exit_pe = min(cur_mult_safe * 0.55, 16.0)
 
