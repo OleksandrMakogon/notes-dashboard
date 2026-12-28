@@ -29,6 +29,11 @@
       "broken_thesis": false,
       "unclear_business": false,
       "manual_exception": false,
+      "manual_serious_flags": [
+        "SEC, Мін'юст США і рада директорів перевіряють дотримання експортних правил і справу клієнта Megaspeed (-4)"
+      ],
+      "manual_level_cap": "B",
+      "manual_cap_reason": "рівень обмежено через ризик, позначений вручну",
       "known_risks": [
         "Висока концентрація виручки серед 3–4 найбільших гіперскейлерів",
         "Експортні обмеження США на постачання чипів до Китаю"
