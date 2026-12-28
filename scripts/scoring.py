@@ -202,15 +202,24 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
 
     # Якщо крок 2-го року спотворений разовою статтею (більш ніж удвічі нижчий за середній 2-річний ріст),
     # беремо стабільний середній геометричний крок eps_g
-    if eps_g_y2 is not None and eps_g is not None and eps_g_y2 >= eps_g * 0.6:
+    # Якщо компанія у фазі інвестицій (немає NTM P/E або ріст EPS спотворений переходом у збиток < -50%),
+    # для 5-річного сценарію використовуємо прогноз росту виручки
+    if (basis != "NTM P/E" or eps_g is None or eps_g <= -0.50) and rev_g is not None and rev_g > 0:
+        start_step = rev_g
+    elif eps_g_y2 is not None and eps_g is not None and eps_g_y2 >= eps_g * 0.6:
         start_step = eps_g_y2
     else:
         start_step = eps_g if eps_g is not None else 0.10
 
     base_rates = build_decay_rates(start_step, decay=decay_rate, floor=decay_floor)
 
-    base_exit_pe = min(cur_mult_safe, pe_avg)
-    bull_exit_pe = max(cur_mult_safe, min(pe_avg, max(market_pe, 17.5)))
+    base_exit_pe = min(cur_mult_safe, pe_avg, 45.0)
+    if cur_mult_safe >= 45.0:
+        bull_exit_pe = min(cur_mult_safe, 55.0)
+    else:
+        target_bull = min(pe_avg, cur_mult_safe * 1.20) if pe_avg > cur_mult_safe else (cur_mult_safe * 1.15)
+        bull_exit_pe = min(45.0, max(base_exit_pe * 1.15, market_pe, target_bull))
+        
     if pe_min and pe_min > 0:
         scaled_min = pe_min * (cur_mult_safe / t_pe) if (basis == "NTM P/E" and t_pe and t_pe > 0) else pe_min
         bear_exit_pe = min(cur_mult_safe * 0.85, max(16.0, scaled_min))
@@ -305,11 +314,12 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
         pos_advice = "5% – 10%"
 
     target_buy_price = None
-    if final_verdict == "BUY WAIT" or (final_verdict == "НЕ МІЙ СЕКТОР" and num_verdict == "BUY WAIT"):
+    if (final_verdict == "BUY WAIT" or (final_verdict == "НЕ МІЙ СЕКТОР" and num_verdict == "BUY WAIT")) and (not mult or mult < 60.0):
         proj_5y = raw["price"] * ((1.0 + base_cagr / 100.0) ** 5)
         cagr_entry = proj_5y / ((1.0 + buy_cagr_bar / 100.0) ** 5)
-        if mult and mult > 19.0 and cagr_entry >= raw["price"]:
-            target_buy_price = round(raw["price"] * (19.0 / mult), 2)
+        fair_entry_pe = min(22.0, max(18.5, (eps_g or 0.12) * 100.0 * 0.75))
+        if mult and mult > fair_entry_pe and cagr_entry >= raw["price"]:
+            target_buy_price = round(raw["price"] * (fair_entry_pe / mult), 2)
         else:
             target_buy_price = round(min(cagr_entry, raw["price"] * 0.95), 2)
 
