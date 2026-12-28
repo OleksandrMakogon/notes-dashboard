@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stock Matrix</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, system-ui, sans-serif;
+        background: #080d17;
+        color: #e8edf7;
+      }
+      body { margin: 0; }
+      header, main { max-width: 1100px; margin: auto; padding: 24px; }
+      header p { color: #91a0b8; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+      .card {
+        border: 1px solid #263248;
+        border-radius: 14px;
+        padding: 18px;
+        background: #111827;
+      }
+      .score { font-size: 42px; font-weight: 800; }
+      .verdict { text-transform: uppercase; letter-spacing: .08em; color: #72d4a7; }
+      .lenses { display: grid; gap: 8px; margin-top: 16px; }
+      .lens { display: grid; grid-template-columns: 110px 1fr 34px; align-items: center; gap: 8px; }
+      .bar { height: 7px; border-radius: 999px; background: #263248; overflow: hidden; }
+      .bar span { display: block; height: 100%; background: #52a7ff; }
+      .error { color: #ff9e9e; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Stock Matrix</h1>
+      <p id="meta">Loading cards...</p>
+    </header>
+    <main>
+      <section id="cards" class="grid"></section>
+    </main>
+    <script>
+      function formatNumber(value) {
+        if (value == null) return "N/A";
+        return new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 }).format(value);
+      }
+
+      fetch("./data/cards.json")
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return response.json();
+        })
+        .then((data) => {
+          document.querySelector("#meta").textContent =
+            `Provider: ${data.provider} | Benchmark: ${data.benchmark}`;
+          const cards = document.querySelector("#cards");
+
+          for (const card of data.cards) {
+            const lensItems = Object.entries(card.lenses || {}).map(([name, score]) => `
+              <div class="lens">
+                <span>${name.replace("_", " ")}</span>
+                <div class="bar"><span style="width:${score}%"></span></div>
+                <strong>${score}</strong>
+              </div>
+            `).join("");
+
+            const element = document.createElement("article");
+            element.className = "card";
+            element.innerHTML = `
+              <h2>${card.symbol}</h2>
+              <p>${card.name || ""}</p>
+              <div class="score">${card.quality_score}</div>
+              <div class="verdict">${card.verdict}</div>
+              <p>Price: ${formatNumber(card.price)} | 5Y CAGR: ${formatNumber(card.five_year_cagr)}%</p>
+              <div class="lenses">${lensItems}</div>
+            `;
+            cards.appendChild(element);
+          }
+
+          for (const error of data.errors || []) {
+            const element = document.createElement("article");
+            element.className = "card error";
+            element.textContent = `${error.symbol}: ${error.error}`;
+            cards.appendChild(element);
+          }
+        })
+        .catch((error) => {
+          document.querySelector("#meta").textContent = `Could not load cards: ${error.message}`;
+        });
+    </script>
+  </body>
+</html>
