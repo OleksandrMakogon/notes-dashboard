@@ -9,7 +9,9 @@
     "SNDK",
     "CRM",
     "UBER",
-    "NBIS"
+    "NBIS",
+    "ABNB",
+    "BKNG"
   ],
   "profiles": {
     "NVDA": {
@@ -187,6 +189,48 @@
         "Висока капіталомісткість (Capex на кластери GPU) та потреба в залученні капіталу",
         "Жорстка конкуренція з гіперскейлерами (AWS, Azure, GCP) та CoreWeave",
         "Коротка історія роботи в оновленій корпоративній структурі після реорганізації"
+      ]
+    },
+    "ABNB": {
+      "basket": "Платформи та екосистеми",
+      "business_type": "платформа, транзакції",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["платформи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Місцеві закони у великих містах можуть заборонити або обмежити короткострокову здачу житла",
+        "Висока частка виплат акціями (SBC перевищує поріг 30% від вільного грошового потоку)",
+        "Сильна конкуренція з боку Booking.com, Expedia та готельних агрегаторів"
+      ]
+    },
+    "BKNG": {
+      "basket": "Платформи та екосистеми",
+      "business_type": "платформа, транзакції",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["платформи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Сервіси на базі ШІ та Google Travel можуть перехоплювати частину пошукового трафіку мандрівників",
+        "Циклічність туристичного попиту та чутливість до курсу євро/долара",
+        "Регуляторний тиск у ЄС у межах закону про цифрові ринки (DMA)"
       ]
     }
   }
