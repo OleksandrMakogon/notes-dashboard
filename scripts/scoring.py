@@ -135,8 +135,8 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     if q_data["has_nis"]:
         if q_data["prof_streak"] < 2:
             apply_cap("C", "прибуткова менше 2 років")
-        elif q_data["prof_streak"] < 5:
-            apply_cap("B", "прибуткова менше 5 років")
+        elif q_data["prof_streak"] < 4:
+            apply_cap("B", "прибуткова менше 4 років")
     if q_data["moat_name"] not in ("монополія", "олігополія", "мережевий ефект"):
         apply_cap("B", "рівень A вимагає монополію, олігополію або мережевий ефект")
     if critical_flags:
