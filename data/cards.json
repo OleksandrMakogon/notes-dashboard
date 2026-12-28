@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 22:56 UTC",
+  "updated_at": "2026-12-28 23:21 UTC",
   "provider": "fmp",
   "benchmark_pe": 22.41,
   "cards": [
@@ -382,9 +382,9 @@
         "raw_y1_pct": 80.7
       },
       "headlines": [
+        "Is Trade Desk's Cash Worth Buying While Sales Stall?",
         "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
-        "Sector Update: Tech Stocks Fall Late Afternoon",
-        "Apple Stock (AAPL): A Premium Business Worth a Premium Price"
+        "Sector Update: Tech Stocks Fall Late Afternoon"
       ]
     },
     {
@@ -509,8 +509,8 @@
       },
       "headlines": [
         "Chip stocks fall as Trump lets AI chip export limits on China become law",
-        "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
-        "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012"
+        "SITM Stock's Dip Pays Only If The Cash Follows",
+        "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?"
       ]
     },
     {
@@ -883,9 +883,9 @@
         "raw_y1_pct": -45.9
       },
       "headlines": [
+        "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
         "Trump Says He’ll Ditch Secret Service for Uber, CEO Dara Khosrowshahi Offers to Build 'Uber Secret Service'",
-        "Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast",
-        "‘Believe the Exponential,’ Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla. The Stock Just Fell 3% Anyway"
+        "Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast"
       ]
     },
     {
@@ -1388,8 +1388,8 @@
       },
       "headlines": [
         "In 2027, we'll become bot bosses",
-        "Is Booking Stock About To Rebound Again?",
-        "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal"
+        "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+        "Is Booking Stock About To Rebound Again?"
       ]
     },
     {
@@ -1788,7 +1788,7 @@
       "verdict_note": null,
       "why_verdict": {
         "pro": "Сильний бізнес: рівень B (71.5/100). Прогноз росту виручки +91.1%. Прогноз росту EPS +85.0%.",
-        "con": "Високі виплати акціями (SBC становлять близько 13% виручки) (-4). Оцінка: дорого, але росте. Низький базовий CAGR (8.9%/рік).",
+        "con": "Песимістичний сценарій -4.1% на рік. Високі виплати акціями (SBC становлять близько 13% виручки) (-4). Оцінка: дорого, але росте. Низький базовий CAGR (8.9%/рік).",
         "what_changes": "Усунення критичних прапорців якості або відновлення прогнозів компанії.",
         "limit": "5% – 10% портфеля."
       },
@@ -1849,10 +1849,10 @@
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": 6.6,
-          "years_to_2x": 10.9,
-          "exit_pe": 68.5,
-          "target_price_5y": 284.09,
+          "cagr_pct": -4.1,
+          "years_to_2x": null,
+          "exit_pe": 40.5,
+          "target_price_5y": 168.02,
           "rates_pct": [
             15.8,
             10.1,
@@ -2153,36 +2153,34 @@
       "indexes": [],
       "subsectors": [],
       "price": 13.23,
-      "target_buy_price": 12.57,
+      "target_buy_price": null,
       "change_1w_pct": 3.68,
       "change_1m_pct": 7.04,
-      "verdict": "BUY WAIT",
-      "numbers_verdict": "BUY WAIT",
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
       "verdict_note": null,
       "why_verdict": {
-        "pro": "Прогноз росту виручки +42.2%. Прогноз росту EPS +33.7%. Базовий CAGR 18.4%/рік.",
-        "con": "Вільний грошовий потік від'ємний і capex перевищує OCF (-8). Оцінка: дорого, але росте.",
-        "what_changes": "Зниження ціни до $12.57 (для потрібного CAGR) або усунення прапорців ризику.",
-        "limit": "1% – 5% портфеля."
+        "pro": "Сильний бізнес: рівень B (85.9/100). Прогноз росту виручки +42.2%. Прогноз росту EPS +33.7%. Оцінка: справедлива ціна. Базовий CAGR 18.4%/рік.",
+        "con": "Валютні ризики та макроекономічна нестабільність у Бразилії й Мексиці.",
+        "what_changes": "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить.",
+        "limit": "5% – 10% портфеля."
       },
       "gate0_note": null,
-      "position_advice": "1% – 5%",
-      "completeness_pct": 90,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
         "buys": 0,
         "sales": 10
       },
       "quality": {
-        "score": 76.0,
-        "scale_grade": "B",
-        "grade": "C",
+        "score": 85.9,
+        "scale_grade": "A",
+        "grade": "B",
         "ceilings": [
-          "Стеля C: наявний критичний прапорець якості"
+          "Стеля B: прибуткова менше 4 років"
         ],
-        "missing_fields": [
-          "ROIC"
-        ],
+        "missing_fields": [],
         "breakdown": {
           "Прибутковість (15)": 9.8,
           "Ріст (20)": 20.0,
@@ -2190,12 +2188,10 @@
           "Моат (15)": 12.0,
           "Маржа (10)": 8.0,
           "Баланс (10)": 10.0,
-          "Капітал/SBC (10)": 7.2,
+          "Капітал/SBC (10)": 9.1,
           "Дисципліна (5)": 5.0
         },
-        "red_flags": [
-          "Вільний грошовий потік від'ємний і capex перевищує OCF (-8)"
-        ],
+        "red_flags": [],
         "known_risks": [
           "Валютні ризики та макроекономічна нестабільність у Бразилії й Мексиці",
           "Зростання кредитних резервів та прострочень при погіршенні економіки Латинської Америки"
@@ -2205,16 +2201,16 @@
         "basis": "NTM P/E",
         "basis_note": "",
         "multiplier": 12.62,
-        "price_word": "Дорого, але росте",
-        "lenses_total": 0,
+        "price_word": "Справедлива",
+        "lenses_total": 3,
         "eps_growth_2y_pct": 33.7,
         "peg": 0.37,
         "adj_fcf_yield_pct": -0.98,
         "lenses": {
-          "Проти S&P 500": 0,
+          "Проти S&P 500": 1,
           "Проти історії": -1,
           "PEG": 2,
-          "FCF Yield після SBC": -2,
+          "FCF Yield після SBC": 0,
           "Ріст проти ринку": 1
         },
         "price_flags": [],
@@ -2277,16 +2273,16 @@
       "indexes": [],
       "subsectors": [],
       "price": 13.15,
-      "target_buy_price": 12.49,
+      "target_buy_price": null,
       "change_1w_pct": 0.15,
       "change_1m_pct": 0.61,
-      "verdict": "BUY WAIT",
-      "numbers_verdict": "BUY WAIT",
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
       "verdict_note": null,
       "why_verdict": {
-        "pro": "Прогноз росту виручки +40.9%. Прогноз росту EPS +55.0%. Оцінка: справедлива ціна. Базовий CAGR 22.3%/рік.",
-        "con": "Вільний грошовий потік від'ємний і capex перевищує OCF (-8).",
-        "what_changes": "Зниження ціни до $12.49 (для потрібного CAGR) або усунення прапорців ризику.",
+        "pro": "Прогноз росту виручки +40.9%. Прогноз росту EPS +55.0%. Оцінка: дешево ціна. Базовий CAGR 22.3%/рік.",
+        "con": "Чутливість кредитного портфеля та маржі до ставок ФРС і рівня дефолтів позичальників.",
+        "what_changes": "До рівня B бракує 0.2 бала якості (потрібно від 70.0 для STRONG BUY). Нижча ціна вердикт уже не покращить.",
         "limit": "1% – 5% портфеля."
       },
       "gate0_note": null,
@@ -2298,7 +2294,7 @@
         "sales": 8
       },
       "quality": {
-        "score": 62.8,
+        "score": 69.8,
         "scale_grade": "C",
         "grade": "C",
         "ceilings": [],
@@ -2310,12 +2306,10 @@
           "Моат (15)": 8.0,
           "Маржа (10)": 0.0,
           "Баланс (10)": 10.0,
-          "Капітал/SBC (10)": 6.0,
+          "Капітал/SBC (10)": 5.0,
           "Дисципліна (5)": 5.0
         },
-        "red_flags": [
-          "Вільний грошовий потік від'ємний і capex перевищує OCF (-8)"
-        ],
+        "red_flags": [],
         "known_risks": [
           "Чутливість кредитного портфеля та маржі до ставок ФРС і рівня дефолтів позичальників",
           "Жорстка конкуренція з боку традиційних банків США та фінтех-платформ",
@@ -2326,8 +2320,8 @@
         "basis": "NTM P/E",
         "basis_note": "",
         "multiplier": 14.65,
-        "price_word": "Справедлива",
-        "lenses_total": 2,
+        "price_word": "Дешево",
+        "lenses_total": 4,
         "eps_growth_2y_pct": 55.0,
         "peg": 0.27,
         "adj_fcf_yield_pct": -63.33,
@@ -2335,7 +2329,7 @@
           "Проти S&P 500": 0,
           "Проти історії": 1,
           "PEG": 2,
-          "FCF Yield після SBC": -2,
+          "FCF Yield після SBC": 0,
           "Ріст проти ринку": 1
         },
         "price_flags": [],
@@ -2408,7 +2402,7 @@
       "verdict_note": null,
       "why_verdict": {
         "pro": "Прогноз росту виручки +17.4%. Прогноз росту EPS +30.0%. Оцінка: справедлива ціна.",
-        "con": "Низький базовий CAGR (7.3%/рік).",
+        "con": "Песимістичний сценарій -2.7% на рік. Низький базовий CAGR (7.3%/рік).",
         "what_changes": "Зниження ціни до $414.61 (для потрібного CAGR) або усунення прапорців ризику.",
         "limit": "1% – 5% портфеля."
       },
@@ -2464,10 +2458,10 @@
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": 3.6,
-          "years_to_2x": 19.8,
-          "exit_pe": 15.5,
-          "target_price_5y": 698.66,
+          "cagr_pct": -2.7,
+          "years_to_2x": null,
+          "exit_pe": 11.3,
+          "target_price_5y": 511.45,
           "rates_pct": [
             8.5,
             7.7,
