@@ -45,7 +45,7 @@ def fetch_stock_data(symbol: str) -> dict:
     fcfs = _get_series(cf, ["Free Cash Flow"])
     sbcs = _get_series(cf, ["Stock Based Compensation"])
     total_debt_s = _get_series(bal, ["Total Debt"])
-    cash_s = _get_series(bal, ["Cash And Cash Equivalents", "Cash Cash Equivalents And Short Term Investments"])
+    cash_s = _get_series(bal, ["Cash Cash Equivalents And Short Term Investments", "Cash And Cash Equivalents"])
     equity_s = _get_series(bal, ["Stockholders Equity", "Total Equity Gross Minority Interest"])
 
     # Приблизний медіанний історичний P/E за 3 роки на основі поквартальних цін і поточного EPS
