@@ -14,7 +14,8 @@
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(510px, 1fr)); gap: 20px; }
     .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
     .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
-    .verdict-box { text-align: right; min-width: 150px; }
+    .card-top > div:first-child { flex: 1; min-width: 220px; }
+    .verdict-box { text-align: right; min-width: 145px; }
     .ticker { font-size: 1.55rem; font-weight: 800; }
     .verdict { padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; display: inline-block; }
     .STRONG_BUY { background: #15803d; color: #fff; }
@@ -28,6 +29,12 @@
     .why-grid { display: grid; grid-template-columns: 105px 1fr; gap: 6px 10px; font-size: 0.82rem; line-height: 1.4; }
     .section { background: #0f172a; border-radius: 10px; padding: 12px 14px; }
     .sec-title { font-size: 0.77rem; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .signs-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; background: #1e293b; border: 1px solid #334155; padding: 7px 10px; border-radius: 8px; margin-bottom: 8px; }
+    .dots { display: flex; gap: 5px; align-items: center; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; cursor: help; }
+    .dot-pass { background: #22c55e; box-shadow: 0 0 6px rgba(34, 197, 94, 0.45); }
+    .dot-fail { background: #ef4444; opacity: 0.85; }
+    .dot-unk { background: #64748b; }
     .pill-grid { display: flex; flex-wrap: wrap; gap: 6px; }
     .pill { background: #1e293b; border: 1px solid #334155; padding: 4px 8px; border-radius: 6px; font-size: 0.79rem; }
     .pos { color: #4ade80; font-weight: 700; }
@@ -95,6 +102,40 @@
       return arr.map((r, i) => `Y${i + 1}: ${r >= 0 ? '+' : ''}${r}%`).join(" → ");
     }
 
+    function build10SignsHtml(c) {
+      const b = c.quality?.breakdown || {};
+      const miss = new Set(c.quality?.missing_fields || []);
+      const eps2y = c.valuation?.eps_growth_2y_pct;
+      const flags = c.quality?.red_flags || [];
+
+      const checks = [
+        { label: "5+ yrs profitable", status: miss.has("роки прибутковості") ? "unk" : ((b["Прибутковість (15)"] || 0) >= 15 ? "pass" : "fail") },
+        { label: "Strong growth score (>=14/20)", status: (miss.has("прогноз росту виручки") && miss.has("прогноз росту EPS")) ? "unk" : ((b["Ріст (20)"] || 0) >= 14 ? "pass" : "fail") },
+        { label: "EPS growth >= 14%", status: eps2y === null || eps2y === undefined ? "unk" : (eps2y >= 14 ? "pass" : "fail") },
+        { label: "Predictable model (>=10/15)", status: miss.has("тип бізнесу") ? "unk" : ((b["Прогнозованість (15)"] || 0) >= 10 ? "pass" : "fail") },
+        { label: "Wide moat (>=10/15)", status: miss.has("моат") ? "unk" : ((b["Моат (15)"] || 0) >= 10 ? "pass" : "fail") },
+        { label: "Healthy margins (>=20%)", status: miss.has("маржа") ? "unk" : ((b["Маржа (10)"] || 0) >= 6 ? "pass" : "fail") },
+        { label: "Safe balance sheet (<=1.5x EBITDA)", status: miss.has("баланс") ? "unk" : ((b["Баланс (10)"] || 0) >= 7 ? "pass" : "fail") },
+        { label: "Capital & SBC efficiency", status: (miss.has("ROIC") && miss.has("SBC до FCF")) ? "unk" : ((b["Капітал/SBC (10)"] || 0) >= 8.5 ? "pass" : "fail") },
+        { label: "Organic growth discipline", status: (b["Дисципліна (5)"] || 0) >= 5 ? "pass" : "fail" },
+        { label: "Zero quality red flags", status: flags.length === 0 ? "pass" : "fail" }
+      ];
+
+      const passed = checks.filter(x => x.status === "pass").length;
+      const unknown = checks.filter(x => x.status === "unk").length;
+      const dotsHtml = checks.map(x => {
+        const mark = x.status === "pass" ? "✓" : (x.status === "fail" ? "✕" : "?");
+        return `<span class="dot dot-${x.status}" title="${mark} ${x.label}"></span>`;
+      }).join("");
+
+      return `
+        <div class="signs-row">
+          <div style="font-size:0.8rem;color:#cbd5e1;"><b>${passed} of 10</b> signs <span style="color:#94a3b8;font-size:0.75rem;">(${unknown} unknown)</span></div>
+          <div class="dots">${dotsHtml}</div>
+        </div>
+      `;
+    }
+
     function populateBaskets(cards) {
       const sel = document.getElementById("basketFilter");
       const baskets = [...new Set(cards.map(c => c.basket).filter(Boolean))];
@@ -148,6 +189,7 @@
             </div>
           </div>` : "";
 
+        const signsHtml = build10SignsHtml(c);
         const qPills = Object.entries(c.quality.breakdown || {})
           .map(([k, v]) => `<span class="pill">${k}: <b>${v}</b></span>`).join("");
 
@@ -211,6 +253,7 @@
                 <span>1. Business Quality</span>
                 <span style="color:#f8fafc;">Grade <b>${c.quality.grade}</b> (scale ${c.quality.scale_grade} · ${c.quality.score}/100)</span>
               </div>
+              ${signsHtml}
               <div class="pill-grid">${qPills}</div>
               ${ceilingsHtml}
               ${flagsHtml}
