@@ -2,6 +2,7 @@ import math
 from constants import BASKET_RULES, CYCLE_SENSITIVE_BASKETS, MATRIX_TABLE, VALID_SUBSECTORS
 from scoring_utils import (
     build_decay_rates,
+    build_why_verdict,
     calc_5y_cagr_schedule,
     calc_quality_breakdown,
     evaluate_lenses,
@@ -286,6 +287,12 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     raw_y1 = eps_g_y1 if eps_g_y1 is not None else 0.0
     valid_subsectors = [s for s in (profile.get("subsectors") or ()) if s in VALID_SUBSECTORS]
 
+    why_verdict = build_why_verdict(
+        final_verdict, grade, quality_score, price_word, rev_g, eps_g,
+        base_cagr, bear_scen["cagr_pct"], critical_flags + serious_flags,
+        ceilings, cycle_warning, known_risks, target_buy_price, pos_advice, gate0_note,
+    )
+
     return {
         "ticker": raw["ticker"],
         "name": raw["name"],
@@ -300,6 +307,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
         "verdict": final_verdict,
         "numbers_verdict": num_verdict,
         "verdict_note": verdict_note,
+        "why_verdict": why_verdict,
         "gate0_note": gate0_note,
         "position_advice": pos_advice,
         "completeness_pct": completeness_pct,
