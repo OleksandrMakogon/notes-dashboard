@@ -3,7 +3,8 @@
   "benchmark": "SPY",
   "tickers": [
     "NVDA",
-    "NFLX"
+    "NFLX",
+    "GOOGL"
   ],
   "profiles": {
     "NVDA": {
@@ -66,6 +67,40 @@
       "known_risks": [
         "Високі постійні витрати на виробництво контенту для утримання аудиторії",
         "Інтенсивна конкуренція за увагу глядачів (YouTube, Disney+, Amazon Prime)"
+      ]
+    },
+    "GOOGL": {
+      "basket": "Гіперскейлери",
+      "business_type": "клауд і контракти",
+      "moat": "монополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ загрожує бізнесу",
+      "growth_source": "органічний",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "пошук",
+        "клауд",
+        "реклама"
+      ],
+      "client_concentration": {
+        "top1_pct": null,
+        "top2_pct": null
+      },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "manual_serious_flags": [
+        "Антимонопольний суд зобов'язав ділитися даними пошуку з конкурентами (-4)",
+        "Вільний грошовий потік суттєво просів через рекордний capex у ШІ-інфраструктуру (-4)"
+      ],
+      "known_risks": [
+        "Сервіси генеративного ШІ можуть відібрати частину рекламного трафіку в класичному пошуку",
+        "Капітальні витрати перевищують 30% виручки"
       ]
     }
   }
