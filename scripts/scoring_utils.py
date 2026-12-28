@@ -290,9 +290,10 @@ def evaluate_lenses(
     if mcap >= 200_000_000_000 and mult <= 20.0 and grade in ("A", "B"):
         total += 1
 
-    if eps_g is None:
+    rev_g_val = raw.get("rev_growth") or 0.0
+    if eps_g is None and rev_g_val <= 0:
         price_word = "Ріст невідомий, ціну не оцінюємо"
-    elif mult <= 15.0 and quality_score < 60.0 and eps_g < 0.10:
+    elif mult <= 15.0 and quality_score < 60.0 and (eps_g is None or eps_g < 0.10) and rev_g_val < 0.10:
         price_word = "Пастка дешевизни"
     else:
         force_exp = mult >= 30.0 and eps_g < 0.30
