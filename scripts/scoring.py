@@ -94,7 +94,10 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     moat_by_ai = bool(profile.get("moat_by_ai", False))
 
     is_sbc_eating_cf = (
-        (fcf is not None and fcf > 0 and sbc is not None and sbc >= fcf)
+        (
+            fcf is not None and fcf > 0 and sbc is not None and sbc >= fcf
+            and (not capex_covered or (latest_rev > 0 and (sbc / latest_rev) > 0.20))
+        )
         or ((fcf is None or fcf <= 0) and sbc is not None and latest_rev > 0 and (sbc / latest_rev) > 0.20)
     )
 
