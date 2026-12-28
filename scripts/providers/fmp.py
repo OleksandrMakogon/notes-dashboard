@@ -46,30 +46,35 @@ def _record_ntm_pe_snapshot(symbol: str, forward_pe: float | None) -> int:
     return len(snapshots)
 
 
-def _fmp_get(endpoint: str, symbol: str, api_key: str, limit: int = 6) -> list:
+def _fmp_get(endpoint: str, symbol: str, api_key: str, limit: int | None = None) -> list:
     for base in BASE_URLS:
-        try:
-            if "/stable" in base:
-                url = f"{base}/{endpoint}"
-                params = {"symbol": symbol, "limit": limit, "apikey": api_key}
-            else:
-                url = f"{base}/{endpoint}/{symbol}"
-                params = {"limit": limit, "apikey": api_key}
+        is_stable = base.endswith("/stable")
+        url = f"{base}/{endpoint}" if is_stable else f"{base}/{endpoint}/{symbol}"
+        params = {"symbol": symbol, "apikey": api_key} if is_stable else {"apikey": api_key}
+        if limit is not None:
+            params["limit"] = limit
 
+        try:
             resp = requests.get(url, params=params, timeout=15)
-            if resp.status_code in (402, 403, 404, 429):
+            if resp.status_code != 200:
+                print(f"[FMP] {endpoint} ({base.split('/')[-1]}): HTTP {resp.status_code}")
                 continue
-            resp.raise_for_status()
             data = resp.json()
             if isinstance(data, list) and data:
                 return data
-        except Exception:
-            continue
+            print(f"[FMP] {endpoint}: неочікувана відповідь {str(data)[:120]}")
+        except Exception as e:
+            print(f"[FMP] {endpoint} помилка: {e}")
     return []
 
-
 def _fetch_fmp_fundamentals(symbol: str, api_key: str) -> dict:
-    inc_list = _fmp_get("income-statement", symbol, api_key, limit=6)
+    inc_list = _fmp_get("income-statement", symbol, api_key, limit=5)
+    if not inc_list:
+        inc_list = _fmp_get("income-statement", symbol, api_key, limit=None)
+    print(f"[FMP] {symbol}: отримано {len(inc_list)} річних звітів")
+    if not inc_list:
+        return {}
+
     bal_list = _fmp_get("balance-sheet-statement", symbol, api_key, limit=2)
     cf_list = _fmp_get("cash-flow-statement", symbol, api_key, limit=2)
     km_list = _fmp_get("key-metrics", symbol, api_key, limit=5)
