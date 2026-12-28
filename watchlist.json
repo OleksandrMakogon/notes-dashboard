@@ -4,7 +4,9 @@
   "tickers": [
     "NVDA",
     "NFLX",
-    "GOOGL"
+    "GOOGL",
+    "AVGO",
+    "SNDK"
   ],
   "profiles": {
     "NVDA": {
@@ -101,6 +103,61 @@
       "known_risks": [
         "Сервіси генеративного ШІ можуть відібрати частину рекламного трафіку в класичному пошуку",
         "Капітальні витрати перевищують 30% виручки"
+      ]
+    },
+    "AVGO": {
+      "basket": "виробництво",
+      "manual_exception": true,
+      "business_type": "чипи, продажі партіями",
+      "moat": "олігополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "змішаний",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "чипи",
+        "мережеве обладнання",
+        "корпоративний софт"
+      ],
+      "client_concentration": {
+        "top1_pct": null,
+        "top2_pct": null
+      },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "known_risks": [
+        "П'ять найбільших клієнтів дають близько половини виручки",
+        "Гіперскейлери можуть розробляти власні чипи самостійно"
+      ]
+    },
+    "SNDK": {
+      "basket": "пам'ять, спекуляція",
+      "business_type": "циклічний бізнес",
+      "moat": "олігополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": [
+        "пам'ять"
+      ],
+      "client_concentration": {
+        "top1_pct": null,
+        "top2_pct": null
+      },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Біржове ціноутворення на NAND-пам'ять та сильна залежність від циклів попиту",
+        "Високі капітальні витрати на модернізацію фабрик"
       ]
     }
   }
