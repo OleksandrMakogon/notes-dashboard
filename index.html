@@ -1,91 +1,72 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Stock Matrix</title>
-    <style>
-      :root {
-        color-scheme: dark;
-        font-family: Inter, system-ui, sans-serif;
-        background: #080d17;
-        color: #e8edf7;
-      }
-      body { margin: 0; }
-      header, main { max-width: 1100px; margin: auto; padding: 24px; }
-      header p { color: #91a0b8; }
-      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-      .card {
-        border: 1px solid #263248;
-        border-radius: 14px;
-        padding: 18px;
-        background: #111827;
-      }
-      .score { font-size: 42px; font-weight: 800; }
-      .verdict { text-transform: uppercase; letter-spacing: .08em; color: #72d4a7; }
-      .lenses { display: grid; gap: 8px; margin-top: 16px; }
-      .lens { display: grid; grid-template-columns: 110px 1fr 34px; align-items: center; gap: 8px; }
-      .bar { height: 7px; border-radius: 999px; background: #263248; overflow: hidden; }
-      .bar span { display: block; height: 100%; background: #52a7ff; }
-      .error { color: #ff9e9e; }
-    </style>
-  </head>
-  <body>
-    <header>
-      <h1>Stock Matrix</h1>
-      <p id="meta">Loading cards...</p>
-    </header>
-    <main>
-      <section id="cards" class="grid"></section>
-    </main>
-    <script>
-      function formatNumber(value) {
-        if (value == null) return "N/A";
-        return new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 }).format(value);
-      }
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Моя Матриця Вочлиста</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }
+    .header { max-width: 1000px; margin: 0 auto 24px; display: flex; justify-content: space-between; align-items: center; }
+    .grid { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .ticker { font-size: 1.4rem; font-weight: 700; }
+    .verdict { padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; }
+    .BUY { background: #16a34a; color: #fff; }
+    .BUY_WAIT { background: #d97706; color: #fff; }
+    .AVOID { background: #dc2626; color: #fff; }
+    .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; font-size: 0.9rem; }
+    .metric-box { background: #0f172a; padding: 8px 10px; border-radius: 8px; }
+    .label { color: #94a3b8; font-size: 0.78rem; }
+    .pos { color: #4ade80; }
+    .neg { color: #f87171; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2>Матриця вочлиста</h2>
+    <span id="updated" style="color:#94a3b8; font-size:0.9rem;">Завантаження...</span>
+  </div>
+  <div id="grid" class="grid"></div>
 
-      fetch("./data/cards.json")
-        .then((response) => {
-          if (!response.ok) throw new Error(`HTTP ${response.status}`);
-          return response.json();
-        })
-        .then((data) => {
-          document.querySelector("#meta").textContent =
-            `Provider: ${data.provider} | Benchmark: ${data.benchmark}`;
-          const cards = document.querySelector("#cards");
+  <script>
+    function fmtPct(val) {
+      const cls = val >= 0 ? "pos" : "neg";
+      const sign = val >= 0 ? "+" : "";
+      return `<span class="${cls}">${sign}${val}%</span>`;
+    }
 
-          for (const card of data.cards) {
-            const lensItems = Object.entries(card.lenses || {}).map(([name, score]) => `
-              <div class="lens">
-                <span>${name.replace("_", " ")}</span>
-                <div class="bar"><span style="width:${score}%"></span></div>
-                <strong>${score}</strong>
+    fetch("./data/cards.json")
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById("updated").textContent = `Оновлено: ${data.updated_at} (S&P 500 P/E: ${data.benchmark_pe})`;
+        const grid = document.getElementById("grid");
+
+        data.cards.forEach(c => {
+          const vClass = c.verdict.replace(" ", "_");
+          grid.innerHTML += `
+            <div class="card">
+              <div class="top">
+                <div>
+                  <div class="ticker">${c.ticker} <span style="font-size:1rem;font-weight:400;color:#cbd5e1;">$${c.price}</span></div>
+                  <div style="color:#94a3b8;font-size:0.85rem;">${c.name} · Якість: <b>${c.quality_grade}</b> (${c.quality_score}/100)</div>
+                </div>
+                <span class="verdict ${vClass}">${c.verdict}</span>
               </div>
-            `).join("");
-
-            const element = document.createElement("article");
-            element.className = "card";
-            element.innerHTML = `
-              <h2>${card.symbol}</h2>
-              <p>${card.name || ""}</p>
-              <div class="score">${card.quality_score}</div>
-              <div class="verdict">${card.verdict}</div>
-              <p>Price: ${formatNumber(card.price)} | 5Y CAGR: ${formatNumber(card.five_year_cagr)}%</p>
-              <div class="lenses">${lensItems}</div>
-            `;
-            cards.appendChild(element);
-          }
-
-          for (const error of data.errors || []) {
-            const element = document.createElement("article");
-            element.className = "card error";
-            element.textContent = `${error.symbol}: ${error.error}`;
-            cards.appendChild(element);
-          }
-        })
-        .catch((error) => {
-          document.querySelector("#meta").textContent = `Could not load cards: ${error.message}`;
+              <div style="font-size:0.9rem;margin-bottom:8px;">Оцінка ціни: <b>${c.price_label}</b></div>
+              <div class="metrics">
+                <div class="metric-box"><div class="label">1 Тиждень</div>${fmtPct(c.change_1w_pct)}</div>
+                <div class="metric-box"><div class="label">1 Місяць</div>${fmtPct(c.change_1m_pct)}</div>
+                <div class="metric-box"><div class="label">Forward P/E / PEG</div><b>${c.forward_pe ?? "—"}</b> / <b>${c.peg ?? "—"}</b></div>
+                <div class="metric-box"><div class="label">Прогноз CAGR 5р</div><b>${c.cagr_5y_pct}%</b></div>
+              </div>
+            </div>
+          `;
         });
-    </script>
-  </body>
+      })
+      .catch(() => {
+        document.getElementById("updated").textContent = "Спочатку запустіть workflow у вкладці Actions";
+      });
+  </script>
+</body>
 </html>
