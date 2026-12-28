@@ -226,7 +226,7 @@ def _extract_yf_extras(ticker: yf.Ticker, info: dict) -> dict:
     except Exception:
         pass
 
-    quarterly_fcf = []
+    quarterly_fcf = list()
     ttm_fcf = None
     try:
         qcf = ticker.quarterly_cashflow
@@ -248,13 +248,39 @@ def _extract_yf_extras(ticker: yf.Ticker, info: dict) -> dict:
     except Exception:
         pass
 
+    earnings_beats = None
+    earnings_total = 0
+    try:
+        eh = ticker.earnings_history
+        if eh is not None and not eh.empty and "epsActual" in eh.columns and "epsEstimate" in eh.columns:
+            recent = eh.dropna(subset=["epsActual", "epsEstimate"]).tail(4)
+            earnings_total = len(recent)
+            if earnings_total > 0:
+                earnings_beats = int((recent["epsActual"] >= recent["epsEstimate"]).sum())
+    except Exception:
+        pass
+
+    insider_buys = 0
+    insider_sales = 0
+    try:
+        it = ticker.insider_transactions
+        if it is not None and not it.empty and "Text" in it.columns:
+            for txt in it["Text"].dropna().astype(str).tolist()[:30]:
+                low = txt.lower()
+                if "purchase" in low or "buy" in low:
+                    insider_buys += 1
+                elif "sale" in low or "sold" in low:
+                    insider_sales += 1
+    except Exception:
+        pass
+
     return {
-        "ttm_fcf": ttm_fcf,
-        "ttm_eps_g": ttm_eps_g,
         "rev_growth": rev_g,
         "eps_growth": eps_y1,
         "eps_growth_y2": eps_y2,
         "quarterly_fcf": quarterly_fcf,
+        "ttm_fcf": ttm_fcf,
+        "ttm_eps_g": ttm_eps_g,
         "earnings_beats": earnings_beats,
         "earnings_total": earnings_total,
         "insider_summary": {"buys": insider_buys, "sales": insider_sales},
