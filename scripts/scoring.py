@@ -1,112 +1,82 @@
-from math import isfinite
+def score_company(raw: dict, market_pe: float) -> dict:
+    # 1. Якість бізнесу (0 - 100 балів)
+    quality = 0
+    rev_g = raw["rev_growth"] or 0
+    op_m = raw["op_margin"] or 0
+    gross_m = raw["gross_margin"] or 0
+    roe = raw["roe"] or 0
 
+    quality += 25 if rev_g >= 0.20 else (18 if rev_g >= 0.10 else (10 if rev_g > 0 else 0))
+    quality += 20 if op_m >= 0.25 else (14 if op_m >= 0.15 else (7 if op_m > 0 else 0))
+    quality += 15 if gross_m >= 0.60 else (10 if gross_m >= 0.40 else 5)
+    quality += 20 if roe >= 0.20 else (12 if roe >= 0.10 else 5)
+    quality += 20 if raw["total_cash"] >= raw["total_debt"] else 10
 
-def _score_range(value, low, high):
-    if value is None:
-        return 50
-    try:
-        number = float(value)
-    except (TypeError, ValueError):
-        return 50
-    if not isfinite(number):
-        return 50
-    if low == high:
-        return 100 if number >= high else 0
-    score = (number - low) / (high - low) * 100
-    return max(0, min(100, round(score)))
+    grade = "A" if quality >= 80 else ("B" if quality >= 70 else ("C" if quality >= 55 else "D"))
 
+    # 2. Оцінка ціни (лінзи)
+    lens_score = 0
+    f_pe = raw["forward_pe"]
+    if f_pe:
+        if f_pe < market_pe * 0.85:
+            lens_score += 2
+        elif f_pe <= market_pe * 1.15:
+            lens_score += 1
+        elif f_pe > market_pe * 1.5:
+            lens_score -= 1
 
-def _five_year_cagr_score(cagr):
-    if cagr is None:
-        return 50
-    return _score_range(cagr * 100, 0, 25)
+    peg = raw["peg"]
+    if peg:
+        if peg < 1.0:
+            lens_score += 2
+        elif peg <= 1.5:
+            lens_score += 1
+        elif peg > 2.2:
+            lens_score -= 1
 
+    adj_fcf = raw["fcf"] - raw["sbc"]
+    fcf_yield = (adj_fcf / raw["market_cap"]) * 100
+    if fcf_yield >= 4.0:
+        lens_score += 1
+    elif fcf_yield < 1.0:
+        lens_score -= 1
 
-def score_stock(stock: dict) -> dict:
-    lenses = {
-        "growth": round(
-            (
-                _score_range(stock.get("revenue_growth"), 0, 0.25)
-                + _score_range(stock.get("earnings_growth"), 0, 0.25)
-                + _five_year_cagr_score(stock.get("five_year_cagr"))
-            )
-            / 3
-        ),
-        "profitability": round(
-            (
-                _score_range(stock.get("profit_margins"), 0.05, 0.30)
-                + _score_range(stock.get("operating_margins"), 0.05, 0.30)
-                + _score_range(stock.get("return_on_equity"), 0.10, 0.30)
-            )
-            / 3
-        ),
-        "valuation": round(
-            (
-                _score_range(
-                    -float(stock["pe_ratio"])
-                    if stock.get("pe_ratio") is not None
-                    else None,
-                    -40,
-                    -10,
-                )
-                + _score_range(
-                    -float(stock["forward_pe"])
-                    if stock.get("forward_pe") is not None
-                    else None,
-                    -40,
-                    -10,
-                )
-                + _score_range(
-                    -float(stock["peg_ratio"])
-                    if stock.get("peg_ratio") is not None
-                    else None,
-                    -3,
-                    -0.5,
-                )
-            )
-            / 3
-        ),
-        "balance_sheet": round(
-            (
-                _score_range(
-                    -float(stock["debt_to_equity"])
-                    if stock.get("debt_to_equity") is not None
-                    else None,
-                    -150,
-                    -20,
-                )
-                + _score_range(stock.get("free_cash_flow"), 0, 10_000_000_000)
-            )
-            / 2
-        ),
-        "risk": round(
-            (
-                100 - _score_range(abs(stock["beta"] or 1), 0.5, 2)
-                if stock.get("beta") is not None
-                else 50
-            )
-        ),
-    }
-
-    quality_score = round(
-        lenses["growth"] * 0.25
-        + lenses["profitability"] * 0.25
-        + lenses["valuation"] * 0.20
-        + lenses["balance_sheet"] * 0.20
-        + lenses["risk"] * 0.10
-    )
-
-    if quality_score >= 75:
-        verdict = "Strong"
-    elif quality_score >= 55:
-        verdict = "Watch"
+    if lens_score >= 3:
+        price_label = "Дешево"
+    elif lens_score >= 1:
+        price_label = "Справедлива"
     else:
-        verdict = "Weak"
+        price_label = "Дорого, але росте" if rev_g >= 0.15 else "Дорого без росту"
 
-    result = dict(stock)
-    result["lenses"] = lenses
-    result["quality_score"] = quality_score
-    result["verdict"] = verdict
-    if result.get("five_year_cagr") is not None:
-        result["five_year_cagr"] = round(result["five_year_cagr"] * 100, 2)
-    return result
+    # 3. Арифметика х2 (CAGR на 5 років)
+    conservative_g = min(max(raw["eps_growth"], 0.05), 0.25)
+    base_pe = f_pe or raw["trailing_pe"] or 25.0
+    target_pe = min(base_pe, 28.0)
+    cagr_5y = ((1 + conservative_g) * ((target_pe / base_pe) ** (1 / 5)) - 1) * 100
+
+    # 4. Вердикт
+    if grade in ("A", "B") and lens_score >= 1 and cagr_5y >= 12:
+        verdict = "BUY"
+    elif grade in ("A", "B"):
+        verdict = "BUY WAIT"
+    elif grade == "C" and lens_score >= 3:
+        verdict = "BUY"
+    else:
+        verdict = "AVOID"
+
+    return {
+        "ticker": raw["ticker"],
+        "name": raw["name"],
+        "sector": raw["sector"],
+        "price": raw["price"],
+        "change_1w_pct": raw["change_1w_pct"],
+        "change_1m_pct": raw["change_1m_pct"],
+        "quality_score": quality,
+        "quality_grade": grade,
+        "price_label": price_label,
+        "forward_pe": raw["forward_pe"],
+        "peg": raw["peg"],
+        "fcf_yield_pct": round(fcf_yield, 2),
+        "cagr_5y_pct": round(cagr_5y, 1),
+        "verdict": verdict,
+    }
