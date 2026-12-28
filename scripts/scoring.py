@@ -259,36 +259,36 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     else:
         grade = scale_grade
 
-        def apply_cap(max_g: str, reason: str):
-            nonlocal grade
-            if _grade_rank(grade) > _grade_rank(max_g):
-                grade = max_g
-                ceilings.append(f"Стеля {max_g}: {reason}")
+    def apply_cap(max_g: str, reason: str):
+        nonlocal grade
+        if _grade_rank(grade) > _grade_rank(max_g):
+            grade = max_g
+            ceilings.append(f"Стеля {max_g}: {reason}")
 
-if unclassified:
-            apply_cap("C", "немає класифікації (ні типу бізнесу, ні моату)")
-        if not reviewed or moat_by_ai:
-            apply_cap("B", "не переглянута вручну або моат від ШІ")
-        if nis:
-            if prof_streak < 2:
-                apply_cap("C", "прибуткова менше 2 років")
-            elif prof_streak < 5:
-                apply_cap("B", "прибуткова менше 5 років")
-        if moat_name not in ("монополія", "олігополія", "мережевий ефект"):
-            apply_cap("B", "рівень A вимагає монополію, олігополію або мережевий ефект")
-        if critical_flags:
-            apply_cap("C", "наявний критичний прапорець якості")
-        if nd_ebitda is not None:
-            if nd_ebitda > 5.0 and ((fcf is not None and fcf <= 0) or capex_in_debt):
-                apply_cap("D", "борг > 5x EBITDA при від'ємному FCF або capex у борг")
-            elif nd_ebitda > 3.0 and capex_in_debt:
-                apply_cap("C", "борг > 3x EBITDA з capex не зі своїх грошей")
-        if ext_capex_cap_b:
-            apply_cap("B", "зовнішнє фінансування capex лягає на баланс")
-        if profile.get("lowered_guidance"):
-            apply_cap("B", "знижений guidance")
-        if rev_g is not None and eps_g is not None and (rev_g < 0.10 or eps_g < 0.14):
-            apply_cap("B", "ріст нижче планки для A (виручка >= 10%, EPS >= 14%)")
+    if unclassified:
+        apply_cap("C", "немає класифікації (ні типу бізнесу, ні моату)")
+    if not reviewed or moat_by_ai:
+        apply_cap("B", "не переглянута вручну або моат від ШІ")
+    if nis:
+        if prof_streak < 2:
+            apply_cap("C", "прибуткова менше 2 років")
+        elif prof_streak < 5:
+            apply_cap("B", "прибуткова менше 5 років")
+    if moat_name not in ("монополія", "олігополія", "мережевий ефект"):
+        apply_cap("B", "рівень A вимагає монополію, олігополію або мережевий ефект")
+    if critical_flags:
+        apply_cap("C", "наявний критичний прапорець якості")
+    if nd_ebitda is not None:
+        if nd_ebitda > 5.0 and ((fcf is not None and fcf <= 0) or capex_in_debt):
+            apply_cap("D", "борг > 5x EBITDA при від'ємному FCF або capex у борг")
+        elif nd_ebitda > 3.0 and capex_in_debt:
+            apply_cap("C", "борг > 3x EBITDA з capex не зі своїх грошей")
+    if ext_capex_cap_b:
+        apply_cap("B", "зовнішнє фінансування capex лягає на баланс")
+    if profile.get("lowered_guidance"):
+        apply_cap("B", "знижений guidance")
+    if rev_g is not None and eps_g is not None and (rev_g < 0.10 or eps_g < 0.14):
+         apply_cap("B", "ріст нижче планки для A (виручка >= 10%, EPS >= 14%)")
 
     completeness_pct = round(max(0.0, (10 - len(set(missing_fields))) / 10.0 * 100))
 
