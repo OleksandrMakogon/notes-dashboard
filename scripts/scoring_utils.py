@@ -21,12 +21,12 @@ def build_decay_rates(
     if step2 is not None:
         r2 = min(max(step2, -0.20), 1.0)
         rates.append(r2)
-        prev = r2
+        prev = min(r2, 0.25)
     else:
-        prev = r1
+        prev = min(r1, 0.25)
 
     while len(rates) < 5:
-        nxt = max(floor, prev * decay) if prev > floor else prev
+        nxt = min(0.25, max(floor, prev * decay)) if prev > floor else prev
         rates.append(nxt)
         prev = nxt
     return rates
