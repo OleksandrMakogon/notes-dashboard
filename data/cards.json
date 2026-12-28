@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 13:14 UTC",
+  "updated_at": "2026-12-28 13:23 UTC",
   "provider": "fmp",
   "benchmark_pe": 22.46,
   "cards": [
@@ -20,11 +20,11 @@
       "target_buy_price": null,
       "change_1w_pct": 2.95,
       "change_1m_pct": -8.57,
-      "verdict": "STRONG BUY",
-      "numbers_verdict": "STRONG BUY",
-      "verdict_note": null,
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
+      "verdict_note": "песимістичний сценарій дає -3.2% на рік, тому BUY, а не STRONG BUY",
       "gate0_note": null,
-      "position_advice": "5% – 15% (до 15% при STRONG BUY)",
+      "position_advice": "5% – 10%",
       "completeness_pct": 100,
       "ntm_pe_days": 1,
       "insider_summary": {
@@ -32,10 +32,12 @@
         "sales": 9
       },
       "quality": {
-        "score": 93.0,
+        "score": 89.0,
         "scale_grade": "A",
-        "grade": "A",
-        "ceilings": [],
+        "grade": "B",
+        "ceilings": [
+          "Стеля B: рівень обмежено через ризик, позначений вручну"
+        ],
         "missing_fields": [],
         "breakdown": {
           "Прибутковість (15)": 15.0,
@@ -47,10 +49,13 @@
           "Капітал/SBC (10)": 9.0,
           "Дисципліна (5)": 5.0
         },
-        "red_flags": [],
+        "red_flags": [
+          "SEC, Мін'юст США і рада директорів перевіряють дотримання експортних правил і справу клієнта Megaspeed (-4)"
+        ],
         "known_risks": [
           "Висока концентрація виручки серед 3–4 найбільших гіперскейлерів",
-          "Експортні обмеження США на постачання чипів до Китаю"
+          "Експортні обмеження США на постачання чипів до Китаю",
+          "Можливий пік циклу: ріст EPS за 12 міс. +126%"
         ]
       },
       "valuation": {
@@ -58,32 +63,32 @@
         "basis_note": "",
         "multiplier": 8.52,
         "price_word": "Дешево",
-        "lenses_total": 7,
+        "lenses_total": 6,
         "eps_growth_2y_pct": 86.8,
         "peg": 0.1,
         "adj_fcf_yield_pct": 3.54,
         "lenses": {
           "Проти S&P 500": 1,
           "Проти історії": 1,
-          "PEG": 2,
+          "PEG": 1,
           "FCF Yield після SBC": 1,
           "Ріст проти ринку": 1
         },
         "price_flags": [],
-        "cycle_warning": null
+        "cycle_warning": "Можливий пік циклу: ріст EPS за 12 міс. +126%"
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": 9.7,
-          "years_to_2x": 7.5,
+          "cagr_pct": -3.2,
+          "years_to_2x": null,
           "exit_pe": 7.2,
-          "target_price_5y": 225.31,
+          "target_price_5y": 120.56,
           "rates_pct": [
-            16.3,
-            14.7,
-            13.2,
-            11.9,
-            10.7
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
           ]
         },
         "base": {
@@ -116,9 +121,9 @@
         "raw_y1_pct": 102.4
       },
       "headlines": [
+        "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
         "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-        "Premarket movers:  Nvidia, Micron fall; USA Rare Earth jumps",
-        "Cisco Stock Rose 42%. Is It Dearer Than Nvidia?"
+        "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?"
       ]
     }
   ]
