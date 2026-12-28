@@ -16,11 +16,12 @@ def build_decay_rates(
     decay: float = 0.90,
     floor: float = 0.04,
 ) -> list[float]:
-    r1 = min(max(step1, -0.20), 0.50)
+    r1 = min(max(step1, -0.20), 0.35)
     rates = list((r1,))
-    prev = r1
+    prev = min(r1, 0.25)
+
     while len(rates) < 5:
-        nxt = max(floor, prev * decay) if prev > floor else prev
+        nxt = min(0.25, max(floor, prev * decay)) if prev > floor else prev
         rates.append(nxt)
         prev = nxt
     return rates
