@@ -269,7 +269,7 @@
               </div>
               <div style="font-size:0.82rem;color:#cbd5e1;margin-bottom:8px;">
                 Basis: <b>${c.valuation.basis ?? '—'} (${c.valuation.multiplier ?? '—'}x)</b> ·
-                EPS Growth (2y): <b>${c.valuation.eps_growth_2y_pct !== null && c.valuation.eps_growth_2y_pct !== undefined ? '+' + c.valuation.eps_growth_2y_pct + '%' : '—'}</b> ·
+                EPS Growth (2y): <b>${c.valuation.eps_growth_2y_pct !== null && c.valuation.eps_growth_2y_pct !== undefined ? (c.valuation.eps_growth_2y_pct > 0 ? '+' : '') + c.valuation.eps_growth_2y_pct + '%' : '—'}</b> ·
                 PEG: <b>${c.valuation.peg ?? '—'}</b> ·
                 FCF Yield: <b>${c.valuation.adj_fcf_yield_pct}%</b>
               </div>
