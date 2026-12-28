@@ -1,47 +1,44 @@
-import importlib
 import json
-from pathlib import Path
+import os
+import time
+from datetime import datetime, timezone
 
+from providers import fmp, yahoo
+from scoring import score_company
 
-ROOT = Path(__file__).resolve().parent.parent
-
-
-def load_watchlist():
-    with (ROOT / "watchlist.json").open("r", encoding="utf-8") as handle:
-        return json.load(handle)
+PROVIDERS = {
+    "yahoo": yahoo,
+    "fmp": fmp,
+}
 
 
 def main():
-    watchlist = load_watchlist()
-    provider_name = watchlist.get("provider", "yahoo")
-    provider = importlib.import_module(f"providers.{provider_name}")
+    with open("watchlist.json", "r", encoding="utf-8") as f:
+        config = json.load(f)
 
-    from scoring import score_stock
+    provider_name = config.get("provider", "yahoo")
+    provider = PROVIDERS[provider_name]
+    market_pe = provider.get_market_pe(config.get("benchmark", "SPY"))
 
     cards = []
-    errors = []
-    for symbol in watchlist.get("tickers", []):
+    for symbol in config["tickers"]:
         try:
-            cards.append(score_stock(provider.fetch_ticker(symbol)))
-        except Exception as exc:
-            errors.append({"symbol": symbol, "error": str(exc)})
+            raw = provider.fetch_stock_data(symbol)
+            cards.append(score_company(raw, market_pe))
+            time.sleep(2)
+        except Exception as e:
+            print(f"Помилка обробки {symbol}: {e}")
 
+    os.makedirs("data", exist_ok=True)
     output = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "provider": provider_name,
-        "benchmark": watchlist.get("benchmark", "SPY"),
+        "benchmark_pe": round(market_pe, 2),
         "cards": cards,
-        "errors": errors,
     }
-    data_dir = ROOT / "data"
-    data_dir.mkdir(parents=True, exist_ok=True)
-    with (data_dir / "cards.json").open("w", encoding="utf-8") as handle:
-        json.dump(output, handle, indent=2, ensure_ascii=False)
-        handle.write("\n")
 
-    print(
-        f"Built {len(cards)} card(s); "
-        f"{len(errors)} error(s); provider={provider_name}"
-    )
+    with open("data/cards.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":
