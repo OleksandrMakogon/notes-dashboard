@@ -1,0 +1,7 @@
+{
+  "provider": "yahoo",
+  "benchmark": "SPY",
+  "tickers": [
+    "NVDA"
+  ]
+}
