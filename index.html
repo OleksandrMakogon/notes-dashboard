@@ -67,7 +67,7 @@
   </div>
 
   <script>
-    let allCards = [];
+    let allCards = new Array();
 
     function fmtPct(v) {
       if (v === null || v === undefined) return "—";
@@ -92,31 +92,31 @@
 
       filtered.forEach(c => {
         const vClass = c.verdict.replace(/ /g, "_");
-        const tagsHtml = [
-          `<span class="tag">Кошик: ${c.basket}</span>`,
-          ...(c.indexes || []).map(i => `<span class="tag">${i}</span>`),
-          ...(c.subsectors || []).map(s => `<span class="tag">#${s}</span>`)
-        ].join("");
+        const tagsHtml = new Array(`<span class="tag">Кошик: ${c.basket}</span>`)
+          .concat(
+            (c.indexes || new Array()).map(i => `<span class="tag">${i}</span>`),
+            (c.subsectors || new Array()).map(s => `<span class="tag">#${s}</span>`)
+          ).join("");
 
-        const qPills = Object.entries(c.quality.breakdown)
+        const qPills = Object.entries(c.quality.breakdown || {})
           .map(([k, v]) => `<span class="pill">${k}: <b>${v}</b></span>`).join("");
 
-        const ceilingsHtml = (c.quality.ceilings || [])
+        const ceilingsHtml = (c.quality.ceilings || new Array())
           .map(x => `<div class="alert-warn">🔒 ${x}</div>`).join("");
 
-        const flagsHtml = [
-          ...(c.quality.red_flags || []).map(f => `<div class="alert-red">🚩 ${f}</div>`),
-          ...(c.valuation.price_flags || []).map(f => `<div class="alert-warn">💲 ${f}</div>`),
-          c.valuation.cycle_warning ? `<div class="alert-info">🔄 ${c.valuation.cycle_warning}</div>` : ""
-        ].join("");
+        const flagsHtml = new Array().concat(
+          (c.quality.red_flags || new Array()).map(f => `<div class="alert-red">🚩 ${f}</div>`),
+          (c.valuation.price_flags || new Array()).map(f => `<div class="alert-warn">💲 ${f}</div>`),
+          c.valuation.cycle_warning ? new Array(`<div class="alert-info">🔄 ${c.valuation.cycle_warning}</div>`) : new Array()
+        ).join("");
 
         const lPills = Object.entries(c.valuation.lenses || {})
           .map(([k, v]) => `<span class="pill">${k}: ${fmtLens(v)}</span>`).join("");
 
-        const risksList = [
-          ...(c.quality.known_risks || []),
-          ...(c.quality.missing_fields || []).map(m => `Прогалина даних: ${m}`)
-        ];
+        const risksList = new Array().concat(
+          c.quality.known_risks || new Array(),
+          (c.quality.missing_fields || new Array()).map(m => `Прогалина даних: ${m}`)
+        );
         const risksHtml = risksList.length
           ? `<ul class="list">${risksList.map(r => `<li>${r}</li>`).join("")}</ul>`
           : `<div style="font-size:0.82rem;color:#64748b;">Додаткових ризиків не зафіксовано</div>`;
@@ -214,7 +214,7 @@
       .then(r => r.json())
       .then(data => {
         document.getElementById("updated").textContent = `Оновлено: ${data.updated_at} | S&P 500 P/E: ${data.benchmark_pe}`;
-        allCards = data.cards || [];
+        allCards = data.cards || new Array();
         renderCards();
       })
       .catch(() => {
