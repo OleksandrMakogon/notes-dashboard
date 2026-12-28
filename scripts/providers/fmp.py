@@ -363,6 +363,20 @@ def fetch_stock_data(symbol: str) -> dict:
         else []
     )
 
+    roic_val = fmp_data.get("roic")
+    if roic_val is None:
+        try:
+            bal_yf = ticker.balance_sheet
+            if inc_yf is not None and not inc_yf.empty and bal_yf is not None and not bal_yf.empty:
+                op_inc = float(inc_yf.loc["Operating Income"].dropna().iloc[0])
+                eq = float(bal_yf.loc["Stockholders Equity"].dropna().iloc[0])
+                td = float(info.get("totalDebt") or 0.0)
+                tc = float(info.get("totalCash") or 0.0)
+                if (eq + td - tc) > 0 and op_inc > 0:
+                    roic_val = round((op_inc * 0.79) / (eq + td - tc), 4)
+        except Exception:
+            pass
+
     return {
         "ticker": symbol,
         "name": info.get("shortName", symbol),
@@ -388,7 +402,7 @@ def fetch_stock_data(symbol: str) -> dict:
         "net_margin": fmp_data.get("net_margin") if fmp_data.get("net_margin") is not None else info.get("profitMargins"),
         "op_margin": fmp_data.get("op_margin") if fmp_data.get("op_margin") is not None else info.get("operatingMargins"),
         "eff_tax_rate": fmp_data.get("eff_tax_rate"),
-        "roic": fmp_data.get("roic"),
+        "roic": roic_val,
         "ocf": fmp_data.get("ocf") if fmp_data.get("ocf") is not None else info.get("operatingCashflow"),
         "capex": fmp_data.get("capex") or 0.0,
         "quarterly_fcf": extras["quarterly_fcf"],
