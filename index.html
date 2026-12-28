@@ -5,31 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Матриця Вочлиста</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #f1f5f9; margin: 0; padding: 24px; }
-    .container { max-width: 1120px; margin: 0 auto; }
-    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border-bottom: 1px solid #1e293b; padding-bottom: 16px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 20px; }
-    .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 16px; }
-    .card-top { display: flex; justify-content: space-between; align-items: flex-start; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #f1f5f9; margin: 0; padding: 20px; }
+    .container { max-width: 1180px; margin: 0 auto; }
+    .header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; border-bottom: 1px solid #1e293b; padding-bottom: 16px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    input, select { background: #1e293b; border: 1px solid #334155; color: #f8fafc; padding: 8px 12px; border-radius: 8px; font-size: 0.9rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(490px, 1fr)); gap: 20px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
     .ticker { font-size: 1.6rem; font-weight: 800; }
-    .verdict { padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.5px; }
+    .verdict { padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; display: inline-block; }
     .STRONG_BUY { background: #15803d; color: #fff; }
     .BUY { background: #16a34a; color: #fff; }
     .BUY_WAIT { background: #d97706; color: #fff; }
     .AVOID { background: #dc2626; color: #fff; }
-    .section { background: #0f172a; border-radius: 10px; padding: 14px; }
-    .sec-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.6px; color: #94a3b8; margin-bottom: 10px; font-weight: 700; display: flex; justify-content: space-between; }
+    .СПЕКУЛЯЦІЯ { background: #7c3aed; color: #fff; }
+    .БРАКУЄ_ДАНИХ, .НЕ_МІЙ_СЕКТОР { background: #475569; color: #fff; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+    .tag { background: #0f172a; border: 1px solid #334155; color: #94a3b8; padding: 2px 7px; border-radius: 5px; font-size: 0.75rem; }
+    .section { background: #0f172a; border-radius: 10px; padding: 12px 14px; }
+    .sec-title { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; color: #94a3b8; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; }
     .pill-grid { display: flex; flex-wrap: wrap; gap: 6px; }
     .pill { background: #1e293b; border: 1px solid #334155; padding: 4px 8px; border-radius: 6px; font-size: 0.8rem; }
     .pos { color: #4ade80; font-weight: 700; }
     .neg { color: #f87171; font-weight: 700; }
     .neu { color: #cbd5e1; font-weight: 700; }
-    .flag { background: rgba(220, 38, 38, 0.15); border: 1px solid #dc2626; color: #fca5a5; padding: 6px 10px; border-radius: 6px; font-size: 0.82rem; margin-top: 8px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left; }
-    th, td { padding: 6px 4px; border-bottom: 1px solid #1e293b; }
+    .alert-red { background: rgba(220, 38, 38, 0.15); border: 1px solid #dc2626; color: #fca5a5; padding: 6px 10px; border-radius: 6px; font-size: 0.82rem; margin-top: 6px; }
+    .alert-warn { background: rgba(217, 119, 6, 0.15); border: 1px solid #d97706; color: #fcd34d; padding: 6px 10px; border-radius: 6px; font-size: 0.82rem; margin-top: 6px; }
+    .alert-info { background: rgba(56, 189, 248, 0.1); border: 1px solid #0284c7; color: #bae6fd; padding: 6px 10px; border-radius: 6px; font-size: 0.82rem; margin-top: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; }
+    th, td { padding: 5px 4px; border-bottom: 1px solid #1e293b; }
     th { color: #94a3b8; font-weight: 600; }
-    ul.news { margin: 0; padding-left: 18px; font-size: 0.85rem; color: #cbd5e1; }
-    ul.news li { margin-bottom: 6px; }
+    ul.list { margin: 0; padding-left: 18px; font-size: 0.83rem; color: #cbd5e1; }
+    ul.list li { margin-bottom: 4px; }
   </style>
 </head>
 <body>
@@ -37,15 +45,32 @@
     <div class="header">
       <div>
         <h2 style="margin:0;">Матриця аналізу компаній</h2>
-        <div style="color:#94a3b8;font-size:0.85rem;margin-top:4px;">Якість (A–E) · 5 лінз ціни · Арифметика х2</div>
+        <div style="color:#94a3b8;font-size:0.85rem;margin-top:4px;">Ворота 0 (Кошик) · Ворота 1 (Якість A–E) · Ворота 2 (5 лінз) · Арифметика х2</div>
       </div>
       <span id="updated" style="color:#94a3b8;font-size:0.85rem;">Завантаження...</span>
     </div>
+
+    <div class="controls">
+      <input id="search" type="text" placeholder="Пошук за тікером або назвою..." oninput="renderCards()" />
+      <select id="verdictFilter" onchange="renderCards()">
+        <option value="ALL">Усі вердикти</option>
+        <option value="STRONG BUY">STRONG BUY</option>
+        <option value="BUY">BUY</option>
+        <option value="BUY WAIT">BUY WAIT</option>
+        <option value="СПЕКУЛЯЦІЯ">СПЕКУЛЯЦІЯ</option>
+        <option value="AVOID">AVOID</option>
+        <option value="НЕ МІЙ СЕКТОР">НЕ МІЙ СЕКТОР</option>
+      </select>
+    </div>
+
     <div id="grid" class="grid"></div>
   </div>
 
   <script>
+    let allCards = [];
+
     function fmtPct(v) {
+      if (v === null || v === undefined) return "—";
       return `<span class="${v >= 0 ? 'pos' : 'neg'}">${v >= 0 ? '+' : ''}${v}%</span>`;
     }
     function fmtLens(v) {
@@ -53,95 +78,121 @@
       return `<span class="${cls}">${v > 0 ? '+' : ''}${v}</span>`;
     }
 
-    fetch("./data/cards.json")
-      .then(r => r.json())
-      .then(data => {
-        document.getElementById("updated").textContent = `Оновлено: ${data.updated_at} | S&P 500 P/E: ${data.benchmark_pe}`;
-        const grid = document.getElementById("grid");
+    function renderCards() {
+      const q = document.getElementById("search").value.toLowerCase();
+      const vf = document.getElementById("verdictFilter").value;
+      const grid = document.getElementById("grid");
+      grid.innerHTML = "";
 
-        data.cards.forEach(c => {
-          const vClass = c.verdict.replace(" ", "_");
-          const targetHtml = c.target_buy_price
-            ? `<div style="font-size:0.8rem;color:#fbbf24;margin-top:4px;text-align:right;">Ціль входу: <b>$${c.target_buy_price}</b></div>`
-            : "";
+      const filtered = allCards.filter(c => {
+        const matchText = c.ticker.toLowerCase().includes(q) || c.name.toLowerCase().includes(q);
+        const matchVerdict = vf === "ALL" || c.verdict === vf;
+        return matchText && matchVerdict;
+      });
 
-          const qPills = Object.entries(c.quality.breakdown)
-            .map(([k, v]) => `<span class="pill">${k}: <b>${v}</b></span>`).join("");
+      filtered.forEach(c => {
+        const vClass = c.verdict.replace(/ /g, "_");
+        const tagsHtml = [
+          `<span class="tag">Кошик: ${c.basket}</span>`,
+          ...(c.indexes || []).map(i => `<span class="tag">${i}</span>`),
+          ...(c.subsectors || []).map(s => `<span class="tag">#${s}</span>`)
+        ].join("");
 
-          const flagsHtml = c.quality.red_flags
-            .map(f => `<div class="flag">⚠️ ${f}</div>`).join("");
+        const qPills = Object.entries(c.quality.breakdown)
+          .map(([k, v]) => `<span class="pill">${k}: <b>${v}</b></span>`).join("");
 
-          const lPills = Object.entries(c.valuation.lenses)
-            .map(([k, v]) => `<span class="pill">${k}: ${fmtLens(v)}</span>`).join("");
+        const ceilingsHtml = (c.quality.ceilings || [])
+          .map(x => `<div class="alert-warn">🔒 ${x}</div>`).join("");
 
-          const newsHtml = (c.headlines && c.headlines.length)
-            ? `<ul class="news">${c.headlines.map(h => `<li>${h}</li>`).join("")}</ul>`
-            : `<div style="font-size:0.85rem;color:#64748b;">Свіжих заголовків не знайдено</div>`;
+        const flagsHtml = [
+          ...(c.quality.red_flags || []).map(f => `<div class="alert-red">🚩 ${f}</div>`),
+          ...(c.valuation.price_flags || []).map(f => `<div class="alert-warn">💲 ${f}</div>`),
+          c.valuation.cycle_warning ? `<div class="alert-info">🔄 ${c.valuation.cycle_warning}</div>` : ""
+        ].join("");
 
-          grid.innerHTML += `
-            <div class="card">
-              <div class="card-top">
-                <div>
-                  <div class="ticker">${c.ticker} <span style="font-size:1.1rem;font-weight:500;color:#cbd5e1;">$${c.price}</span></div>
-                  <div style="color:#94a3b8;font-size:0.85rem;">${c.name} · ${c.sector}</div>
-                  <div style="font-size:0.85rem;margin-top:4px;">1T: ${fmtPct(c.change_1w_pct)} &nbsp;|&nbsp; 1M: ${fmtPct(c.change_1m_pct)}</div>
-                </div>
-                <div>
-                  <span class="verdict ${vClass}">${c.verdict}</span>
-                  ${targetHtml}
-                </div>
+        const lPills = Object.entries(c.valuation.lenses || {})
+          .map(([k, v]) => `<span class="pill">${k}: ${fmtLens(v)}</span>`).join("");
+
+        const risksList = [
+          ...(c.quality.known_risks || []),
+          ...(c.quality.missing_fields || []).map(m => `Прогалина даних: ${m}`)
+        ];
+        const risksHtml = risksList.length
+          ? `<ul class="list">${risksList.map(r => `<li>${r}</li>`).join("")}</ul>`
+          : `<div style="font-size:0.82rem;color:#64748b;">Додаткових ризиків не зафіксовано</div>`;
+
+        const newsHtml = (c.headlines && c.headlines.length)
+          ? `<ul class="list">${c.headlines.map(h => `<li>${h}</li>`).join("")}</ul>`
+          : `<div style="font-size:0.82rem;color:#64748b;">Свіжих новин не знайдено</div>`;
+
+        const capNote = c.scenarios.y1_capped_100
+          ? `<div style="font-size:0.78rem;color:#94a3b8;margin-top:6px;">* Ріст 1-го року обмежено до 100% (прогноз: ${c.scenarios.raw_y1_pct}%)</div>`
+          : "";
+
+        grid.innerHTML += `
+          <div class="card">
+            <div class="card-top">
+              <div>
+                <div class="ticker">${c.ticker} <span style="font-size:1.1rem;font-weight:500;color:#cbd5e1;">$${c.price}</span></div>
+                <div style="color:#94a3b8;font-size:0.85rem;">${c.name} · ${c.sector}</div>
+                <div style="font-size:0.84rem;margin-top:4px;">1T: ${fmtPct(c.change_1w_pct)} &nbsp;|&nbsp; 1M: ${fmtPct(c.change_1m_pct)}</div>
+                <div class="tags">${tagsHtml}</div>
               </div>
-
-              <!-- 1. ЯКІСТЬ БІЗНЕСУ -->
-              <div class="section">
-                <div class="sec-title">
-                  <span>1. Якість бізнесу</span>
-                  <span style="color:#f8fafc;">Рівень <b>${c.quality.grade}</b> (${c.quality.score}/100)</span>
-                </div>
-                <div class="pill-grid">${qPills}</div>
-                ${flagsHtml}
-              </div>
-
-              <!-- 2. ОЦІНКА ЦІНИ (5 ЛІНЗ) -->
-              <div class="section">
-                <div class="sec-title">
-                  <span>2. Оцінка ціни (5 лінз: ${c.valuation.lenses_total > 0 ? '+' : ''}${c.valuation.lenses_total})</span>
-                  <span style="color:#f8fafc;">${c.valuation.price_word}</span>
-                </div>
-                <div style="font-size:0.83rem;color:#cbd5e1;margin-bottom:8px;">
-                  Fwd P/E: <b>${c.valuation.forward_pe ?? '—'}</b> (3Y мед.: ${c.valuation.hist_pe_median ?? '—'}) ·
-                  PEG: <b>${c.valuation.peg ?? '—'}</b> ·
-                  Adj. FCF Yield: <b>${c.valuation.adj_fcf_yield_pct}%</b>
-                </div>
-                <div class="pill-grid">${lPills}</div>
-              </div>
-
-              <!-- 3. АРИФМЕТИКА Х2 -->
-              <div class="section">
-                <div class="sec-title">
-                  <span>3. Арифметика х2 (прогноз на 5 років)</span>
-                </div>
-                <table>
-                  <thead>
-                    <tr><th>Сценарій</th><th>Вихідний P/E</th><th>CAGR / рік</th><th>Років до x2</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>Песимістичний</td><td>${c.scenarios.bear.exit_pe}x</td><td>${fmtPct(c.scenarios.bear.cagr_pct)}</td><td>${c.scenarios.bear.years_to_2x ? c.scenarios.bear.years_to_2x + ' р.' : '—'}</td></tr>
-                    <tr><td><b>Базовий</b></td><td><b>${c.scenarios.base.exit_pe}x</b></td><td>${fmtPct(c.scenarios.base.cagr_pct)}</td><td><b>${c.scenarios.base.years_to_2x ? c.scenarios.base.years_to_2x + ' р.' : '—'}</b></td></tr>
-                    <tr><td>Оптимістичний</td><td>${c.scenarios.bull.exit_pe}x</td><td>${fmtPct(c.scenarios.bull.cagr_pct)}</td><td>${c.scenarios.bull.years_to_2x ? c.scenarios.bull.years_to_2x + ' р.' : '—'}</td></tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <!-- 4. ОСТАННІ ПОДІЇ -->
-              <div class="section">
-                <div class="sec-title"><span>Останні новини по компанії</span></div>
-                ${newsHtml}
+              <div style="text-align:right;min-width:145px;">
+                <span class="verdict ${vClass}">${c.verdict}</span>
+                ${c.target_buy_price ? `<div style="font-size:0.8rem;color:#fbbf24;margin-top:4px;">Ціль входу: <b>$${c.target_buy_price}</b></div>` : ""}
+                ${c.gate0_note ? `<div style="font-size:0.78rem;color:#94a3b8;margin-top:3px;">${c.gate0_note}</div>` : ""}
+                <div style="font-size:0.78rem;color:#38bdf8;margin-top:4px;">Частка: <b>${c.position_advice}</b></div>
+                <div style="font-size:0.75rem;color:#94a3b8;">Повнота: ${c.completeness_pct}%</div>
               </div>
             </div>
-          `;
-        });
-      });
-  </script>
-</body>
-</html>
+
+            <div class="section">
+              <div class="sec-title">
+                <span>1. Якість бізнесу</span>
+                <span style="color:#f8fafc;">Рівень <b>${c.quality.grade}</b> (шкала ${c.quality.scale_grade} · ${c.quality.score}/100)</span>
+              </div>
+              <div class="pill-grid">${qPills}</div>
+              ${ceilingsHtml}
+              ${flagsHtml}
+            </div>
+
+            <div class="section">
+              <div class="sec-title">
+                <span>2. Оцінка ціни (лінзи: ${c.valuation.lenses_total > 0 ? '+' : ''}${c.valuation.lenses_total})</span>
+                <span style="color:#f8fafc;">${c.valuation.price_word}</span>
+              </div>
+              <div style="font-size:0.82rem;color:#cbd5e1;margin-bottom:8px;">
+                Базис: <b>${c.valuation.basis ?? '—'} (${c.valuation.multiplier ?? '—'}x)</b> ·
+                PEG: <b>${c.valuation.peg ?? '—'}</b> ·
+                Adj. FCF Yield: <b>${c.valuation.adj_fcf_yield_pct}%</b>
+              </div>
+              <div class="pill-grid">${lPills}</div>
+            </div>
+
+            <div class="section">
+              <div class="sec-title"><span>3. Арифметика х2 (5 років із затуханням)</span></div>
+              <table>
+                <thead><tr><th>Сценарій</th><th>Вихідний P/E</th><th>CAGR / рік</th><th>До x2</th></tr></thead>
+                <tbody>
+Будьте обачні, використовуючи код.
+Песимістичний${c.scenarios.bear.exit_pe}x${fmtPct(c.scenarios.bear.cagr_pct)}${c.scenarios.bear.years_to_2x ? c.scenarios.bear.years_to_2x + ' р.' : '—'}Базовий${c.scenarios.base.exit_pe}x${fmtPct(c.scenarios.base.cagr_pct)}${c.scenarios.base.years_to_2x ? c.scenarios.base.years_to_2x + ' р.' : '—'}Оптимістичний${c.scenarios.bull.exit_pe}x${fmtPct(c.scenarios.bull.cagr_pct)}${c.scenarios.bull.years_to_2x ? c.scenarios.bull.years_to_2x + ' р.' : '—'}${capNote}
+Відомі ризики та прогалини даних
+${risksHtml}
+Останні заголовки
+${newsHtml}
+
+
+`;
+});
+}
+fetch("./data/cards.json")
+.then(r => r.json())
+.then(data => {
+document.getElementById("updated").textContent = Оновлено: ${data.updated_at} | S&P 500 P/E: ${data.benchmark_pe};
+allCards = data.cards || [];
+renderCards();
+})
+.catch(() => {
+document.getElementById("updated").textContent = "Запустіть workflow у вкладці Actions для генерації даних";
+});
