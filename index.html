@@ -16,6 +16,8 @@
     .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
     .card-top > div:first-child { flex: 1; min-width: 220px; }
     .verdict-box { text-align: right; min-width: 145px; }
+    .copy-btn { background: #0f172a; border: 1px solid #334155; color: #cbd5e1; padding: 4px 9px; border-radius: 6px; font-size: 0.74rem; cursor: pointer; margin-top: 6px; transition: 0.15s; }
+    .copy-btn:hover { border-color: #38bdf8; color: #38bdf8; }
     .ticker { font-size: 1.55rem; font-weight: 800; }
     .verdict { padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; display: inline-block; }
     .STRONG_BUY { background: #15803d; color: #fff; }
@@ -86,6 +88,34 @@
   </div>
     <script>
     let allCards = [];
+
+    function copyCardForAi(ticker, btn) {
+      const c = allCards.find(x => x.ticker === ticker);
+      if (!c) return;
+
+      const text = [
+        `Проаналізуй і обґрунтуй картку ${c.ticker} (${c.name}) згідно з методологією з README.md:`,
+        `• Ціна: $${c.price} (1W: ${c.change_1w_pct}%, 1M: ${c.change_1m_pct}%) | Кошик: ${c.basket}`,
+        `• Вердикт: ${c.verdict} | Частка: ${c.position_advice}${c.target_buy_price ? ` | Ціль входу: $${c.target_buy_price}` : ""}`,
+        `• Якість: Рівень ${c.quality.grade} (${c.quality.score}/100) — ${JSON.stringify(c.quality.breakdown)}`,
+        `• Стеля та прапорці: ${[...(c.quality.ceilings || []), ...(c.quality.red_flags || [])].join("; ") || "немає"}`,
+        `• Оцінка: ${c.valuation.price_word} (лінзи: ${c.valuation.lenses_total}) | ${c.valuation.basis}: ${c.valuation.multiplier}x | EPS 2y: ${c.valuation.eps_growth_2y_pct ?? "—"}% | PEG: ${c.valuation.peg ?? "—"} | Adj FCF Yield: ${c.valuation.adj_fcf_yield_pct}%`,
+        `• Сценарії 5р: Bear ${c.scenarios.bear.cagr_pct}% ($${c.scenarios.bear.target_price_5y}), Base ${c.scenarios.base.cagr_pct}% ($${c.scenarios.base.target_price_5y}), Bull ${c.scenarios.bull.cagr_pct}% ($${c.scenarios.bull.target_price_5y})`,
+        `• Повні дані JSON: ${JSON.stringify(c)}`
+      ].join("\n");
+
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = "✓ Скопійовано";
+        btn.style.borderColor = "#22c55e";
+        btn.style.color = "#4ade80";
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.style.borderColor = "";
+          btn.style.color = "";
+        }, 1800);
+      });
+    }
 
     function fmtPct(v) {
       if (v === null || v === undefined) return "—";
@@ -245,6 +275,7 @@
                 ${c.gate0_note ? `<div style="font-size:0.78rem;color:#94a3b8;margin-top:3px;">${c.gate0_note}</div>` : ""}
                 <div style="font-size:0.78rem;color:#38bdf8;margin-top:4px;">Allocation: <b>${c.position_advice}</b></div>
                 <div style="font-size:0.75rem;color:#94a3b8;">Completeness: ${c.completeness_pct}%</div>
+                <button class="copy-btn" onclick="copyCardForAi('${c.ticker}', this)">📋 Copy</button>
               </div>
             </div>
 
