@@ -1,35 +1,37 @@
-name: Update stock cards
+name: Update Watchlist Cards
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: # Дозволяє запускати скрипт вручну кнопкою у вкладці Actions
   schedule:
-    - cron: "17 6 * * 1-5"
+    - cron: "30 23 * * 1-5" # Автозапуск по буднях о 23:30 UTC (після закриття біржі США)
 
 permissions:
-  contents: write
+  contents: write # Дозвіл роботу записувати оновлений cards.json у репозиторій
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: requirements.txt
+          python-version: "3.11"
+
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt
-      - name: Build cards
+        run: pip install yfinance requests
+
+      - name: Run scoring script
         env:
-          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }} # Підхопить ключ, коли додасте його в Secrets
         run: python scripts/build_cards.py
-      - name: Commit updated cards
+
+      - name: Commit updated JSON
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "github-actions[bot]@https://github.com"
           git add data/cards.json
-          git diff --cached --quiet || git commit -m "Update stock cards"
+          git diff --staged --quiet || git commit -m "chore: update watchlist cards"
           git push
