@@ -11,7 +11,12 @@
     "UBER",
     "NBIS",
     "ABNB",
-    "BKNG"
+    "BKNG",
+    "AMZN",
+    "META",
+    "MSFT",
+    "ORCL",
+    "TSM"
   ],
   "profiles": {
     "NVDA": {
@@ -232,6 +237,115 @@
         "Сервіси на базі ШІ та Google Travel можуть перехоплювати частину пошукового трафіку мандрівників",
         "Циклічність туристичного попиту та чутливість до курсу євро/долара",
         "Регуляторний тиск у ЄС у межах закону про цифрові ринки (DMA)"
+      ]
+    },
+    "AMZN": {
+      "basket": "Гіперскейлери",
+      "business_type": "клауд і контракти",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["клауд", "ритейл"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "manual_serious_flags": [
+        "40% чистого прибутку становить разова переоцінка інвестицій, не від основної діяльності (-4)",
+        "Вільний грошовий потік пішов у мінус (-$42 млрд) через масштабні витрати на дата-центри (-4)"
+      ],
+      "known_risks": [
+        "Капітальні витрати на дата-центри ростуть швидше за операційний грошовий потік",
+        "Жорстка конкуренція в хмарному сегменті з боку Microsoft Azure та Google Cloud"
+      ]
+    },
+    "META": {
+      "basket": "Платформи та екосистеми",
+      "business_type": "реклама",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["реклама", "соцмережі"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "manual_serious_flags": [
+        "Капітальні витрати на ШІ досягли 43% виручки та тиснуть на маржу (-4)"
+      ],
+      "known_risks": [
+        "Витрати на ШІ-інфраструктуру та Reality Labs знижують вільний грошовий потік",
+        "Антимонопольні та регуляторні судові процеси в США та ЄС"
+      ]
+    },
+    "MSFT": {
+      "basket": "Гіперскейлери",
+      "business_type": "клауд і контракти",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["клауд", "корпоративний софт"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Капітальні витрати на дата-центри ростуть швидше за виручку; ризик окупності при сповільненні попиту на ШІ"
+      ]
+    },
+    "ORCL": {
+      "basket": "Гіперскейлери",
+      "business_type": "клауд і контракти",
+      "moat": "висока вартість переходу",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500"],
+      "subsectors": ["клауд", "корпоративний софт"],
+      "client_concentration": { "top1_pct": 50, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "manual_serious_flags": [
+        "Один клієнт дає близько 50% виручки чи замовлень, висока концентрація ризику (-4)",
+        "Значне розмиття акціонерів: кількість акцій за рік зросла на 5.8% (-4)"
+      ],
+      "known_risks": [
+        "Грошовий потік від бізнесу не покриває будівництво дата-центрів (FCF -$43 млрд), борг зростає"
+      ]
+    },
+    "TSM": {
+      "basket": "виробництво",
+      "business_type": "чипи, продажі партіями",
+      "moat": "монополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": ["чипи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": 35 },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Більшість заводів розташована на Тайвані (геополітичні та сейсмічні ризики)",
+        "Капітальні витрати становлять 33% виручки; два найбільші клієнти дають понад третину виручки"
       ]
     }
   }
