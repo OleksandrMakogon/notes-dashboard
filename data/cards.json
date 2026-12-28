@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 13:23 UTC",
+  "updated_at": "2026-12-28 13:41 UTC",
   "provider": "fmp",
   "benchmark_pe": 22.46,
   "cards": [
@@ -23,6 +23,12 @@
       "verdict": "BUY",
       "numbers_verdict": "BUY",
       "verdict_note": "песимістичний сценарій дає -3.2% на рік, тому BUY, а не STRONG BUY",
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (89.0/100). Прогноз росту виручки +96.1%. Прогноз росту EPS +86.8%. Оцінка: дешево ціна. Базовий CAGR 29.6%/рік.",
+        "con": "Можливий пік циклу: ріст EPS за 12 міс. +126%. Песимістичний сценарій -3.2% на рік. SEC, Мін'юст США і рада директорів перевіряють дотримання експортних правил і справу клієнта Megaspeed (-4).",
+        "what_changes": "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить.",
+        "limit": "5% – 10% портфеля."
+      },
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
@@ -121,9 +127,134 @@
         "raw_y1_pct": 102.4
       },
       "headlines": [
-        "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
-        "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-        "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?"
+        "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
+        "Jensen Huang Is Back, BofA Slashed 36%, and I’m Still Buying Nvidia",
+        "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy"
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "basket": "Підписочні сервіси з операційним важелем",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "стримінг"
+      ],
+      "price": 65.59,
+      "target_buy_price": 36.72,
+      "change_1w_pct": 8.45,
+      "change_1m_pct": 11.41,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": "базовий CAGR 2.4% нижче 10%, тому BUY WAIT",
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (81.2/100). Прогноз росту виручки +13.1%. Прогноз росту EPS +21.9%. Оцінка: дешево ціна.",
+        "con": "Песимістичний сценарій -2.1% на рік. Низький базовий CAGR (2.4%/рік).",
+        "what_changes": "Зниження ціни до $36.72 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 15
+      },
+      "quality": {
+        "score": 81.2,
+        "scale_grade": "A",
+        "grade": "B",
+        "ceilings": [
+          "Стеля B: рівень A вимагає монополію, олігополію або мережевий ефект"
+        ],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 15.8,
+          "Прогнозованість (15)": 15.0,
+          "Моат (15)": 8.0,
+          "Маржа (10)": 6.0,
+          "Баланс (10)": 7.0,
+          "Капітал/SBC (10)": 9.4,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Високі постійні витрати на виробництво контенту для утримання аудиторії",
+          "Інтенсивна конкуренція за увагу глядачів (YouTube, Disney+, Amazon Prime)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 17.45,
+        "price_word": "Дешево",
+        "lenses_total": 7,
+        "eps_growth_2y_pct": 21.9,
+        "peg": 0.8,
+        "adj_fcf_yield_pct": 4.09,
+        "lenses": {
+          "Проти S&P 500": 1,
+          "Проти історії": 1,
+          "PEG": 1,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -2.1,
+          "years_to_2x": null,
+          "exit_pe": 14.8,
+          "target_price_5y": 58.84,
+          "rates_pct": [
+            1.1,
+            1.1,
+            1.1,
+            1.1,
+            1.1
+          ]
+        },
+        "base": {
+          "cagr_pct": 2.4,
+          "years_to_2x": 29.1,
+          "exit_pe": 17.4,
+          "target_price_5y": 73.88,
+          "rates_pct": [
+            2.4,
+            2.4,
+            2.4,
+            2.4,
+            2.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 7.7,
+          "years_to_2x": 9.3,
+          "exit_pe": 22.5,
+          "target_price_5y": 95.08,
+          "rates_pct": [
+            2.4,
+            2.4,
+            2.4,
+            2.4,
+            2.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 41.7
+      },
+      "headlines": [
+        "Netflix fair value and upside: what the models show",
+        "Netflix customers want answers after NFL Christmas mess",
+        "Michael Burry Warns Netflix Could Make a “Big Dumb Deal.” Its Easy Subscriber Growth Is Over, He Says"
       ]
     }
   ]
