@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 22:31 UTC",
+  "updated_at": "2026-12-28 22:56 UTC",
   "provider": "fmp",
   "benchmark_pe": 22.41,
   "cards": [
@@ -883,9 +883,9 @@
         "raw_y1_pct": -45.9
       },
       "headlines": [
+        "Trump Says He’ll Ditch Secret Service for Uber, CEO Dara Khosrowshahi Offers to Build 'Uber Secret Service'",
         "Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast",
-        "‘Believe the Exponential,’ Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla. The Stock Just Fell 3% Anyway",
-        "Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock"
+        "‘Believe the Exponential,’ Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla. The Stock Just Fell 3% Anyway"
       ]
     },
     {
@@ -1261,8 +1261,8 @@
       },
       "headlines": [
         "Amazon AI health assistant flaw could have exposed patient data, FT reports",
-        "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
-        "Apple Stock (AAPL): A Premium Business Worth a Premium Price"
+        "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+        "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)"
       ]
     },
     {
@@ -1327,7 +1327,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 20.5,
+        "multiplier": 20.51,
         "price_word": "Дорого, але росте",
         "lenses_total": -1,
         "eps_growth_2y_pct": 19.7,
@@ -1348,7 +1348,7 @@
           "cagr_pct": 0.8,
           "years_to_2x": null,
           "exit_pe": 16.0,
-          "target_price_5y": 759.82,
+          "target_price_5y": 759.45,
           "rates_pct": [
             7.3,
             6.5,
@@ -1372,9 +1372,9 @@
         },
         "bull": {
           "cagr_pct": 15.4,
-          "years_to_2x": 4.8,
+          "years_to_2x": 4.9,
           "exit_pe": 22.5,
-          "target_price_5y": 1490.02,
+          "target_price_5y": 1489.29,
           "rates_pct": [
             16.2,
             14.5,
@@ -1451,7 +1451,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 19.1,
+        "multiplier": 19.14,
         "price_word": "Справедлива",
         "lenses_total": 2,
         "eps_growth_2y_pct": 18.5,
@@ -1471,7 +1471,7 @@
         "bear": {
           "cagr_pct": 5.0,
           "years_to_2x": 14.1,
-          "exit_pe": 16.2,
+          "exit_pe": 16.3,
           "target_price_5y": 592.71,
           "rates_pct": [
             9.4,
@@ -1496,9 +1496,9 @@
         },
         "bull": {
           "cagr_pct": 22.3,
-          "years_to_2x": 3.5,
+          "years_to_2x": 3.4,
           "exit_pe": 22.0,
-          "target_price_5y": 1266.24,
+          "target_price_5y": 1266.47,
           "rates_pct": [
             20.9,
             19.8,
@@ -1788,7 +1788,7 @@
       "verdict_note": null,
       "why_verdict": {
         "pro": "Сильний бізнес: рівень B (71.5/100). Прогноз росту виручки +91.1%. Прогноз росту EPS +85.0%.",
-        "con": "Високі виплати акціями (SBC становлять близько 13% виручки) (-4). Оцінка: дорого, але росте. Низький базовий CAGR (8.8%/рік).",
+        "con": "Високі виплати акціями (SBC становлять близько 13% виручки) (-4). Оцінка: дорого, але росте. Низький базовий CAGR (8.9%/рік).",
         "what_changes": "Усунення критичних прапорців якості або відновлення прогнозів компанії.",
         "limit": "5% – 10% портфеля."
       },
@@ -1829,7 +1829,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 80.6,
+        "multiplier": 80.56,
         "price_word": "Дорого, але росте",
         "lenses_total": 0,
         "eps_growth_2y_pct": 85.0,
@@ -1862,10 +1862,10 @@
           ]
         },
         "base": {
-          "cagr_pct": 8.8,
+          "cagr_pct": 8.9,
           "years_to_2x": 8.2,
           "exit_pe": 45.0,
-          "target_price_5y": 316.01,
+          "target_price_5y": 316.16,
           "rates_pct": [
             35.0,
             22.5,
@@ -1878,7 +1878,7 @@
           "cagr_pct": 11.2,
           "years_to_2x": 6.5,
           "exit_pe": 50.0,
-          "target_price_5y": 351.12,
+          "target_price_5y": 351.29,
           "rates_pct": [
             35.0,
             22.5,
@@ -1914,7 +1914,7 @@
       "verdict_note": null,
       "why_verdict": {
         "pro": "Сильний бізнес: рівень B (86.0/100). Прогноз росту виручки +11.3%.",
-        "con": "Песимістичний сценарій -1.6% на рік. Оцінка: дорого без росту.",
+        "con": "Песимістичний сценарій -1.4% на рік. Оцінка: дорого без росту.",
         "what_changes": "Зниження ціни до $404.12 (для потрібного CAGR) або усунення прапорців ризику.",
         "limit": "5% – 10% портфеля."
       },
@@ -1953,11 +1953,11 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 26.1,
+        "multiplier": 26.07,
         "price_word": "Дорого без росту",
         "lenses_total": -3,
         "eps_growth_2y_pct": 13.7,
-        "peg": 1.91,
+        "peg": 1.9,
         "adj_fcf_yield_pct": 2.54,
         "lenses": {
           "Проти S&P 500": 0,
@@ -1973,10 +1973,10 @@
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": -1.6,
+          "cagr_pct": -1.4,
           "years_to_2x": null,
-          "exit_pe": 18.2,
-          "target_price_5y": 412.45,
+          "exit_pe": 18.4,
+          "target_price_5y": 416.82,
           "rates_pct": [
             6.3,
             6.0,
@@ -1999,10 +1999,10 @@
           ]
         },
         "bull": {
-          "cagr_pct": 14.2,
+          "cagr_pct": 14.3,
           "years_to_2x": 5.2,
           "exit_pe": 28.0,
-          "target_price_5y": 869.75,
+          "target_price_5y": 870.75,
           "rates_pct": [
             14.0,
             13.3,
@@ -2033,7 +2033,7 @@
         "чипи"
       ],
       "price": 484.13,
-      "target_buy_price": 388.15,
+      "target_buy_price": 388.43,
       "change_1w_pct": -5.6,
       "change_1m_pct": 19.24,
       "verdict": "BUY WAIT",
@@ -2042,7 +2042,7 @@
       "why_verdict": {
         "pro": "Сильний бізнес: рівень B (70.0/100). Прогноз росту виручки +50.8%. Прогноз росту EPS +105.7%. Базовий CAGR 22.3%/рік.",
         "con": "Песимістичний сценарій -1.2% на рік. Оцінка: дорого, але росте.",
-        "what_changes": "Зниження ціни до $388.15 (для потрібного CAGR) або усунення прапорців ризику.",
+        "what_changes": "Зниження ціни до $388.43 (для потрібного CAGR) або усунення прапорців ризику.",
         "limit": "5% – 10% портфеля."
       },
       "gate0_note": null,
@@ -2080,7 +2080,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 27.44,
+        "multiplier": 27.42,
         "price_word": "Дорого, але росте",
         "lenses_total": 0,
         "eps_growth_2y_pct": 105.7,
@@ -2101,7 +2101,7 @@
           "cagr_pct": -1.2,
           "years_to_2x": null,
           "exit_pe": 16.0,
-          "target_price_5y": 456.18,
+          "target_price_5y": 456.52,
           "rates_pct": [
             15.8,
             10.1,
@@ -2126,8 +2126,8 @@
         "bull": {
           "cagr_pct": 25.8,
           "years_to_2x": 3.0,
-          "exit_pe": 31.6,
-          "target_price_5y": 1523.85,
+          "exit_pe": 31.5,
+          "target_price_5y": 1523.51,
           "rates_pct": [
             35.0,
             22.5,
@@ -2143,6 +2143,372 @@
         "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
         "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
         "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why"
+      ]
+    },
+    {
+      "ticker": "NU",
+      "name": "Nu Holdings Ltd.",
+      "sector": "Financial Services",
+      "basket": "фінтех",
+      "indexes": [],
+      "subsectors": [],
+      "price": 13.23,
+      "target_buy_price": 12.57,
+      "change_1w_pct": 3.68,
+      "change_1m_pct": 7.04,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Прогноз росту виручки +42.2%. Прогноз росту EPS +33.7%. Базовий CAGR 18.4%/рік.",
+        "con": "Вільний грошовий потік від'ємний і capex перевищує OCF (-8). Оцінка: дорого, але росте.",
+        "what_changes": "Зниження ціни до $12.57 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "1% – 5% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "1% – 5%",
+      "completeness_pct": 90,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 10
+      },
+      "quality": {
+        "score": 76.0,
+        "scale_grade": "B",
+        "grade": "C",
+        "ceilings": [
+          "Стеля C: наявний критичний прапорець якості"
+        ],
+        "missing_fields": [
+          "ROIC"
+        ],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 12.0,
+          "Моат (15)": 12.0,
+          "Маржа (10)": 8.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 7.2,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [
+          "Вільний грошовий потік від'ємний і capex перевищує OCF (-8)"
+        ],
+        "known_risks": [
+          "Валютні ризики та макроекономічна нестабільність у Бразилії й Мексиці",
+          "Зростання кредитних резервів та прострочень при погіршенні економіки Латинської Америки"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 12.62,
+        "price_word": "Дорого, але росте",
+        "lenses_total": 0,
+        "eps_growth_2y_pct": 33.7,
+        "peg": 0.37,
+        "adj_fcf_yield_pct": -0.98,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": 2,
+          "FCF Yield після SBC": -2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 4.8,
+          "years_to_2x": 14.8,
+          "exit_pe": 10.7,
+          "target_price_5y": 16.73,
+          "rates_pct": [
+            10.1,
+            9.1,
+            8.2,
+            7.4,
+            6.6
+          ]
+        },
+        "base": {
+          "cagr_pct": 18.4,
+          "years_to_2x": 4.1,
+          "exit_pe": 12.6,
+          "target_price_5y": 30.73,
+          "rates_pct": [
+            22.4,
+            20.2,
+            18.2,
+            16.4,
+            14.7
+          ]
+        },
+        "bull": {
+          "cagr_pct": 20.3,
+          "years_to_2x": 3.8,
+          "exit_pe": 13.7,
+          "target_price_5y": 33.31,
+          "rates_pct": [
+            22.4,
+            20.2,
+            18.2,
+            16.4,
+            14.7
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 46.1
+      },
+      "headlines": [
+        "This Week In Digital Payment - GetOn Launches Revolutionary Global Money App",
+        "Nu Holdings (NU) Approved a New Buyback. What’s the Objection?",
+        "How Investors May Respond To Nu Holdings (NU) Credit Book Expansion"
+      ]
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SoFi Technologies, Inc.",
+      "sector": "Financial Services",
+      "basket": "фінтех",
+      "indexes": [],
+      "subsectors": [],
+      "price": 13.15,
+      "target_buy_price": 12.49,
+      "change_1w_pct": 0.15,
+      "change_1m_pct": 0.61,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Прогноз росту виручки +40.9%. Прогноз росту EPS +55.0%. Оцінка: справедлива ціна. Базовий CAGR 22.3%/рік.",
+        "con": "Вільний грошовий потік від'ємний і capex перевищує OCF (-8).",
+        "what_changes": "Зниження ціни до $12.49 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "1% – 5% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "1% – 5%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 8
+      },
+      "quality": {
+        "score": 62.8,
+        "scale_grade": "C",
+        "grade": "C",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 12.0,
+          "Моат (15)": 8.0,
+          "Маржа (10)": 0.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 6.0,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [
+          "Вільний грошовий потік від'ємний і capex перевищує OCF (-8)"
+        ],
+        "known_risks": [
+          "Чутливість кредитного портфеля та маржі до ставок ФРС і рівня дефолтів позичальників",
+          "Жорстка конкуренція з боку традиційних банків США та фінтех-платформ",
+          "Розмиття акцій за рік: +13.7% (враховано в капіталі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 14.65,
+        "price_word": "Справедлива",
+        "lenses_total": 2,
+        "eps_growth_2y_pct": 55.0,
+        "peg": 0.27,
+        "adj_fcf_yield_pct": -63.33,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": 1,
+          "PEG": 2,
+          "FCF Yield після SBC": -2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 6.6,
+          "years_to_2x": 10.9,
+          "exit_pe": 12.5,
+          "target_price_5y": 18.06,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 14.7,
+          "target_price_5y": 35.99,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 25.8,
+          "years_to_2x": 3.0,
+          "exit_pe": 16.9,
+          "target_price_5y": 41.39,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 63.3
+      },
+      "headlines": [
+        "SoFi Technologies vs. Upstart: Which FinTech Stock Is a Better Buy for 2027?",
+        "SoFi’s CEO Bought $2.25 Million on the Way Down, and He’s Down 23%",
+        "3 Fintech Stocks for 2027 as Stablecoins Create Payment Opportunities"
+      ]
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar, Inc.",
+      "sector": "Industrials",
+      "basket": "виробництво",
+      "indexes": [
+        "S&P 500"
+      ],
+      "subsectors": [],
+      "price": 586.31,
+      "target_buy_price": 414.61,
+      "change_1w_pct": 2.66,
+      "change_1m_pct": 7.84,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Прогноз росту виручки +17.4%. Прогноз росту EPS +30.0%. Оцінка: справедлива ціна.",
+        "con": "Низький базовий CAGR (7.3%/рік).",
+        "what_changes": "Зниження ціни до $414.61 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "1% – 5% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "1% – 5%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 2,
+        "sales": 10
+      },
+      "quality": {
+        "score": 66.9,
+        "scale_grade": "C",
+        "grade": "C",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 16.8,
+          "Прогнозованість (15)": 3.0,
+          "Моат (15)": 12.0,
+          "Маржа (10)": 2.0,
+          "Баланс (10)": 4.0,
+          "Капітал/SBC (10)": 9.1,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Висока циклічність попиту на будівельну та гірничодобувну техніку",
+          "Залежність від глобальних інфраструктурних бюджетів і цін на сировину",
+          "Чистий борг 2.2x EBITDA (поріг 1.5x, враховано в балансі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 18.21,
+        "price_word": "Справедлива",
+        "lenses_total": 2,
+        "eps_growth_2y_pct": 30.0,
+        "peg": 0.61,
+        "adj_fcf_yield_pct": 3.58,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": 1,
+          "FCF Yield після SBC": 1,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 3.6,
+          "years_to_2x": 19.8,
+          "exit_pe": 15.5,
+          "target_price_5y": 698.66,
+          "rates_pct": [
+            8.5,
+            7.7,
+            6.9,
+            6.2,
+            5.6
+          ]
+        },
+        "base": {
+          "cagr_pct": 7.3,
+          "years_to_2x": 9.8,
+          "exit_pe": 12.6,
+          "target_price_5y": 834.0,
+          "rates_pct": [
+            19.0,
+            17.1,
+            15.4,
+            13.8,
+            12.5
+          ]
+        },
+        "bull": {
+          "cagr_pct": 17.7,
+          "years_to_2x": 4.2,
+          "exit_pe": 20.0,
+          "target_price_5y": 1326.85,
+          "rates_pct": [
+            19.0,
+            17.1,
+            15.4,
+            13.8,
+            12.5
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 41.9
+      },
+      "headlines": [
+        "Musk: AI’s Limiting Factor Is “Fundamentally Electric Power.” That’s Good News for GE Vernova",
+        "Caterpillar Just Got a Painful Reminder of the Risks of the AI Boom",
+        "Should You Pick Caterpillar Stock Over Its Competitors?"
       ]
     }
   ]
