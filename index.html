@@ -84,7 +84,7 @@
 
     <div id="grid" class="grid"></div>
   </div>
-  <script>
+    <script>
     let allCards = [];
 
     function fmtPct(v) {
@@ -109,16 +109,16 @@
       const flags = c.quality?.red_flags || [];
 
       const checks = [
-        { label: "5+ yrs profitable", status: miss.has("роки прибутковості") ? "unk" : ((b["Прибутковість (15)"] || 0) >= 15 ? "pass" : "fail") },
-        { label: "Strong growth score (>=14/20)", status: (miss.has("прогноз росту виручки") && miss.has("прогноз росту EPS")) ? "unk" : ((b["Ріст (20)"] || 0) >= 14 ? "pass" : "fail") },
-        { label: "EPS growth >= 14%", status: eps2y === null || eps2y === undefined ? "unk" : (eps2y >= 14 ? "pass" : "fail") },
-        { label: "Predictable model (>=10/15)", status: miss.has("тип бізнесу") ? "unk" : ((b["Прогнозованість (15)"] || 0) >= 10 ? "pass" : "fail") },
-        { label: "Wide moat (>=10/15)", status: miss.has("моат") ? "unk" : ((b["Моат (15)"] || 0) >= 10 ? "pass" : "fail") },
-        { label: "Healthy margins (>=20%)", status: miss.has("маржа") ? "unk" : ((b["Маржа (10)"] || 0) >= 6 ? "pass" : "fail") },
-        { label: "Safe balance sheet (<=1.5x EBITDA)", status: miss.has("баланс") ? "unk" : ((b["Баланс (10)"] || 0) >= 7 ? "pass" : "fail") },
-        { label: "Capital & SBC efficiency", status: (miss.has("ROIC") && miss.has("SBC до FCF")) ? "unk" : ((b["Капітал/SBC (10)"] || 0) >= 8.5 ? "pass" : "fail") },
-        { label: "Organic growth discipline", status: (b["Дисципліна (5)"] || 0) >= 5 ? "pass" : "fail" },
-        { label: "Zero quality red flags", status: flags.length === 0 ? "pass" : "fail" }
+        { label: "5+ років безперервної прибутковості", status: miss.has("роки прибутковості") ? "unk" : ((b["Прибутковість (15)"] || 0) >= 15 ? "pass" : "fail") },
+        { label: "Високий бал росту виручки та прибутку (від 14 з 20)", status: (miss.has("прогноз росту виручки") && miss.has("прогноз росту EPS")) ? "unk" : ((b["Ріст (20)"] || 0) >= 14 ? "pass" : "fail") },
+        { label: "Прогноз росту EPS на 2 роки від 14%", status: eps2y === null || eps2y === undefined ? "unk" : (eps2y >= 14 ? "pass" : "fail") },
+        { label: "Прогнозована бізнес-модель (підписка, софт, мережа — від 10 з 15)", status: miss.has("тип бізнесу") ? "unk" : ((b["Прогнозованість (15)"] || 0) >= 10 ? "pass" : "fail") },
+        { label: "Сильний конкурентний захист / Moat (від 10 з 15)", status: miss.has("моат") ? "unk" : ((b["Моат (15)"] || 0) >= 10 ? "pass" : "fail") },
+        { label: "Висока маржинальність бізнесу (від 20%)", status: miss.has("маржа") ? "unk" : ((b["Маржа (10)"] || 0) >= 6 ? "pass" : "fail") },
+        { label: "Надійний баланс (чистий кеш або борг до 1.5x EBITDA)", status: miss.has("баланс") ? "unk" : ((b["Баланс (10)"] || 0) >= 7 ? "pass" : "fail") },
+        { label: "Ефективний капітал (високий ROIC та помірний SBC)", status: (miss.has("ROIC") && miss.has("SBC до FCF")) ? "unk" : ((b["Капітал/SBC (10)"] || 0) >= 8.5 ? "pass" : "fail") },
+        { label: "Органічний ріст без агресивних поглинань", status: (b["Дисципліна (5)"] || 0) >= 5 ? "pass" : "fail" },
+        { label: "Жодного критичного чи серйозного ред-флага", status: flags.length === 0 ? "pass" : "fail" }
       ];
 
       const passed = checks.filter(x => x.status === "pass").length;
@@ -130,7 +130,7 @@
 
       return `
         <div class="signs-row">
-          <div style="font-size:0.8rem;color:#cbd5e1;"><b>${passed} of 10</b> signs <span style="color:#94a3b8;font-size:0.75rem;">(${unknown} unknown)</span></div>
+          <div style="font-size:0.8rem;color:#cbd5e1;"><b>${passed} з 10</b> ознак <span style="color:#94a3b8;font-size:0.75rem;">(${unknown} невідомо)</span></div>
           <div class="dots">${dotsHtml}</div>
         </div>
       `;
@@ -146,7 +146,6 @@
         sel.appendChild(opt);
       });
     }
-
     function renderCards() {
       const q = document.getElementById("search").value.toLowerCase();
       const vf = document.getElementById("verdictFilter").value;
@@ -329,8 +328,9 @@
         renderCards();
       })
       .catch(() => {
-        document.getElementById("updated").textContent = "Запустіть workflow у вкладці Actions для генерації даних";
+        document.getElementById("updated").textContent = "Run the workflow in the Actions tab to generate data";
       });
   </script>
 </body>
 </html>
+
