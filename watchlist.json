@@ -4,7 +4,35 @@
   "tickers": [
     "NVDA"
   ],
-  "moat_scores": {
-    "NVDA": 14
+  "profiles": {
+    "NVDA": {
+      "basket": "ШІ-інфраструктура з монополією на своєму вузлі",
+      "business_type": "чипи, продажі партіями",
+      "moat": "монополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "чипи",
+        "моделі ШІ"
+      ],
+      "client_concentration": {
+        "top1_pct": null,
+        "top2_pct": null
+      },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Висока концентрація виручки серед 3–4 найбільших гіперскейлерів",
+        "Експортні обмеження США на постачання чипів до Китаю"
+      ]
+    }
   }
 }
