@@ -251,6 +251,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     broken_thesis = bool(profile.get("lowered_guidance") or profile.get("broken_thesis"))
     buy_cagr_bar = 14.0 if grade == "A" else 15.0
     verdict_note = None
+    num_verdict = "БРАКУЄ ДАНИХ"
 
     if not mult or not basis or eps_g is None:
         num_verdict = "БРАКУЄ ДАНИХ"
