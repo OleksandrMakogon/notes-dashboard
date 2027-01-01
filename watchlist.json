@@ -22,7 +22,15 @@
     "AMD",
     "NU",
     "SOFI",
-    "CAT"
+    "CAT",
+    "MELI",
+    "VST",
+    "DUOL",
+    "MU",
+    "ASML",
+    "FICO",
+    "HOOD",
+    "VRT"
   ],
   "profiles": {
     "NVDA": {
@@ -478,6 +486,166 @@
       "known_risks": [
         "Висока циклічність попиту на будівельну та гірничодобувну техніку",
         "Залежність від глобальних інфраструктурних бюджетів і цін на сировину"
+      ]
+    },
+    "MELI": {
+      "basket": "Платформи та екосистеми",
+      "business_type": "платформа, транзакції",
+      "moat": "мережевий ефект",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["Nasdaq 100"],
+      "subsectors": ["платформи", "ритейл"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Валютна волатильність та інфляційні ризики в Бразилії, Аргентині та Мексиці",
+        "Жорстка конкуренція в e-commerce з боку Amazon та Shopee"
+      ]
+    },
+    "VST": {
+      "basket": "ШІ-інфраструктура",
+      "business_type": "циклічний бізнес",
+      "moat": "олігополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "змішаний",
+      "indexes": ["S&P 500"],
+      "subsectors": ["інфраструктура ШІ"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Залежність прибутків від оптових цін на електроенергію та регулювання ринку потужностей у США",
+        "Висока капіталомісткість обслуговування атомних і газових електростанцій"
+      ]
+    },
+    "DUOL": {
+      "basket": "Підписочні сервіси з операційним важелем",
+      "business_type": "підписка",
+      "moat": "бренд",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": ["платформи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Генеративний ШІ та вбудовані перекладачі можуть знизити попит на мовні курси",
+        "Залежність темпів росту від конверсії безкоштовної аудиторії у платних підписників"
+      ]
+    },
+    "MU": {
+      "basket": "пам'ять, спекуляція",
+      "business_type": "циклічний бізнес",
+      "moat": "олігополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500", "Nasdaq 100"],
+      "subsectors": ["пам'ять", "чипи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Біржове ціноутворення на DRAM/NAND та сильна залежність від циклів попиту",
+        "Величезні капітальні витрати на будівництво фабрик і конкуренція з SK Hynix у сегменті HBM"
+      ]
+    },
+    "ASML": {
+      "basket": "виробництво",
+      "business_type": "чипи, продажі партіями",
+      "moat": "монополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": ["Nasdaq 100"],
+      "subsectors": ["чипи", "інфраструктура ШІ"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Експортні обмеження Нідерландів та США на постачання літографічного обладнання до Китаю",
+        "Висока концентрація замовлень серед кількох гігантів (TSMC, Samsung, Intel)"
+      ]
+    },
+    "FICO": {
+      "basket": "Підписочні сервіси з операційним важелем",
+      "business_type": "підписка",
+      "moat": "монополія",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": ["S&P 500"],
+      "subsectors": ["корпоративний софт"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Регуляторний тиск у США (FHFA/CFPB) щодо ціноутворення скорингів та впровадження VantageScore",
+        "Чутливість обсягів іпотечного кредитування до ставок ФРС"
+      ]
+    },
+    "HOOD": {
+      "basket": "фінтех",
+      "business_type": "платформа, транзакції",
+      "moat": "бренд",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "нейтрально",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": ["платформи"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Висока залежність виручки від торгової активності роздрібних клієнтів і волатильності крипторинку",
+        "Чутливість процентних доходів до зниження облікової ставки ФРС"
+      ]
+    },
+    "VRT": {
+      "basket": "ШІ-інфраструктура",
+      "business_type": "чипи, продажі партіями",
+      "moat": "висока вартість переходу",
+      "moat_by_ai": false,
+      "reviewed": true,
+      "ai_risk": "ШІ підсилює бізнес",
+      "growth_source": "органічний",
+      "indexes": [],
+      "subsectors": ["інфраструктура ШІ"],
+      "client_concentration": { "top1_pct": null, "top2_pct": null },
+      "lowered_guidance": false,
+      "broken_thesis": false,
+      "unclear_business": false,
+      "manual_exception": false,
+      "known_risks": [
+        "Залежність темпів нових замовлень від бюджетів гіперскейлерів на будівництво дата-центрів",
+        "Конкуренція з боку великих промислових гравців (Schneider Electric, Eaton)"
       ]
     }
   }
