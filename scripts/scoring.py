@@ -253,7 +253,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
     verdict_note = None
     num_verdict = "БРАКУЄ ДАНИХ"
 
-    if not mult or not basis or eps_g is None:
+    if not mult or not basis or (eps_g is None and (rev_g is None or rev_g <= 0)):
         num_verdict = "БРАКУЄ ДАНИХ"
     elif grade == "E":
         num_verdict = "AVOID"
@@ -287,6 +287,11 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
         elif num_verdict == "STRONG BUY" and base_cagr < buy_cagr_bar:
             num_verdict = "BUY"
             verdict_note = f"базовий CAGR {base_cagr}% нижче планки {buy_cagr_bar}%, тому BUY"
+
+    has_sbc_kill_line = any("SBC > 30%" in f for f in serious_flags) or bool(profile.get("kill_line_wait"))
+    if has_sbc_kill_line and num_verdict == "BUY":
+        num_verdict = "BUY WAIT"
+        verdict_note = "перейдено ліміт SBC > 30% від FCF, тому BUY WAIT"
 
     if (not reviewed or moat_by_ai) and verdict_rank(num_verdict) > verdict_rank("BUY"):
         num_verdict = "BUY"
