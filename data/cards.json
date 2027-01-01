@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 22:27 UTC",
+  "updated_at": "2027-01-01 22:44 UTC",
   "provider": "fmp",
   "benchmark_pe": 21.95,
   "cards": [
@@ -128,7 +128,7 @@
       },
       "headlines": [
         "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-        "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+        "US chip curbs on China set to become law, risking renewed trade tensions",
         "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027"
       ]
     },
@@ -1635,9 +1635,9 @@
         "raw_y1_pct": 16.2
       },
       "headlines": [
+        "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
         "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
-        "How Much Risk is AI Market Concentration Posing?",
-        "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying"
+        "How Much Risk is AI Market Concentration Posing?"
       ]
     },
     {
@@ -2627,6 +2627,983 @@
         "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run?",
         "Caterpillar's Drop Made The Stock Fair, Not Cheap",
         "The Compute Gap Is “Still Hugely Under-Appreciated,” Says Microsoft’s AI CEO. That’s Great News for Nvidia"
+      ]
+    },
+    {
+      "ticker": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "sector": "Consumer Cyclical",
+      "basket": "Платформи та екосистеми",
+      "indexes": [
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "ритейл"
+      ],
+      "price": 1478.85,
+      "target_buy_price": 973.62,
+      "change_1w_pct": -2.54,
+      "change_1m_pct": -4.65,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (72.3/100). Прогноз росту виручки +44.7%. Прогноз росту EPS +14.5%. Базовий CAGR 22.3%/рік.",
+        "con": "Песимістичний сценарій -1.7% на рік. Оцінка: дорого, але росте.",
+        "what_changes": "Зниження ціни до $973.62 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 4,
+        "sales": 3
+      },
+      "quality": {
+        "score": 72.3,
+        "scale_grade": "B",
+        "grade": "B",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 15.2,
+          "Прогнозованість (15)": 12.0,
+          "Моат (15)": 12.0,
+          "Маржа (10)": 0.0,
+          "Баланс (10)": 4.0,
+          "Капітал/SBC (10)": 9.1,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Валютна волатильність та інфляційні ризики в Бразилії, Аргентині та Мексиці",
+          "Жорстка конкуренція в e-commerce з боку Amazon та Shopee",
+          "Чистий борг 2.2x EBITDA (поріг 1.5x, враховано в балансі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 28.1,
+        "price_word": "Дорого, але росте",
+        "lenses_total": -1,
+        "eps_growth_2y_pct": 14.5,
+        "peg": 1.94,
+        "adj_fcf_yield_pct": 16.34,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": -1,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": -1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -1.7,
+          "years_to_2x": null,
+          "exit_pe": 16.0,
+          "target_price_5y": 1360.75,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 28.1,
+          "target_price_5y": 4047.16,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 25.8,
+          "years_to_2x": 3.0,
+          "exit_pe": 32.3,
+          "target_price_5y": 4653.52,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": -7.1
+      },
+      "headlines": [
+        "The Next Amazon Is Already Here in 2027. And It’s Trading for a Massive Discount",
+        "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
+        "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%"
+      ]
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "sector": "Utilities",
+      "basket": "ШІ-інфраструктура",
+      "indexes": [
+        "S&P 500"
+      ],
+      "subsectors": [],
+      "price": 138.68,
+      "target_buy_price": null,
+      "change_1w_pct": -6.25,
+      "change_1m_pct": 6.02,
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Прогноз росту виручки +23.9%. Прогноз росту EPS +115.9%. Оцінка: дешево ціна. Базовий CAGR 15.0%/рік.",
+        "con": "Залежність прибутків від оптових цін на електроенергію та регулювання ринку потужностей у США.",
+        "what_changes": "До рівня B бракує 4.8 бала якості (потрібно від 70.0 для STRONG BUY). Нижча ціна вердикт уже не покращить.",
+        "limit": "1% – 5% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "1% – 5%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 2,
+        "sales": 12
+      },
+      "quality": {
+        "score": 65.2,
+        "scale_grade": "C",
+        "grade": "C",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 3.0,
+          "Моат (15)": 14.0,
+          "Маржа (10)": 2.0,
+          "Баланс (10)": 4.0,
+          "Капітал/SBC (10)": 8.4,
+          "Дисципліна (5)": 4.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Залежність прибутків від оптових цін на електроенергію та регулювання ринку потужностей у США",
+          "Висока капіталомісткість обслуговування атомних і газових електростанцій",
+          "Чистий борг 2.4x EBITDA (поріг 1.5x, враховано в балансі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 14.1,
+        "price_word": "Дешево",
+        "lenses_total": 4,
+        "eps_growth_2y_pct": 115.9,
+        "peg": 0.12,
+        "adj_fcf_yield_pct": 5.54,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": 2,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 1.3,
+          "years_to_2x": 52.2,
+          "exit_pe": 9.3,
+          "target_price_5y": 148.2,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 15.0,
+          "years_to_2x": 5.0,
+          "exit_pe": 10.4,
+          "target_price_5y": 278.86,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 23.5,
+          "years_to_2x": 3.3,
+          "exit_pe": 14.8,
+          "target_price_5y": 398.37,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": true,
+        "raw_y1_pct": 309.4
+      },
+      "headlines": [
+        "NRG's AI Plant Costs Five Times Its Spare Cash",
+        "Fermi Stock Is Down 78% in 2026, and Good News Just Made It Worse",
+        "Your 'Safe' NRG Stock Now Falls With Nvidia"
+      ]
+    },
+    {
+      "ticker": "DUOL",
+      "name": "Duolingo, Inc.",
+      "sector": "Technology",
+      "basket": "Підписочні сервіси з операційним важелем",
+      "indexes": [],
+      "subsectors": [],
+      "price": 173.78,
+      "target_buy_price": 165.09,
+      "change_1w_pct": 2.96,
+      "change_1m_pct": 9.61,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (70.2/100). Прогноз росту виручки +17.8%. Прогноз росту EPS +16.2%.",
+        "con": "Песимістичний сценарій -0.5% на рік. Прибуток рідко кращий за прогноз аналітиків (0 з 4 кв.) (-4). Оцінка: дорого, але росте.",
+        "what_changes": "Зниження ціни до $165.09 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 12
+      },
+      "quality": {
+        "score": 70.2,
+        "scale_grade": "B",
+        "grade": "B",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 15.8,
+          "Прогнозованість (15)": 15.0,
+          "Моат (15)": 8.0,
+          "Маржа (10)": 2.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 8.6,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [
+          "Прибуток рідко кращий за прогноз аналітиків (0 з 4 кв.) (-4)"
+        ],
+        "known_risks": [
+          "Генеративний ШІ та вбудовані перекладачі можуть знизити попит на мовні курси",
+          "Залежність темпів росту від конверсії безкоштовної аудиторії у платних підписників",
+          "Розмиття акцій за рік: +5.2% (враховано в капіталі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 22.58,
+        "price_word": "Дорого, але росте",
+        "lenses_total": 0,
+        "eps_growth_2y_pct": 16.2,
+        "peg": 1.39,
+        "adj_fcf_yield_pct": 4.82,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": -1,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 0
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -0.5,
+          "years_to_2x": null,
+          "exit_pe": 16.0,
+          "target_price_5y": 169.44,
+          "rates_pct": [
+            7.3,
+            6.9,
+            6.6,
+            6.2,
+            5.9
+          ]
+        },
+        "base": {
+          "cagr_pct": 14.6,
+          "years_to_2x": 5.1,
+          "exit_pe": 22.6,
+          "target_price_5y": 344.17,
+          "rates_pct": [
+            16.2,
+            15.4,
+            14.6,
+            13.9,
+            13.2
+          ]
+        },
+        "bull": {
+          "cagr_pct": 17.9,
+          "years_to_2x": 4.2,
+          "exit_pe": 26.0,
+          "target_price_5y": 395.84,
+          "rates_pct": [
+            16.2,
+            15.4,
+            14.6,
+            13.9,
+            13.2
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": -43.7
+      },
+      "headlines": [
+        "3 Ways AI Could Change Our Minds By 2040. Which Is Likely?",
+        "Duolingo Stock Gains 50% in 6 Months: Should You Buy, Hold or Fold?",
+        "Here is What to Know Beyond Why Duolingo, Inc. (DUOL) is a Trending Stock"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "basket": "пам'ять, спекуляція",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "чипи"
+      ],
+      "price": 680.03,
+      "target_buy_price": null,
+      "change_1w_pct": -11.78,
+      "change_1m_pct": -7.03,
+      "verdict": "СПЕКУЛЯЦІЯ",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": "базовий CAGR -7.5% нижче 10%, тому BUY WAIT",
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (80.9/100). Прогноз росту виручки +108.8%. Прогноз росту EPS +66.0%. Оцінка: дешево ціна.",
+        "con": "Вихід зі збитку в прибуток за 12 міс.. Песимістичний сценарій -18.5% на рік. Низький базовий CAGR (-7.5%/рік).",
+        "what_changes": "Покращення фундаментальної якості бізнесу або перегляд інвестиційної тези.",
+        "limit": "0% – 1% (трекінгова) портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "0% – 1% (трекінгова)",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 25
+      },
+      "quality": {
+        "score": 80.9,
+        "scale_grade": "A",
+        "grade": "B",
+        "ceilings": [
+          "Стеля B: прибуткова менше 4 років"
+        ],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 3.0,
+          "Моат (15)": 14.0,
+          "Маржа (10)": 10.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 9.1,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Біржове ціноутворення на DRAM/NAND та сильна залежність від циклів попиту",
+          "Величезні капітальні витрати на будівництво фабрик і конкуренція з SK Hynix у сегменті HBM",
+          "Вихід зі збитку в прибуток за 12 міс."
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 3.27,
+        "price_word": "Дешево",
+        "lenses_total": 6,
+        "eps_growth_2y_pct": 66.0,
+        "peg": 0.05,
+        "adj_fcf_yield_pct": 7.67,
+        "lenses": {
+          "Проти S&P 500": 1,
+          "Проти історії": -1,
+          "PEG": 2,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": "Вихід зі збитку в прибуток за 12 міс."
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -18.5,
+          "years_to_2x": null,
+          "exit_pe": 0.7,
+          "target_price_5y": 244.99,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": -7.5,
+          "years_to_2x": null,
+          "exit_pe": 0.8,
+          "target_price_5y": 460.99,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 24.7,
+          "years_to_2x": 3.1,
+          "exit_pe": 3.6,
+          "target_price_5y": 2048.85,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": true,
+        "raw_y1_pct": 138.6
+      },
+      "headlines": [
+        "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
+        "The Best Growth Stocks to Buy in 2027 With $1,000",
+        "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. - New York Re",
+      "sector": "Technology",
+      "basket": "виробництво",
+      "indexes": [
+        "Nasdaq 100"
+      ],
+      "subsectors": [
+        "чипи"
+      ],
+      "price": 1354.29,
+      "target_buy_price": null,
+      "change_1w_pct": -0.79,
+      "change_1m_pct": 1.64,
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
+      "verdict_note": "песимістичний сценарій дає -5.6% на рік, тому BUY, а не STRONG BUY",
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень A (92.0/100). Прогноз росту виручки +36.1%. Прогноз росту EPS +51.9%. Оцінка: дешево ціна. Базовий CAGR 17.9%/рік.",
+        "con": "Можливий пік циклу: ріст EPS за 12 міс. +133%. Песимістичний сценарій -5.6% на рік.",
+        "what_changes": "Зняття обмежень рівня або покращення песимістичного сценарію може підняти до STRONG BUY. Нижча ціна вердикт уже не покращить.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 0
+      },
+      "quality": {
+        "score": 92.0,
+        "scale_grade": "A",
+        "grade": "A",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 9.0,
+          "Моат (15)": 15.0,
+          "Маржа (10)": 8.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 10.0,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Експортні обмеження Нідерландів та США на постачання літографічного обладнання до Китаю",
+          "Висока концентрація замовлень серед кількох гігантів (TSMC, Samsung, Intel)",
+          "Можливий пік циклу: ріст EPS за 12 міс. +133%"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 21.14,
+        "price_word": "Дешево",
+        "lenses_total": 4,
+        "eps_growth_2y_pct": 51.9,
+        "peg": 0.41,
+        "adj_fcf_yield_pct": 4.02,
+        "lenses": {
+          "Проти S&P 500": 1,
+          "Проти історії": -1,
+          "PEG": 1,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": "Можливий пік циклу: ріст EPS за 12 міс. +133%"
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -5.6,
+          "years_to_2x": null,
+          "exit_pe": 15.9,
+          "target_price_5y": 1015.91,
+          "rates_pct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "base": {
+          "cagr_pct": 17.9,
+          "years_to_2x": 4.2,
+          "exit_pe": 17.6,
+          "target_price_5y": 3089.15,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 24.7,
+          "years_to_2x": 3.1,
+          "exit_pe": 23.2,
+          "target_price_5y": 4076.21,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 67.8
+      },
+      "headlines": [
+        "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+        "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+        "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML"
+      ]
+    },
+    {
+      "ticker": "FICO",
+      "name": "Fair Isaac Corporation",
+      "sector": "Technology",
+      "basket": "Підписочні сервіси з операційним важелем",
+      "indexes": [
+        "S&P 500"
+      ],
+      "subsectors": [
+        "корпоративний софт"
+      ],
+      "price": 599.32,
+      "target_buy_price": null,
+      "change_1w_pct": -4.14,
+      "change_1m_pct": -13.81,
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (74.0/100). Оцінка: справедлива ціна.",
+        "con": "Регуляторний тиск у США (FHFA/CFPB) щодо ціноутворення скорингів та впровадження VantageScore.",
+        "what_changes": "Зниження ціни до зони «Дешево» за збереження росту може дати STRONG BUY.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 6
+      },
+      "quality": {
+        "score": 74.0,
+        "scale_grade": "B",
+        "grade": "B",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 5.0,
+          "Прогнозованість (15)": 15.0,
+          "Моат (15)": 15.0,
+          "Маржа (10)": 8.0,
+          "Баланс (10)": 1.0,
+          "Капітал/SBC (10)": 10.0,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Регуляторний тиск у США (FHFA/CFPB) щодо ціноутворення скорингів та впровадження VantageScore",
+          "Чутливість обсягів іпотечного кредитування до ставок ФРС",
+          "Чистий борг 3.9x EBITDA (поріг 1.5x, враховано в балансі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 11.98,
+        "price_word": "Справедлива",
+        "lenses_total": 2,
+        "eps_growth_2y_pct": 7.9,
+        "peg": 1.52,
+        "adj_fcf_yield_pct": 8.07,
+        "lenses": {
+          "Проти S&P 500": 1,
+          "Проти історії": 1,
+          "PEG": -1,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": -1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 2.0,
+          "years_to_2x": 34.3,
+          "exit_pe": 10.2,
+          "target_price_5y": 663.11,
+          "rates_pct": [
+            6.0,
+            5.7,
+            5.4,
+            5.1,
+            4.9
+          ]
+        },
+        "base": {
+          "cagr_pct": 12.0,
+          "years_to_2x": 6.1,
+          "exit_pe": 12.0,
+          "target_price_5y": 1057.69,
+          "rates_pct": [
+            13.3,
+            12.6,
+            12.0,
+            11.4,
+            10.8
+          ]
+        },
+        "bull": {
+          "cagr_pct": 15.2,
+          "years_to_2x": 4.9,
+          "exit_pe": 13.8,
+          "target_price_5y": 1216.61,
+          "rates_pct": [
+            13.3,
+            12.6,
+            12.0,
+            11.4,
+            10.8
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 2.7
+      },
+      "headlines": [
+        "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+        "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade",
+        "Moderna Soared in 2026, Fair Isaac Crashed—Could Their Fortunes Reverse in 2027?"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "sector": "Financial Services",
+      "basket": "фінтех",
+      "indexes": [],
+      "subsectors": [],
+      "price": 69.96,
+      "target_buy_price": null,
+      "change_1w_pct": -7.66,
+      "change_1m_pct": -5.24,
+      "verdict": "BUY",
+      "numbers_verdict": "BUY",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (72.5/100). Прогноз росту виручки +18.3%. Прогноз росту EPS +18.9%. Оцінка: справедлива ціна. Базовий CAGR 22.3%/рік.",
+        "con": "Висока залежність виручки від торгової активності роздрібних клієнтів і волатильності крипторинку.",
+        "what_changes": "Зниження ціни до зони «Дешево» за збереження росту може дати STRONG BUY.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 2,
+        "sales": 14
+      },
+      "quality": {
+        "score": 72.5,
+        "scale_grade": "B",
+        "grade": "B",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 9.8,
+          "Ріст (20)": 15.8,
+          "Прогнозованість (15)": 12.0,
+          "Моат (15)": 8.0,
+          "Маржа (10)": 8.0,
+          "Баланс (10)": 7.0,
+          "Капітал/SBC (10)": 6.9,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Висока залежність виручки від торгової активності роздрібних клієнтів і волатильності крипторинку",
+          "Чутливість процентних доходів до зниження облікової ставки ФРС",
+          "Розмиття акцій за рік: +1.4% (враховано в капіталі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 22.13,
+        "price_word": "Справедлива",
+        "lenses_total": 3,
+        "eps_growth_2y_pct": 18.9,
+        "peg": 1.17,
+        "adj_fcf_yield_pct": 4.23,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": 1,
+          "PEG": 0,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 0
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 3.2,
+          "years_to_2x": 22.3,
+          "exit_pe": 16.0,
+          "target_price_5y": 81.74,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 22.1,
+          "target_price_5y": 191.46,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 25.8,
+          "years_to_2x": 3.0,
+          "exit_pe": 25.4,
+          "target_price_5y": 220.18,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 1.1
+      },
+      "headlines": [
+        "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
+        "Robinhood Is the Broker Behind Trump Accounts, Now at $13 Billion After Musk’s SpaceX Gift",
+        "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027"
+      ]
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv Holdings, LLC",
+      "sector": "Industrials",
+      "basket": "ШІ-інфраструктура",
+      "indexes": [],
+      "subsectors": [],
+      "price": 176.13,
+      "target_buy_price": null,
+      "change_1w_pct": -5.8,
+      "change_1m_pct": -13.09,
+      "verdict": "STRONG BUY",
+      "numbers_verdict": "STRONG BUY",
+      "verdict_note": null,
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень B (83.6/100). Прогноз росту виручки +43.9%. Прогноз росту EPS +53.7%. Оцінка: дешево ціна. Базовий CAGR 17.4%/рік.",
+        "con": "Залежність темпів нових замовлень від бюджетів гіперскейлерів на будівництво дата-центрів.",
+        "what_changes": "Уповільнення прогнозів росту (виручка <10% або EPS <14%), поява критичного прапорця чи ріст ціни.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 1,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 4
+      },
+      "quality": {
+        "score": 83.6,
+        "scale_grade": "A",
+        "grade": "B",
+        "ceilings": [
+          "Стеля B: рівень A вимагає монополію, олігополію або мережевий ефект"
+        ],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 20.0,
+          "Прогнозованість (15)": 9.0,
+          "Моат (15)": 12.0,
+          "Маржа (10)": 4.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 8.6,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [],
+        "known_risks": [
+          "Залежність темпів нових замовлень від бюджетів гіперскейлерів на будівництво дата-центрів",
+          "Конкуренція з боку великих промислових гравців (Schneider Electric, Eaton)",
+          "Розмиття акцій за рік: +1.4% (враховано в капіталі)"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 17.84,
+        "price_word": "Дешево",
+        "lenses_total": 5,
+        "eps_growth_2y_pct": 53.7,
+        "peg": 0.33,
+        "adj_fcf_yield_pct": 4.59,
+        "lenses": {
+          "Проти S&P 500": 1,
+          "Проти історії": -1,
+          "PEG": 2,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": 3.5,
+          "years_to_2x": 20.4,
+          "exit_pe": 13.1,
+          "target_price_5y": 208.78,
+          "rates_pct": [
+            15.8,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 17.4,
+          "years_to_2x": 4.3,
+          "exit_pe": 14.5,
+          "target_price_5y": 392.85,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 23.5,
+          "years_to_2x": 3.3,
+          "exit_pe": 18.7,
+          "target_price_5y": 506.06,
+          "rates_pct": [
+            35.0,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 71.2
+      },
+      "headlines": [
+        "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
+        "Billionaire Daniel Sundheim’s Firm Increased Its Stake in This Little-Known AI Cooling Stock by 1,909%",
+        "Honeywell Technologies vs. Vertiv: Which Industrial Tech Stock Is a Better Buy for 2027?"
       ]
     }
   ]
