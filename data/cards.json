@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 22:14 UTC",
+  "updated_at": "2027-01-01 22:27 UTC",
   "provider": "fmp",
   "benchmark_pe": 21.95,
   "cards": [
@@ -1012,6 +1012,130 @@
         "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
         "Is Nebius Group (NBIS) Undervalued Following Its Sharp Slide And Ongoing Funding Questions?",
         "Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "name": "Airbnb, Inc.",
+      "sector": "Consumer Cyclical",
+      "basket": "Платформи та екосистеми",
+      "indexes": [
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "subsectors": [],
+      "price": 178.1,
+      "target_buy_price": 123.19,
+      "change_1w_pct": -3.0,
+      "change_1m_pct": -3.49,
+      "verdict": "BUY WAIT",
+      "numbers_verdict": "BUY WAIT",
+      "verdict_note": "перейдено ліміт SBC > 30% від FCF, тому BUY WAIT",
+      "why_verdict": {
+        "pro": "Сильний бізнес: рівень A (80.8/100). Прогноз росту виручки +17.8%. Прогноз росту EPS +25.9%. Оцінка: справедлива ціна. Базовий CAGR 17.4%/рік.",
+        "con": "Песимістичний сценарій -2.3% на рік. Високі виплати акціями (SBC > 30% від вільного грошового потоку) (-4).",
+        "what_changes": "Зниження ціни до $123.19 (для потрібного CAGR) або усунення прапорців ризику.",
+        "limit": "5% – 10% портфеля."
+      },
+      "gate0_note": null,
+      "position_advice": "5% – 10%",
+      "completeness_pct": 100,
+      "ntm_pe_days": 2,
+      "insider_summary": {
+        "buys": 0,
+        "sales": 13
+      },
+      "quality": {
+        "score": 80.8,
+        "scale_grade": "A",
+        "grade": "A",
+        "ceilings": [],
+        "missing_fields": [],
+        "breakdown": {
+          "Прибутковість (15)": 15.0,
+          "Ріст (20)": 16.8,
+          "Прогнозованість (15)": 12.0,
+          "Моат (15)": 12.0,
+          "Маржа (10)": 4.0,
+          "Баланс (10)": 10.0,
+          "Капітал/SBC (10)": 10.0,
+          "Дисципліна (5)": 5.0
+        },
+        "red_flags": [
+          "Високі виплати акціями (SBC > 30% від вільного грошового потоку) (-4)"
+        ],
+        "known_risks": [
+          "Місцеві закони у великих містах можуть заборонити або обмежити короткострокову здачу житла",
+          "Висока частка виплат акціями (SBC перевищує поріг 30% від вільного грошового потоку)",
+          "Сильна конкуренція з боку Booking.com, Expedia та готельних агрегаторів"
+        ]
+      },
+      "valuation": {
+        "basis": "NTM P/E",
+        "basis_note": "",
+        "multiplier": 28.09,
+        "price_word": "Справедлива",
+        "lenses_total": 2,
+        "eps_growth_2y_pct": 25.9,
+        "peg": 1.08,
+        "adj_fcf_yield_pct": 4.72,
+        "lenses": {
+          "Проти S&P 500": 0,
+          "Проти історії": -1,
+          "PEG": 0,
+          "FCF Yield після SBC": 2,
+          "Ріст проти ринку": 1
+        },
+        "price_flags": [],
+        "cycle_warning": null
+      },
+      "scenarios": {
+        "bear": {
+          "cagr_pct": -2.3,
+          "years_to_2x": null,
+          "exit_pe": 16.0,
+          "target_price_5y": 158.14,
+          "rates_pct": [
+            11.7,
+            10.1,
+            9.1,
+            8.2,
+            7.4
+          ]
+        },
+        "base": {
+          "cagr_pct": 17.4,
+          "years_to_2x": 4.3,
+          "exit_pe": 24.5,
+          "target_price_5y": 396.48,
+          "rates_pct": [
+            25.9,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "bull": {
+          "cagr_pct": 21.8,
+          "years_to_2x": 3.5,
+          "exit_pe": 29.5,
+          "target_price_5y": 477.23,
+          "rates_pct": [
+            25.9,
+            22.5,
+            20.2,
+            18.2,
+            16.4
+          ]
+        },
+        "y1_capped_100": false,
+        "raw_y1_pct": 38.5
+      },
+      "headlines": [
+        "Airbnb, Inc. (ABNB) Declines More Than Market: Some Information for Investors",
+        "Airbnb vs. GameStop: Which Stock Is a Better Buy for 2027?",
+        "Anthropic stock is off to the best start of any giant US IPO since 1999"
       ]
     },
     {
