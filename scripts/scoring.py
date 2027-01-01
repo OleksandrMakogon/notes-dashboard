@@ -210,7 +210,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
 
     base_rates = build_decay_rates(start_step, decay=decay_rate, floor=decay_floor)
 
-    base_exit_pe = min(cur_mult_safe, pe_avg, 45.0)
+    base_exit_pe = min(cur_mult_safe, max(pe_avg, min(cur_mult_safe, 7.5)))
     if basis not in ("NTM P/E", "P/E"):
         bull_exit_pe = round(base_exit_pe * 1.20, 2)
     elif cur_mult_safe >= 45.0:
@@ -229,7 +229,7 @@ def score_company(raw: dict, market_pe: float, profile: dict | None = None) -> d
         bear_exit_pe = min(cur_mult_safe * 0.85, max(16.0, scaled_min))
     else:
         bear_exit_pe = min(cur_mult_safe * 0.55, 16.0)
-    bear_exit_pe = min(bear_exit_pe, base_exit_pe * 0.90)
+    bear_exit_pe = max(min(cur_mult_safe * 0.75, 6.0), min(bear_exit_pe, base_exit_pe * 0.90))
 
     bear_rates = list((0.0, 0.0, 0.0, 0.0, 0.0)) if is_cycle_peak else [r * 0.45 for r in base_rates]
     base_scen = calc_5y_cagr_schedule(raw["price"], cur_mult_safe, base_exit_pe, base_rates)
