@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 22:44 UTC",
+  "updated_at": "2027-01-01 23:09 UTC",
   "provider": "fmp",
   "benchmark_pe": 21.95,
   "cards": [
@@ -128,8 +128,8 @@
       },
       "headlines": [
         "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-        "US chip curbs on China set to become law, risking renewed trade tensions",
-        "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027"
+        "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+        "US chip curbs on China set to become law, risking renewed trade tensions"
       ]
     },
     {
@@ -382,9 +382,9 @@
         "raw_y1_pct": 80.7
       },
       "headlines": [
+        "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
         "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
-        "Gemini Predicts Where Solana Could Be by the End of January",
-        "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?"
+        "Gemini Predicts Where Solana Could Be by the End of January"
       ]
     },
     {
@@ -906,7 +906,7 @@
       "verdict_note": null,
       "why_verdict": {
         "pro": "Прогноз росту виручки +502.0%. Базовий CAGR 24.5%/рік.",
-        "con": "Песимістичний сценарій -1.5% на рік. Вільний грошовий потік від'ємний 4 квартали поспіль (-8). Оцінка: дорого, але росте.",
+        "con": "Вільний грошовий потік від'ємний 4 квартали поспіль (-8). Оцінка: дорого, але росте.",
         "what_changes": "Покращення фундаментальної якості бізнесу або перегляд інвестиційної тези.",
         "limit": "0% портфеля."
       },
@@ -967,10 +967,10 @@
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": -1.5,
-          "years_to_2x": null,
-          "exit_pe": 2.7,
-          "target_price_5y": 79.84,
+          "cagr_pct": 4.8,
+          "years_to_2x": 14.6,
+          "exit_pe": 3.7,
+          "target_price_5y": 108.88,
           "rates_pct": [
             15.8,
             10.7,
@@ -1764,9 +1764,9 @@
         "raw_y1_pct": 7.5
       },
       "headlines": [
+        "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
         "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
-        "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
-        "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?"
+        "Oracle and Broadcom line up $15.7 billion bet on OpenAI"
       ]
     },
     {
@@ -1911,8 +1911,8 @@
       "numbers_verdict": "BUY WAIT",
       "verdict_note": null,
       "why_verdict": {
-        "pro": "Сильний бізнес: рівень B (71.5/100). Прогноз росту виручки +91.1%. Прогноз росту EPS +85.0%.",
-        "con": "Песимістичний сценарій -4.4% на рік. Високі виплати акціями (SBC становлять близько 13% виручки) (-4). Оцінка: дорого, але росте. Низький базовий CAGR (8.5%/рік).",
+        "pro": "Сильний бізнес: рівень B (71.5/100). Прогноз росту виручки +91.1%. Прогноз росту EPS +85.0%. Базовий CAGR 22.3%/рік.",
+        "con": "Високі виплати акціями (SBC становлять близько 13% виручки) (-4). Оцінка: дорого, але росте.",
         "what_changes": "Усунення критичних прапорців якості або відновлення прогнозів компанії.",
         "limit": "5% – 10% портфеля."
       },
@@ -1973,10 +1973,10 @@
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": -4.4,
-          "years_to_2x": null,
-          "exit_pe": 40.5,
-          "target_price_5y": 168.02,
+          "cagr_pct": 6.6,
+          "years_to_2x": 10.9,
+          "exit_pe": 69.7,
+          "target_price_5y": 289.2,
           "rates_pct": [
             15.8,
             10.1,
@@ -1986,10 +1986,10 @@
           ]
         },
         "base": {
-          "cagr_pct": 8.5,
-          "years_to_2x": 8.5,
-          "exit_pe": 45.0,
-          "target_price_5y": 316.16,
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 82.0,
+          "target_price_5y": 576.18,
           "rates_pct": [
             35.0,
             22.5,
@@ -3011,11 +3011,11 @@
       "change_1w_pct": -11.78,
       "change_1m_pct": -7.03,
       "verdict": "СПЕКУЛЯЦІЯ",
-      "numbers_verdict": "BUY WAIT",
-      "verdict_note": "базовий CAGR -7.5% нижче 10%, тому BUY WAIT",
+      "numbers_verdict": "STRONG BUY",
+      "verdict_note": null,
       "why_verdict": {
-        "pro": "Сильний бізнес: рівень B (80.9/100). Прогноз росту виручки +108.8%. Прогноз росту EPS +66.0%. Оцінка: дешево ціна.",
-        "con": "Вихід зі збитку в прибуток за 12 міс.. Песимістичний сценарій -18.5% на рік. Низький базовий CAGR (-7.5%/рік).",
+        "pro": "Сильний бізнес: рівень B (80.9/100). Прогноз росту виручки +108.8%. Прогноз росту EPS +66.0%. Оцінка: дешево ціна. Базовий CAGR 22.3%/рік.",
+        "con": "Вихід зі збитку в прибуток за 12 міс..",
         "what_changes": "Покращення фундаментальної якості бізнесу або перегляд інвестиційної тези.",
         "limit": "0% – 1% (трекінгова) портфеля."
       },
@@ -3073,10 +3073,10 @@
       },
       "scenarios": {
         "bear": {
-          "cagr_pct": -18.5,
-          "years_to_2x": null,
-          "exit_pe": 0.7,
-          "target_price_5y": 244.99,
+          "cagr_pct": 6.6,
+          "years_to_2x": 10.9,
+          "exit_pe": 2.8,
+          "target_price_5y": 934.09,
           "rates_pct": [
             15.8,
             10.1,
@@ -3086,10 +3086,10 @@
           ]
         },
         "base": {
-          "cagr_pct": -7.5,
-          "years_to_2x": null,
-          "exit_pe": 0.8,
-          "target_price_5y": 460.99,
+          "cagr_pct": 22.3,
+          "years_to_2x": 3.4,
+          "exit_pe": 3.3,
+          "target_price_5y": 1861.04,
           "rates_pct": [
             35.0,
             22.5,
