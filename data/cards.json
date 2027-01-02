@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 23:09 UTC",
+  "updated_at": "2027-01-02 00:39 UTC",
   "provider": "fmp",
   "benchmark_pe": 21.95,
   "cards": [
@@ -32,7 +32,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 9
@@ -128,8 +128,8 @@
       },
       "headlines": [
         "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-        "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
-        "US chip curbs on China set to become law, risking renewed trade tensions"
+        "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+        "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became"
       ]
     },
     {
@@ -160,7 +160,7 @@
       "gate0_note": null,
       "position_advice": "5% – 15%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 15
@@ -285,7 +285,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 8
@@ -417,7 +417,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 1,
         "sales": 17
@@ -536,7 +536,7 @@
       "gate0_note": null,
       "position_advice": "0% – 1% (трекінгова)",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 15
@@ -663,7 +663,7 @@
       "gate0_note": null,
       "position_advice": "0%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 1,
         "sales": 4
@@ -790,7 +790,7 @@
       "gate0_note": null,
       "position_advice": "1% – 5%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 2,
         "sales": 2
@@ -1040,7 +1040,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 13
@@ -1164,7 +1164,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 16
@@ -1291,7 +1291,7 @@
       "gate0_note": null,
       "position_advice": "1% – 5%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 16
@@ -1417,7 +1417,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 18
@@ -1545,7 +1545,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 11
@@ -1668,7 +1668,7 @@
       "gate0_note": null,
       "position_advice": "0%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 1,
         "sales": 8
@@ -1794,7 +1794,7 @@
       "gate0_note": null,
       "position_advice": "5% – 15%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 8,
         "sales": 0
@@ -1919,7 +1919,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 1,
         "sales": 20
@@ -2045,7 +2045,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 11
@@ -2157,7 +2157,7 @@
         "чипи"
       ],
       "price": 466.37,
-      "target_buy_price": 388.35,
+      "target_buy_price": 388.64,
       "change_1w_pct": -4.36,
       "change_1m_pct": 0.58,
       "verdict": "BUY WAIT",
@@ -2166,13 +2166,13 @@
       "why_verdict": {
         "pro": "Сильний бізнес: рівень B (70.0/100). Прогноз росту виручки +50.8%. Прогноз росту EPS +105.8%. Базовий CAGR 22.3%/рік.",
         "con": "Песимістичний сценарій -0.4% на рік. Оцінка: дорого, але росте.",
-        "what_changes": "Зниження ціни до $388.35 (для потрібного CAGR) або усунення прапорців ризику.",
+        "what_changes": "Зниження ціни до $388.64 (для потрібного CAGR) або усунення прапорців ризику.",
         "limit": "5% – 10% портфеля."
       },
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 15
@@ -2204,7 +2204,7 @@
       "valuation": {
         "basis": "NTM P/E",
         "basis_note": "",
-        "multiplier": 26.42,
+        "multiplier": 26.4,
         "price_word": "Дорого, але росте",
         "lenses_total": 0,
         "eps_growth_2y_pct": 105.8,
@@ -2225,7 +2225,7 @@
           "cagr_pct": -0.4,
           "years_to_2x": null,
           "exit_pe": 16.0,
-          "target_price_5y": 456.41,
+          "target_price_5y": 456.76,
           "rates_pct": [
             15.8,
             10.1,
@@ -2251,7 +2251,7 @@
           "cagr_pct": 25.8,
           "years_to_2x": 3.0,
           "exit_pe": 30.4,
-          "target_price_5y": 1467.61,
+          "target_price_5y": 1467.76,
           "rates_pct": [
             35.0,
             22.5,
@@ -2264,9 +2264,9 @@
         "raw_y1_pct": 94.1
       },
       "headlines": [
+        "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
         "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-        "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-        "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA"
+        "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?"
       ]
     },
     {
@@ -2292,7 +2292,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 11
@@ -2412,7 +2412,7 @@
       "gate0_note": null,
       "position_advice": "1% – 5%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 0,
         "sales": 8
@@ -2533,7 +2533,7 @@
       "gate0_note": null,
       "position_advice": "1% – 5%",
       "completeness_pct": 100,
-      "ntm_pe_days": 2,
+      "ntm_pe_days": 3,
       "insider_summary": {
         "buys": 2,
         "sales": 10
@@ -2656,7 +2656,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 4,
         "sales": 3
@@ -2777,7 +2777,7 @@
       "gate0_note": null,
       "position_advice": "1% – 5%",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 2,
         "sales": 12
@@ -2896,7 +2896,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 0,
         "sales": 12
@@ -3022,7 +3022,7 @@
       "gate0_note": null,
       "position_advice": "0% – 1% (трекінгова)",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 0,
         "sales": 25
@@ -3147,7 +3147,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 0,
         "sales": 0
@@ -3270,7 +3270,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 0,
         "sales": 6
@@ -3389,7 +3389,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 2,
         "sales": 14
@@ -3508,7 +3508,7 @@
       "gate0_note": null,
       "position_advice": "5% – 10%",
       "completeness_pct": 100,
-      "ntm_pe_days": 1,
+      "ntm_pe_days": 2,
       "insider_summary": {
         "buys": 0,
         "sales": 4
